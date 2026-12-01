@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:30:19.097Z",
+  "updatedAt": "2026-12-01T05:16:05.909Z",
   "sources": [
     {
       "name": "El Universal",
@@ -16,9 +16,8 @@
     {
       "name": "Reforma",
       "domain": "reforma.com",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "Excélsior",
@@ -48,7 +47,7 @@
       "name": "Animal Político",
       "domain": "animalpolitico.com",
       "status": "ok",
-      "count": 2
+      "count": 6
     },
     {
       "name": "Aristegui Noticias",
@@ -59,6 +58,231 @@
   ],
   "items": [
     {
+      "title": "Trabajadores despedidos de MUCD anuncian acciones legales ante negativa de pagar indemnizaciones",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcV9vM1V5UnJqbEJQcUdNZEswVGRzRWZpMGpXaG5iQk5vT21lWVJsQ1RqZjMtNEFMRkFfX05LTTdfcUQ1cnpYcHdMMTYyeVdZNG1uTE5CaDQ2LTlGbG5FalI2QlpZZWJxUnVSR05laUVXbmdLZmhIN0NISU5CMC1CUHN1XzRKN3NKRHY4RllicXVRVnpaNmVpUldHOU1DcW83M3JTWEtMS0ZoRk9qem5TYTB6SFFuRm9mUmd1QVZ3?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 04:10:16 GMT",
+      "description": "Trabajadores despedidos de MUCD anuncian acciones legales ante negativa de pagar indemnizaciones Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
+    },
+    {
+      "title": "Consulado de México en Fresno brinda protección a cinco connacionales; fueron detenidos en Lamont, California",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYmVXazY0ZnFTanBkazljeUJWS25pS0dYRXlwT3d5ZHVaWXlKNEF5bGtvX3FHQlZKS3ctU0pjTTlXbzByblgxWUpUaVliQkhKMEppaXRJakVkbEprdFFfUUZjVE14NGItUDRzQ3dxdFp0ZEQ3Z3VoWExUWlAwc1htVlowa1Z5a25SdGtpenpyOEJiTl9FQVF2bkVxaDVuOVhfY2Z3MEpra203bldNeDU4bDBPZjU1X3gxVHBSSUEwNXp1SGxMblJpbkNXRzJfSjNzaVlwTkFYeUctU1l0c0xz?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 04:05:40 GMT",
+      "description": "Consulado de México en Fresno brinda protección a cinco connacionales; fueron detenidos en Lamont, California El Universal",
+      "source": "El Universal",
+      "outlet": "El Universal",
+      "domain": "eluniversal.com.mx"
+    },
+    {
+      "title": "Marx Arriaga critica rumbo educativo de la 4T y advierte falta de certeza laboral para maestros",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX3U0dHpxQ0VVZGdpTDFZdXM2Ylc2MVBFbG9ucVZGQVNvWFBSTFUwTHhqUGYwX1NMRUJqMmtMN2h2dmtWb0NtYTA0dHZtVHpGWk5NUWtOUTJ4bHk4LVVRYkhucWtLcHZLUTlhT0FyM2VYdkFBbDdkWnJZeEdSRjVsMHZTenVuVk54Q1liUUdWZEszdDRvamlsdzZGUnVGaHFoSUpzVGo1Zk5HUzZnUWNmOWlZTWx2OGdYMXl0OHBoeTZzVWZScVNSTDdtUF8yQWVwT2g5ZXZKVThXNGRidHFqRDN3?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 04:05:23 GMT",
+      "description": "Marx Arriaga critica rumbo educativo de la 4T y advierte falta de certeza laboral para maestros El Universal",
+      "source": "El Universal",
+      "outlet": "El Universal",
+      "domain": "eluniversal.com.mx"
+    },
+    {
+      "title": "Enrique Peña Nieto reaparece en República Dominicana; asiste a inauguración de centro cultural en Punta Cana",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ1V6d1VmWVctQjM2LWRqTkt6bElxV2ZmMFhaNzF2NWp5Z1IyeWJYYlo5VVl3bWxjcUtaRFBiQXhkNDdXMWNBSlN3R3ZaYzJtUnRQTklodGJ6aU85VU4zT0gxb0F6ZzVzc0hSU3pKYm1tTmVZTWxTZEhrT3FNWjF4Y0RLQXRxZDk3bWZ6V2lQNnRyaVZ2Sl9qQWl4OHlGV1JvMGxDaGEweFdnc0Jpemh0emoweEtadWJtRFllRUhEbVQ0eTB2aFZ5VndWUmUwXzlZQWVWUlVWeTRzNG1HWVRB?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 04:02:57 GMT",
+      "description": "Enrique Peña Nieto reaparece en República Dominicana; asiste a inauguración de centro cultural en Punta Cana El Universal",
+      "source": "El Universal",
+      "outlet": "El Universal",
+      "domain": "eluniversal.com.mx"
+    },
+    {
+      "title": "Fiscalía de la CDMX abre investigación de oficio por el caso de Ximena Santaolalla",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRTZmZk9BUm5LMlVsNDlPWHhtM1RJWlVzNUdGWHRNdUN0bXRtdk1VTS1xSmt0c0dZY0ZtNFVvZTY4b09KcWtuc3FsMEx6N0JVUVVvYjNHempQMWxKbjZ3YXpGWnB6V180Y2xabkt6Z0xoeTIyZVlicFNiMHpVaDJ2YS02MkNxRWtSNWtDLXNidEw1Z1hMOUhaaDhzaWFaRXBuWHUweVpGaTZySWdNZXFaUjZfZHlXVnRnT1BKc3ZlV0Rld0VGbS1TWVlyNGp5Zw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 03:54:35 GMT",
+      "description": "Fiscalía de la CDMX abre investigación de oficio por el caso de Ximena Santaolalla Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
+    },
+    {
+      "title": "Pese a protestas y en sesión virtual, INE avala fórmula para pluris",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONHg3N0VLLW9ueDVBa2JHMnZvWVZyMVJyWmROQTF0bGJQUWVVTEQzdFZmbkR6V2hSX0Itdm55dDlSQmdfRTd4WWxNaDZsblpNcG1JallrbVl6ZUhwRVRwVFlRQ0psN1M2clVDUHYwcHZxM0pCQW1XRnN6SG1QQkgxWk9pTFM4cTVoQTdfOWFlcFRtblowTmlna3Y4TjBrR1dvM2MxZ3l5Q3lSRTY0ZXRyN2R4UUVpbWx1allWalhOZm01LVRwdnVRNUtjaDhyMEU?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 03:17:24 GMT",
+      "description": "Pese a protestas y en sesión virtual, INE avala fórmula para pluris Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
+    },
+    {
+      "title": "Abre Fiscalía CDMX investigación contra Aguirre Gómez",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMHdBaXVkVUQydUZtaHNocm9ibjBiblpXbXMwUi1QTm9acUJRVDRpZi16WWxWNzBQaG5QWkcwMmpMS2J1Q1MzeDFBeHd6bDdOT0xVSEhPbTlXR1c0NllvWkE2cUpzSVJFeEk0Z1kyamhjbGdSbUpzZ3lraVlNc0p1SDZhTjZ3Q0UzZVMycHI4ZDY?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 03:14:26 GMT",
+      "description": "Abre Fiscalía CDMX investigación contra Aguirre Gómez Reforma",
+      "source": "Reforma",
+      "outlet": "Reforma",
+      "domain": "reforma.com"
+    },
+    {
+      "title": "Diputados cuestionan a la fiscal de la CDMX fortalecimiento de la Policía de Investigación",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR2tpYUVqTnhROFo4ZDlfMjg2TVl6eVpYaGNVWE0teGRyZXJjOTRIbzVZUlRnQS1hMDhFdkxtZ05BdXhiWjRhcHlBWHhSMUNPc0JJWVFIUVEtVzlUYXFHRlVLSUxhQ1BLVGpXb2ZIOThyQ25yOHJEMlpWckF6QzQ2YmlScHZYRHFhRDZrbXFwN0MyMlBMTkt5RzJIRWo5dTBOWWtRLVIxY25jZmxBYmNnaTdSRjZKMGvSAbwBQVVfeXFMT2VpRWpiNlJrYkFJR1lOUDU2N0tpOTBkQzVyTFdXbjA4SFBFR1Y3TklhZWZqT19XZUYtTjdCU0kwcHRhOHFISHJxQ1VYMHRuWlc4a3NrNjF6MnBVT1Q3ZERlMjZ6M1UwRG84VXdQblNwLW56YkRLcktoYVZwOVp5TGNEY3BvaW43RW5UUkhpWVFPc2ZRUzRna296Rmk3YTRFRm5TWGo1YmlFOXFSM2Jkbm9LSmhQYzZlb3dMM1c?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 03:06:56 GMT",
+      "description": "Diputados cuestionan a la fiscal de la CDMX fortalecimiento de la Policía de Investigación Excélsior",
+      "source": "Excélsior",
+      "outlet": "Excélsior",
+      "domain": "excelsior.com.mx"
+    },
+    {
+      "title": "Muere profesor dentro de la Facultad de Ingeniería de la UAT en Tampico",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjhQdkhic1VhUWwyNzNNcllCd0k2dUthMEVtaXZtZDlraXJ4Um5qVW9QX3hLVndpTlhrdUhKaXdPMmg3X3FHaThpOVhCM1V6V2paS0x3SVhMU280NENVcl8tTmVfQS14N0ttRmdYbFZTVzduWmgxZ2Q4a0NsbzJ2REZNMHDSAYQBQVVfeXFMT3k4SjlpNk54Tlg4ODcxUUg4aTFsUjg2VDV1bHJ4azZfTkJNZzcyYmpmclF0S0JXN2RSVGlkTkhuRWJTbG8yWTYyMnNKMVROUURCTTFtQVVabjBsclcxMDYzNEVCbGd0dXZnUzE5TjN5c1h4MUJ2T3I2dnQwcWJLczFwUHlQ?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 02:55:00 GMT",
+      "description": "Muere profesor dentro de la Facultad de Ingeniería de la UAT en Tampico Milenio",
+      "source": "Milenio",
+      "outlet": "Milenio",
+      "domain": "milenio.com"
+    },
+    {
+      "title": "Consejo General del INE aprueba mantener sin cambios fórmula de distribución de diputaciones plurinominales",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMVJXQ2U3U0g1b1BnZlBpRWdZdE5OdGR1U2hzMncwamtFMGJ4WFg3X3VTcVVXdjVpSDgxSkpjbDVOSlpOV3ZONkdVVW5uRXJrcnJ4YzM1dkZFaU5oU0JpUWFuWV9Ma3pHQUNpWG5TWkpDRkdzWWRMVE00WTIzVG9XVUp5LXRrdlVqWlJ3aC12eXVkcTVXSE5IVnQ1X0JaVnZ1Rmh4SGN1emNLeDhtWUZmT1JnaFQ0Mk50aUNhdWJPVmxSLW1tb2RRSkhzUHktV3YyQ1IxQlFxSTllb2drRTJ6YldPbVE?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 01:24:00 GMT",
+      "description": "Consejo General del INE aprueba mantener sin cambios fórmula de distribución de diputaciones plurinominales El Universal",
+      "source": "El Universal",
+      "outlet": "El Universal",
+      "domain": "eluniversal.com.mx"
+    },
+    {
+      "title": "Sandra Cuevas ofrece 100 mil pesos por sujetos que asaltaron a su hermano",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVhPdnhzUUpZMk5HcnNZZnY5Ukd2c290aWloeWMyb0dqcGZiN0w2STFIMDJXTTFmZ2JxWTFkbDhzeFE4OHdXdWhRZE1JT3RmSm1YWEdaRVUzX1RiUDdFUlBNTTFDUVkwMnR2YV8xTVBjWlEtZjJKT2YtcFdWdUhpRWlSd3JzeUZuc2RuUXdOQkZTeTNncEltR0xNSThINUluOF96ZWkxUEVvb2RwdWxHemowUljSAboBQVVfeXFMTm93Z1VOZzI2Q2w4WmI2U0sxd25WOXlLR1FUeVBGVmRQbm9iaWlqZ2xWOXNmYmUtY2JKcTBBeU5Ba01VUW1WZUYtUC1iWVFKbGhxX0VEXzBPV0VCZEZqQnRjSnh5MVp2dmY2aE9yMEpPN3NqaXlVYk9rRGM5bTk1QVdpZERIQWV6cHloVXRsZWxRWW5SWlNieWhzMlVab3FycEJycDdFNHhGQjdyMGVXa3c4akI4NHVJSFln?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 00:50:09 GMT",
+      "description": "Sandra Cuevas ofrece 100 mil pesos por sujetos que asaltaron a su hermano Excélsior",
+      "source": "Excélsior",
+      "outlet": "Excélsior",
+      "domain": "excelsior.com.mx"
+    },
+    {
+      "title": "Ofrece Sandra Cuevas 100 mil por agresores de su hermano",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnBzMVh4bXNZZU9iU0xQUi1SMDQ2WHo5SzR2RDJpZTk2Q0JvLTJfeW1DQjFVdTRYa1g3ZXdXX1QyaEdNMkdjaWcyOWtZLWxKR2JlNU1qSHVnUVhqN2N3NkRPSGZfM2Y0NDQyckZNNzluTVc1S3ZHdUxlbGNrLWZQR05TcEl3Wk13MWNNbEZHUXg5Y3U4?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 00:02:53 GMT",
+      "description": "Ofrece Sandra Cuevas 100 mil por agresores de su hermano Reforma",
+      "source": "Reforma",
+      "outlet": "Reforma",
+      "domain": "reforma.com"
+    },
+    {
+      "title": "Toman panistas sesión del INE por pluris",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82MUZiQ1YzZHpZVU1YTTh6RmV4cjBlQWh2OFVCcVRSU2UtNExzX3prNnRjYmlqZ1hidTBFZDFUUUh1cHFxaHY5ZUxqdGM4RldMWjFjeTd5WW9lV2RkTThuYk1IWVlNTDRaV2hMVmRCb0xCVXRvaGc5YkVKMENUOEE?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 23:03:45 GMT",
+      "description": "Toman panistas sesión del INE por pluris Reforma",
+      "source": "Reforma",
+      "outlet": "Reforma",
+      "domain": "reforma.com"
+    },
+    {
+      "title": "El ‘viajecito de finde’ saldrá más caro: Sube costo de casetas de Capufe y concesionadas",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV0ZWSlI1emhSa2g0SkZ5Q1k2WGd1MGRucGx4UVlGOGU3RTFwZUNFQkg4VjhsTnRuRFdDTHR1bmNQOHNTN1hrTF9KT0ZwckxvUm1IVDdROGtpTEZRd3pOZENxNTVCWWd4clpWR29ZdFd5Y3llV0ZnQzl3Xzd1SkN6VGg4YkJxSm5mZmhZTHpBXzhBa0NiNVl5TWtaZ3lXQUQ4SEdyeDFXaUpoLWZSYjdXNWtKU1NwNGVYVUlXU2xYaTVzSmRPalVIbzNfZ0NTd0tzTjl4YzZkNDdmQQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 22:38:48 GMT",
+      "description": "El ‘viajecito de finde’ saldrá más caro: Sube costo de casetas de Capufe y concesionadas El Financiero",
+      "source": "El Financiero",
+      "outlet": "El Financiero",
+      "domain": "elfinanciero.com.mx"
+    },
+    {
+      "title": "Caen 54% ingresos por IEPS a gasolinas y diesel",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS00tSldvZWpzOWVmTUpLNnVWS211bEpxUmxzcnlKTUFNT0Jia3RHM21RZ0RHaGpiOFR0UmNoSllUSXY2M2ttRndacXZ0OV94LXM3X3Z5R1RhaHNRT045VHNvY3hKaUdrUVhSMlJlc1JvTDFjb3RGNzlfTEdUcGhXU2hSNmV1Sm8?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 22:34:26 GMT",
+      "description": "Caen 54% ingresos por IEPS a gasolinas y diesel Reforma",
+      "source": "Reforma",
+      "outlet": "Reforma",
+      "domain": "reforma.com"
+    },
+    {
+      "title": "Expulsa Club de Industriales a Francisco Aguirre por abuso",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNG5ZMXo2N0RYbGFvLWJ1Wk8zd3ZlY2hRaGRYY3FnLS1aUnN6eTFfMlpnTVRuZkZHWmxVX0ZGOWY3X3d1UWpDRFgwdXdvZndISG42Q0cxSVZyajQxazhCWTlKX19faVZ1NXE1OUNPSHpCVUdnaGxvb2lHT2ZFOGRsQlBFbmpDdVk3ejhNUkE3UjRTZ0szQ1Nr?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 22:16:34 GMT",
+      "description": "Expulsa Club de Industriales a Francisco Aguirre por abuso Reforma",
+      "source": "Reforma",
+      "outlet": "Reforma",
+      "domain": "reforma.com"
+    },
+    {
+      "title": "Club de Industriales expulsa a Francisco Aguirre tras señalamientos de abuso sexual",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQzRZNFJOd0wtZUJUay1xeVhLdnRraWNWOW9taGg0M0ZTSUUtb0N6WHpYU21LN3RNRTFaNnljdTlxVW5PaVdZQ2poQXZnbnUyS0ZzNWZobHQ1RkxEeGdqMy1NblVMWDh1Tzl3VHZCWVZkV3ozM19fTnpxbGJyN2tuZWh4U3Nqa2V4dzdoNFo3bnRfUjV2ejZkblFZR2VlcE40alB0N3lOUGZXOUNnM0JEQ282bWwyVjFUeFNiYTZ5ZGhCSnRiNmMtU2hnM0cybTVicXhkMnRJNDJBQQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 20:57:50 GMT",
+      "description": "Club de Industriales expulsa a Francisco Aguirre tras señalamientos de abuso sexual Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
+    },
+    {
+      "title": "ONU alerta por nuevas formas digitales de trata de personas",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVktRc0NBZWhGcGVEV1R2c3RySmtROHFuZXh2UGJXVlp6SlhiTUcySTk4eE1JN2FORUs0RzBNOWh6MnJMc0ZQV1o0bTkyUjVlQzczZjdwaEhYSEhKMXM2cFJ3RndHUmZHTDdGSkJoN3VlUWJjM0JPNUh0ZlVMUTBsSmdZSkJpRUZNUndQdTlyaGpwcjgyYS1TNzc3d2QxS1JzRXdv?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 20:10:00 GMT",
+      "description": "ONU alerta por nuevas formas digitales de trata de personas Aristegui Noticias",
+      "source": "Aristegui Noticias",
+      "outlet": "Aristegui Noticias",
+      "domain": "aristeguinoticias.com"
+    },
+    {
+      "title": "VinFast concreta adquisición de COMPAS y abre nuevas oportunidades para industria en Aguascalientes",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUVFPMElUS3RBLUhjbFhkV3hLM1JNaEFNQXNBdmVQSDhHQzk1WnE5SXhJa0VnMmYzUVlWaDhUemJBQU92Q2gwVWtIVHlnUnQzMHppTDlGaUlGbU96U1ozVkF2ZUI4ZHo2Tmk2N2RoRlJNcmVHcjRQTXRRQnNUbGJBOExxUDhNZ19rdTVJUG9yY19UczN4R2VLN2QxM1pPZVU5UU5IeWwtMHAwX0xOT2x5NlFjS3J6N2xaVUlvaHZ2bzViZ3BuX2hsR2Z6VzZXWm5SZEpvZzlNZm1KUXJNd3lNaEpR0gHnAUFVX3lxTFBhR0dfclZLZ0RBWFZHdDhmSDc3dXFQclJxRlhYdEx6YVJabE00VFF1aEhGNTFTbFNSaVdMYW9rYUdwd01qUkdUWGZkUFVnLVVSRHBtN1Nqd05DVy1FeG9CcUxDcVktYm92S0ozNnVIdTN3eGZlY3lQVHdPRXpRam45b09KdlY0UUpyeS0wYkMtVkFCVDNmMmlXUmxYRk5xUE1XNURiblIyX0sxOGlUTEtUYXNaVUlXeWktSEFWeTlGdTdpZGx0TV9vVXRZdEViUXM3Q0tMZUF5VzktY3lQRHVobzNwaXpobw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 17:42:07 GMT",
+      "description": "VinFast concreta adquisición de COMPAS y abre nuevas oportunidades para industria en Aguascalientes El Economista",
+      "source": "El Economista",
+      "outlet": "El Economista",
+      "domain": "eleconomista.com.mx"
+    },
+    {
+      "title": "Sheinbaum rechaza \"visión de guerra\" contra el narco en su gobierno",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR3YxSHBDY0lEQy1YdGtjNG5tNVNtZEt6MUp2VVRmYTZZQ1lOekpobm9JQm8xZkVIWG1LMllaZXlaZ2xuYUVYRmgzTW43cDNBSDNFMFpaU0J0c2xZZHNjMklDRUxPY3BTV2pHUnhkci1HU2JrLVBJRE9NZGlkV2NZRzlBa2Eyb3lnbG9ocklFNGw0VnVjekJkUExPd0FvSC1wU0JvdWRISGdtLU55dXFmS0V6YTNGNVhPbzh1TVF5dGwtQWtESlltMG43WGFrYV9vaXFwdVhkNXFETVZYRzc4czBIONIB9wFBVV95cUxNNm9PR2tiNXgyZG45UFIxWFQzNy1GWm03TW9UeUxCYzJ6X3Q3eEV0Vl9YQ1hJZjc3UUtvMk1QRlVGVUxCYUMxNnpJZUJobHpRMTZvVDdweU1WT0J4aWVYbmlaUHlpZTVrczRuay1HZWJHWUtfQmo4a3JCQUtfX0FaeDdnX2pTU3plUGgtRWFuUVdFX3JhTVpXbUN1V1hvSmhrZmVsaWZNT1hXYjFVSXJhMGVTSTdUeXVtM0x3NW5hb2ViSndrMGR5WEFyT1JMZi1DTTRsRjlFQmFleVM2N0xLWWdaTzctVlloN1BiNzR3YUExMmphd1BV?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 15:32:00 GMT",
+      "description": "Sheinbaum rechaza \"visión de guerra\" contra el narco en su gobierno El Universal",
+      "source": "El Universal",
+      "outlet": "El Universal",
+      "domain": "eluniversal.com.mx"
+    },
+    {
+      "title": "Sismo de 6.8 en Chiapas, reportan daños en iglesias y carretera; Oaxaca bajo revisión",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZFltckRabFRYZEdhTFFET0V0aEo0ZFU5UHR0bkYtYmx4YXJVckxhR2o3aFNhZWhoSnZfUzRzQTRvVVJySkxTWFVDdk9OYnZlekh0eHBZZEdGQXhPaGVRaHhhZzFYY0QxaUNrX0ptN1F4Tlc0cFBTRnJ1ck1UQlZkWG5kbkkzQ0lFc19PalV6RUVGZkxMRVdxT1ZuRTdoUGhNN1BBaE96RGwxOE83N3lqNmlB0gG3AUFVX3lxTFBjeVR4UGw2ZEdKUVd1ZHdKMlpxVENoc0doYzBZdnp0cVdLSS13WGM4ZWpfX0NoQUc1QjUtNnk1aEU3dWhtdHQweVd1cDVGRDA0eUszemVkTDZqcEZyMUNVQUJ0MTRnUkNsclhPQkY0eEd5MnpUTGhSa1JLNGNHZHlGanVVRGtjdUo4ZE1qVGlVZnF0ME4yY2tZTU9YLWR0YjJWbkdxTFBLb3FCZ3A3SDNVOXJxb0czcw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 15:18:41 GMT",
+      "description": "Sismo de 6.8 en Chiapas, reportan daños en iglesias y carretera; Oaxaca bajo revisión Excélsior",
+      "source": "Excélsior",
+      "outlet": "Excélsior",
+      "domain": "excelsior.com.mx"
+    },
+    {
+      "title": "Pemex activa paro total en plantas de la refinería de Salina Cruz tras sismo de 6.8",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjQ0ZU13YkNJYXFocjNkcExoT0YtWGc5Y25SbHNQR3EzN3JCVjU4WlJnNmRtVFVMSUw2djduUjlhUlBHQ1lWbEwzRFZSemlNSDdlakpPV0w3ZTBtcUJKNmNKaC00dkxUaXJWanhxQkZSSDdYV1hybG9hcFlIY1FBTVFCblR1alhvZkw0NkZlMXpyVzk1cF9BcWpyRGdqbEg2UFo2RjBtMGZsd9IBrwFBVV95cUxNWGdXaWlNTW1qTmhaVUE1UkktR29Dam50cjA1bUFLZ2lVbjBReXRSWHp5VHRFUXA0YXdFOHdLZ05tWnU3Z0JmeUE5aW9fV1F2N1VReUtVeG5sRnl5c1JzVHkteTk3UDBlRkxJWkt3TlZNZkZFMEo0bnJWUURwcXZWNmpNQkhhMF9ZZE9lZHpHZVZDVkczTWd1WmVGWHdJWGI1UmNnUWdXS1pZNU9kWVF3?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 14:53:15 GMT",
+      "description": "Pemex activa paro total en plantas de la refinería de Salina Cruz tras sismo de 6.8 Excélsior",
+      "source": "Excélsior",
+      "outlet": "Excélsior",
+      "domain": "excelsior.com.mx"
+    },
+    {
+      "title": "Una oferta de $3 mdp y la confesión a una amiga: César salió de SLP para cosechar tomates y terminó en el Ejér",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaUZIT1FMY1YtUHBtYWpNenZpS3BDQmtFSzdNWEdjZzZxWGxTT2E5UGQxMnBkR0FfT2NZT0l4RXJzSFhjVWJHUWU3eG5YamVZNVR0YTlKSEpZSmFwbTZkQnUydzRPeTB6bWRyeHZIdkNkTzl0Z09iU2VRRVJJaEltN1R4RVPSAYQBQVVfeXFMTzQ2WU54eG8xMlJKOUVCZ05RWWhoVmtNVllpZ1l6eXBzcVZwazVyMmpkd0dMYnpReGJYZjJVenpydmdzMmNwOEIwWV9UazB5UnlUMmNiUzJfd1NxSVhsandhQVhydE8wNnQ5Qjl6MWdvdGk0cnZUQVFfWUF6RHJXcVpmNmVK?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 14:52:00 GMT",
+      "description": "Una oferta de $3 mdp y la confesión a una amiga: César salió de SLP para cosechar tomates y terminó en el Ejér Milenio",
+      "source": "Milenio",
+      "outlet": "Milenio",
+      "domain": "milenio.com"
+    },
+    {
+      "title": "‘Empezamos movidos’: Sheinbaum da reporte por sismo magnitud 6.8 con epicentro en Chiapas",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZlBEdlBwZUxqUXlROXFteElMTUIwTnQ5WHFpZ2hLa2tidmJOVW45ME1lelctS05wY2JSTFcwT1oyRmZ0NFZNLUxnMTh4bHRUOThyRWFhb2hkT3huQUtuYzZjdGJqNTduNS1rS0l4TnlaNWxwRmZGTXZYakFOTWtHUnZueVY5S3pFS1hLRG90TExrQkJkTnQ4N2wyOWtKS0NJZXkzYTVnNV9aRkhyQm4xcHhoeUQ4QlNjeTRBcFd3?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 12:45:00 GMT",
+      "description": "‘Empezamos movidos’: Sheinbaum da reporte por sismo magnitud 6.8 con epicentro en Chiapas El Financiero",
+      "source": "El Financiero",
+      "outlet": "El Financiero",
+      "domain": "elfinanciero.com.mx"
+    },
+    {
+      "title": "Revela UIF evasión y apuestas de Taddei",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qOC1QX3JHYmFGUXRhckY0dE9ENWlQV0x0RXV6RTFpMHFxN1hjVS1rNml5M0x6MjlOOUZRNWhmdWc2bkpxd0wtMlJIc3BmWnpNZkNWVUEzQk4yNUpLQWRPbHowUGNSNURaUHM5SVRaMHc0ZUFMVXFUZFdZTXFjdw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 11:01:34 GMT",
+      "description": "Revela UIF evasión y apuestas de Taddei Reforma",
+      "source": "Reforma",
+      "outlet": "Reforma",
+      "domain": "reforma.com"
+    },
+    {
       "title": "Proceso revela el megacondominio de lujo de alcaldesa de Morena en zona protegida",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOWp2Mlp1RTd1MWkwYlJJNmtSLXQzaEZmWEdzalV2UWNPTTdSOUNhdjVDS0FSRW5zbXc5V084X2Yzb2ktaWlKR2xJRkxxRndYOGc2NUo2T2lPTXVIQ29WWHFJUTIxTDR3UE5ONVdUTEl1Zk1JMFVTWXFYUDBNRjJTSG1tUnRkMXJ1NEs2Q25ybDVkSWllWmZ3YTlWNElUNTBSSlM0RUNScUV2ZTRuNHd2dXlhNkQwN2tJbnU3Q2JXay1WMUh4enAzcVFsU2NBNWZRM2RGSkJxNk9pQQ?oc=5",
       "pubDate": "Mon, 30 Nov 2026 11:00:00 GMT",
@@ -68,19 +292,10 @@
       "domain": "proceso.com.mx"
     },
     {
-      "title": "2027, una elección corrompida",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkpXczVmVFlnMllaRUZtd29IcnRNRXFDcnpJY3Z5TU13Nk9kSnZuWVRGRVA1elh1b0dMTVdJQlBKWGZ6Ul9jclEwSkxSOHVFcy1xTXFJMllFNzFZT0g1SExHOWlhYktxSGloZ0RBMnFHRmdIRE54aXRxV1NnYXlQeWUwdUxIUEJKdG1STUNRcw?oc=5",
+      "title": "“A veces nos va mejor con el PAN”: senador de Morena acusa a Montiel de desplazar a lopezobradoristas",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONnV1Sk5Hbms1THRoamRpaU9PWGFzLW9hRmdTVFZqLUJ3NldGSk1GblF5RVdsbEJoOERPN3A5ZVZaOGQ3YWVaYXBYaGJwZ2ttSnRtOTltSDBwYUh1QWZNZkw5cnVsLWg1Y21iTjZxRmZRcnNPNjFBMElUUm05MWhlZktlamhJc1V2ZnlCTkoyamhxX3J6VlktMkl5aFJpZnhhOHJsS2JKUHJYanlibjZHazhRWEZ4dFQwT0RLdlZoY0o0aE9nLXNzdzlQMHNvYVFuMGU4M3FrQ19WQjIweTdDQ3d5WXJqWE1wTkJaTkZR?oc=5",
       "pubDate": "Mon, 30 Nov 2026 11:00:00 GMT",
-      "description": "2027, una elección corrompida Proceso",
-      "source": "Proceso",
-      "outlet": "Proceso",
-      "domain": "proceso.com.mx"
-    },
-    {
-      "title": "La economía circular en México",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNXzBfYTBDNkk5UDBKV19HUWZxSWk5bVVWczl5V2lGSnhxbGtaekJyWW8ya05jSV9CTlBQbTJfVTZpU0phWEt4LXh3cmhrU1BkZ0RFYjZ0akhGc2xGR3JxaHNleEo5bWllMWw2WTNVYTdPTW9pLXFTamJQbm9RQjlTalRRT2NRb01qVVhQVWZmYVRJUQ?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 11:00:00 GMT",
-      "description": "La economía circular en México Proceso",
+      "description": "“A veces nos va mejor con el PAN”: senador de Morena acusa a Montiel de desplazar a lopezobradoristas Proceso",
       "source": "Proceso",
       "outlet": "Proceso",
       "domain": "proceso.com.mx"
@@ -95,13 +310,31 @@
       "domain": "elfinanciero.com.mx"
     },
     {
-      "title": "INE propone multas por casi 300 mdp a seis partidos por gastos de 2025; PT encabeza el monto",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT3VfdjRWaE5RTUZZVTdWUFc3bDNiZGNaR1NRM1k5N1paR3lOdGlBUjgxQ0dmUjBXZmtIaU1nalQyNGNJbjBGZGZ6bGdtMkVLMjBtWFpDd2NUUE5pcDdlYlZiQU0wbzhjYmdVeDRHSFgwZ2MzR2prWC1fMEFEbFZjdVk2U3ZPRHRxQnN2dWpFOG5wUFVVVDI1ZGRzLUdCVXp6VkZBaktyVDJJaGdmM1J5V0RNNWNrVzDSAbwBQVVfeXFMTko2OTV6VlV6YnZnZFpqMTZnOEphNm9QeEZ3eXVkR0Nxam9haWNQRi1nemNvR1RReWtCdm9wYTNDZDUyOThuRjk2YlZZLWl6dF9CRzl4Q3o0SDBSTk1TSUZNWUZGS1hQVW9ZZGVJb3BWV0dMVUc5ajgzM29fMmU1WmgyMHZkREdlQjl6b2pCTkNfemQ2eUFwSkd6bzRmUExTbzNEcHpWSll1ZFdOTVFwYlNJalJpdDhZZ01kbDk?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "description": "INE propone multas por casi 300 mdp a seis partidos por gastos de 2025; PT encabeza el monto Excélsior",
-      "source": "Excélsior",
-      "outlet": "Excélsior",
-      "domain": "excelsior.com.mx"
+      "title": "La última apuesta del PAN",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVFN1d0JKZ0pWTmtWOUhoZEtCVEliZjlPLWlLekxHRHdBY1p6a2sxZEpvSl9qY2lRdmh5WjNLX2lrOTh3WjluRjVUYWxTWk11Q3BuUk5ORi1iXzVKeEVCRE14VXFDSHpGbUlFSFVyTndiNS01M0d4M05DSjZValpuOV80cHFuM3fSAYcBQVVfeXFMTXBIMHJIaEZmZjB2U0dzUlp3OG9jZVdWUFF5VjRNZnd1M0RYSk01NEpyMUVJak9weW55UGhSQmZPRTItVDdOclNLNTdtOWtYaS1wSGRlUjRTT1dvbkRRNGlFSVJyN3RhV2lLTHdtOS1aZ3VobWVSamtTZl9KVlhUbkQ2bXR1eUtj?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 07:44:10 GMT",
+      "description": "La última apuesta del PAN MILENIO",
+      "source": "MILENIO",
+      "outlet": "Milenio",
+      "domain": "milenio.com"
+    },
+    {
+      "title": "SpaceX podría invadir espacio aéreo de México en sus lanzamientos; estos serían los impactos",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcGM1V2wxa0pjMkQxVG5iaXpWSXFJamgtaW5VNHQtMWhsNjhCbjdBMFByQ3lZTlF4MGd6RmdWdjNQRFNtNzctSml0NUFUYXJ2bGZadFEza05jRDVIUXd4bTUxWTFBSHpTZ2thQVVPd1hhLU5laHVKa3lLOGZwTUJHeFREWF9oZW9NWWlXTk9rYVfSAZABQVVfeXFMUEQ2WFpQY25aa0tMSEJiZTFMWWVLcGppalI4VzBKa1ExM0d5czNGQ1VpcWtsUVFlUkVYdFg3WHB0ZmpzN2JiaERYUjI0X3hybmUwWnZ5a21wcjhTX2FIMWpTZExWOGduV2RLMnFlc1dwaFN0Ymp2a2lpdnJwRFRuLTNwVmpwQk01VVNpeWIzVFpQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 07:10:00 GMT",
+      "description": "SpaceX podría invadir espacio aéreo de México en sus lanzamientos; estos serían los impactos Milenio",
+      "source": "Milenio",
+      "outlet": "Milenio",
+      "domain": "milenio.com"
+    },
+    {
+      "title": "Barreras no arancelarias de EU afectan a industria de autopartes en Jalisco: Rubén Reséndiz",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbUJBVS1aMnhua1JETjNJRm5VVlJicUVueWYwajZvbXpabnY5NjRaaHBJZFpveE5ROVFRQmlYOWlFNjVHWXUwdDdfOG02QnI0VTFCRjN6aVJ6TFNBN1pscFdPMUxYZHVycnpKVVJHRVNPbG10dGcwZmxmMFZza1VzTTJJZjltZ1ZxaExiNy1QZ0dYbHVOUS1wSldTdXIyUXJvbkhrQzBsWWR6Mnk2bUJIbWJicnhFNmloSzdHMXFfNzYzMmNzdy1KbVJBRERWTUJDVGNB0gHYAUFVX3lxTE5Ka1FPUU5Qb3ZJVjlIa2M4LWlSREVJRHFkb09pQWV5UnB6Y2NYemFESnJnYmR5d1N0T3FvckN2cUhiN1A2WUZINEpMbURvYkxNSFQwRDlWMzdWS09GN1BISVk2MmhuekZ4d0dDdVZYODdvWU5SMUhYV3BPUHZtSXNLbUpKMXRQQ1Ewa1U5OUhXbGlfLTkyOEZPcy1YTlhkeTBJR0pjTEl4QmROWkV0aUxOdVdmb0xhVXUwV0lMWWZtdERkT0tDV0szbUNDajRpRzVXUDIzXzVvYQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 06:19:29 GMT",
+      "description": "Barreras no arancelarias de EU afectan a industria de autopartes en Jalisco: Rubén Reséndiz El Economista",
+      "source": "El Economista",
+      "outlet": "El Economista",
+      "domain": "eleconomista.com.mx"
     },
     {
       "title": "‘Ladrillo por ladrillo’: Sheinbaum presume que construir casas y carreteras impulsa la economía de México",
@@ -113,31 +346,13 @@
       "domain": "elfinanciero.com.mx"
     },
     {
-      "title": "Delegación del EZLN supera retraso y parte rumbo a la CDMX",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWVISGczcmtWUlFFcHRGbi1qNGI5cl8zak84NHNlWWhWQXpyX1ppb1I2NTlBTGpQLTAwYW9OWlhjUVMtT0c5TmZPNkxaaXhFTE1aY3lFelJaMC1GY3FxZnVxeGdfanZhNkkyWk9yQjR2SDdWOEJyNUtOald0bGlKY2NuaUN6aTdqUWFrUVF5X1ZsNk1fZ2FueTFLWTlDNzVHLTFzMlBGTUpQdXZ3eGdhZ2hSVm50c19Y?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 06:01:00 GMT",
-      "description": "Delegación del EZLN supera retraso y parte rumbo a la CDMX Proceso",
-      "source": "Proceso",
-      "outlet": "Proceso",
-      "domain": "proceso.com.mx"
-    },
-    {
-      "title": "Cruz Azul empata con León y es el último semifinalista (Video)",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdi14b2NKbzg3MFdtMmxIb2FwaWJnQXFZQmNrT1NvZVdMSGVGVjk5d0tMWk1XODE1bEczdnNudTlGVWtqbTV4RDhXdWlNWnVFX1FJYzg5VFpCYWpyLXc3eG1wMURVQkd4X0VPemIxX1pRaFlsUGtHSm5KNTlYc1FJOWpTOEl0WEdweW95NUJ5SkdETjdNYWhaeXhlYU5fNmpxampIN2NDemZTcWZ6dTF2eldoNEMzUHdaZ3BHaWFlLVNtaEZP?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 05:51:40 GMT",
-      "description": "Cruz Azul empata con León y es el último semifinalista (Video) Proceso",
-      "source": "Proceso",
-      "outlet": "Proceso",
-      "domain": "proceso.com.mx"
-    },
-    {
-      "title": "“¿Y si sí?”: Salinas Pliego alude al 2030 tras el triunfo de la derecha en España",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTWlVc0Z3bnlBbFhtMVdJcVZaSXJIS0c2ZE8tclB1UXJFWGpPTkpYLU0zRmJ2WlMzanpFbk9tYnhFZUhIVjlpWGoxb041Ry1uaGtJQlNtdllHTURtYUV1RDVXQXhreDVlWDgwWlVGanhEU1V5d0JncGJ1d1p2ZXhYbDc3LWtXTngyUTFVLVd2RnZNU1hoT1dlYThOeUYtdHExUlgxQlVfSmJ4OEtrc2FhWEktUHdCbTNiSjA3TW45WHZ2X09hYjBLZ3pQeHRMeEl0Q0E?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 03:06:50 GMT",
-      "description": "“¿Y si sí?”: Salinas Pliego alude al 2030 tras el triunfo de la derecha en España Proceso",
-      "source": "Proceso",
-      "outlet": "Proceso",
-      "domain": "proceso.com.mx"
+      "title": "Los 49ers ganan con remontada al campeón Seahawks en la Semana 12 de la NFL",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOckN4TktXOVVPbkxNNGNsVXNzM3dEOUt5ODRSZnlGUGJPYVV5Y3lZV1VQVjNWZGczYThVT0xjTy1ZVnhNYkJKeDJiWTRUZ0xzUlVJM3I2b2JOWGFLUlhqMDJvUzlRV1B5bnBDd0JWclhpSThaNWIyOWhTVWFSRXlTSDQxWlhyakRaZW1RY1FZc3BGRlJuaHNxN1dsRWphaDV6Nk9uLXZ0MEMyRWRsTjBkb3RMWdIBswFBVV95cUxNMTVTTGxJQnVESWxzU2hPczF2VTFLZGFRODRGWDZyUnpxWXNsQ1ptZjR2V3RpblJla0xWMUJ5MldmeUppTTllM2VZMV9qR25ST2JtVVJuMkZLeTJEaUdYanJuZmZQcUJiTllRQ1B4Mjl6TFY4anNoMDN6QjVfeUsyMFJwb1JjRGNBcU1BREV1QmZCaENkeGJKZ2pJa09HWnQ3YWhnN2dSQXdfXzhyOWRMakp0SQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 00:43:00 GMT",
+      "description": "Los 49ers ganan con remontada al campeón Seahawks en la Semana 12 de la NFL Milenio",
+      "source": "Milenio",
+      "outlet": "Milenio",
+      "domain": "milenio.com"
     },
     {
       "title": "Isabel Allende defiende el feminismo en la FIL Guadalajara; \"las mujeres juntas son invencibles\"",
@@ -158,42 +373,6 @@
       "domain": "excelsior.com.mx"
     },
     {
-      "title": "Conservadores y extrema derecha aseguran victoria en las elecciones de España",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNazF2Q2M1OVBEaTFDOXl4bWNIWGprV1FoQ3UtVjNreFhoejRkTUYwbDNSdUUxbWt4enBZX1JPVG5BRXBadjFoVVE4Y0dQOHh6VElBVDJpT3Y2c2RYMUFYR2Y2RDVEdkU0c2JmSzdsRllyWXoyNXRSb1ZDSmdvY3J2dDFoVTFnR05aSXdIOGVkWHRNT2h2Z19UcmJlTHhqM2VVNUttY0pFMnNRdkM1SDB1b0hpYUFGVWJ1akJkcjlIdm9SeWJWZW1oa093aTBDWlktbVBIMXJqb03SAewBQVVfeXFMUEpXaGJ6YWNYVFJDeUlYSXB6VGJ2WXhSTEVSMVVIckdZTmdzOFd4RUxNaXMxdE0xVnVNZml3TktLd3c4UXY0blBlUFFYY1ZxUDF6Q1FEZVRXNVhZTElZTWZRRHF1OVB6RWZsNkR6bDRGQ1U3VGFaSFg4Rm5jVWdQYnJLRHlqbWF3MV9rQi1NVHkzc0JRaTFOZkdJeUN2a192QjJpem1qbHNJdGZtZTVXMlRVWjFGMlI2SFFINDFZeFFHblVsamRJeVJhZm1CUmpwb2Fqc3JSRnV6czF1VTVMMUtvX2NOejVWYnpuZHU?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 23:50:00 GMT",
-      "description": "Conservadores y extrema derecha aseguran victoria en las elecciones de España El Universal",
-      "source": "El Universal",
-      "outlet": "El Universal",
-      "domain": "eluniversal.com.mx"
-    },
-    {
-      "title": "Ataque armado en campo de futbol deja dos muertos en la colonia San Gabriel, Irapuato",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTXlWdUFMdS1mYzl6eVdZamVKbExLMUg3M0JRdzluaUZBTGpqSDhNWXRleGxJc21lSFg0REhGcGY3MnM5MUNMRzNsMkFHUkpOTzUtaUNMNVozMXhUN2hkQjJ1ckV2U0NZNENDcDc1czJaMlNiQ1hZSHpKbkNYaXpreTllUmJVbkQzcDJNTmloSXJkYnlsNzIxRdIBmAFBVV95cUxOZFhTc3o5UzZxWHpURzVISFQ4eXM2dVBhdjNLYWdqSHpBUWlWRE53emVXN3o5TVdobzlDczJSWlltS05iTHVvUzVhR2ZQQ3hnbFotajRlTVJ2NnBHSWZENDNYeG9aZ1RXalVEWUs5VGlyZ2pQaGVJNGN1RTgzN1ZnTnpkanp4THRLTFVDZUxUSXgwQ241QTBjSw?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 23:44:00 GMT",
-      "description": "Ataque armado en campo de futbol deja dos muertos en la colonia San Gabriel, Irapuato Milenio",
-      "source": "Milenio",
-      "outlet": "Milenio",
-      "domain": "milenio.com"
-    },
-    {
-      "title": "Noroña acusa a alcalde de Las Choapas de cargarle cuenta de restaurante; pedirá su expulsión de Morena",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOGdwVEtoUG9ZMEFId25UdHlEeXBCbkpsSm5VbFAxSDQwNUZ4N0VmSW5sWHJVaHZCWktGWkVoOTBXNVFhMEtlMjBsc0ZIeDVRcVhZQ0dLRk52OWtKbjNQbG5sSHRWWlJSOEJTUlVVdUNYM3VxYkc1X3ZLQjk1cEVaS3QyTmJjTlZua2VGeUE2QmJ4WTdIUFVFYWZPVkpyZHpfemFWeDBxOFFzNDE5Z3ZLZWVJTVZsT1hYbnpUMmJlSmd4cGNZY2g4ekRNU1h1b1UwdnJaakVuNA?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 23:22:12 GMT",
-      "description": "Noroña acusa a alcalde de Las Choapas de cargarle cuenta de restaurante; pedirá su expulsión de Morena El Universal",
-      "source": "El Universal",
-      "outlet": "El Universal",
-      "domain": "eluniversal.com.mx"
-    },
-    {
-      "title": "Puebla obtiene reconocimiento internacional por mecanización del campo",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd1ItT3pwYkc2UHc4ZGN3S0xvRDVhbmJzcGRkbngtXzItWlRndVg3UzZMZ0djS2p6WU4xbVFoSmgzcEhLeksyYmIzVUJad0hlZ1JWb1FKWUFwdkdtbUZJRkZJVlN4cl93ejAxTDBIdGFTS29BSDNOazdLWnp4M0VKZmFISFZiMF9Lbkl0TVpjOWstdTN6WHpaTlhxZmxFNUctaV9nc2Rzb9IBrAFBVV95cUxOcFluX0JEZmVyM0VocnhfRnN4Q3FVSXhwUms2ZEVJX0ZDODVOS2RFaUdxQ3VaWVFXMWc2N0NQYUotNG5aX1Vrby02dUp6aG9pYnYwQWR2d24zWm82Njd6Sm1fSXNNeS1GSmlQOVdieEdzanNGeDJFbnRRR0g3aURVTC1XQW9ZVHMtbG5tNDhsS0xTT25ndUdTVGRaRk43UWszSEpFYU5BNnpCZWVm?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 21:28:28 GMT",
-      "description": "Puebla obtiene reconocimiento internacional por mecanización del campo Excélsior",
-      "source": "Excélsior",
-      "outlet": "Excélsior",
-      "domain": "excelsior.com.mx"
-    },
-    {
       "title": "Segob garantiza libre paso al EZLN: ¿Por qué se retrasó la caravana a la CDMX?",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQODNhLWpVN1ctU1VyM19ESktXQmhKQWZWR0xnalRja09uZ0RBLXUwMkFUYzBjSlRrMTU0X0pQOENRalNYVXBLMGFfWTRRVFAwVFBqV25YdUg4TmVBU0dWWkV2XzMwQ1RDS2JGMlJnSmxiclZraE9jV2dTVVRELWtyOUNMZzRpTENVYkxGdUVHZlBYSHBNVHZHdWFFYU9MU3lPdlNhVUlBZmludjJBcWJ1dzB5SnB3cVZuVjdGZGhyeEdsakVrWXAw?oc=5",
       "pubDate": "Sun, 29 Nov 2026 20:38:36 GMT",
@@ -203,40 +382,13 @@
       "domain": "elfinanciero.com.mx"
     },
     {
-      "title": "FOTOS: Más de cien vehículos fueron incendiados y vandalizados en captura del “Chapo Isidro”",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdTdpd1J6eWZpU3ZGTXJiWWwxczk2bE81YzRULVpndW1xX21rZDl0UER2RjhLNVdQcV9UWk1fQ3hiMnpfTHp6ZENDemh4WmNkM2tEUHUxOXJVaUwybVpER2FzWGM0T0NLa1lsRHBWVnNSM0hac0xsUHlQd3QxVFhDRlFoWlJOYmFvdHY3SUxRWnBNbDh1a3ZBMUxDdWVUR0VvQWw2TVdEZ1h3WE4xaEdVTmN0ZEtudEpxb09QT192TGJOb1p3VVA4OXFManZWVzRyOXFsekpZOXRnMkhTWEdadTd5dWZ0RHlfSU5rQ2c5QjVDMWQ30gGIAkFVX3lxTE9tdkpRbkJOQmlFSjRiTjJUeGRIdVdCODFZQ3NMZ1hfYk0yTzNON3kzZjFzdGQ2RzJOcVM2V2dlVUJyelVON3dkZHhaSTZhQl81Y1l6dkpCM2ZPaGZmWlRTU2RWNU5ibHJwR1hwSXNNaThmS09DU1k1VnNGNk1XcElxd25URmFNWTBGeVphcnhrWE91U184Y1RrSWFRYWZfZHZwWGx1Tno4RXJoaHVIZXJMcFBMdVl6TVZ4WC1aYTgtWmQzdjVwSTB2MHJjLWF4WHJyS09rSU5qdHZpTGRtZzBvazZSQU01TlRyTWR2X3RpRUJ6OUJ0eG96RFVjSlhQaXpzTU01VGVOYQ?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 20:09:25 GMT",
-      "description": "FOTOS: Más de cien vehículos fueron incendiados y vandalizados en captura del “Chapo Isidro” El Universal",
-      "source": "El Universal",
-      "outlet": "El Universal",
-      "domain": "eluniversal.com.mx"
-    },
-    {
-      "title": "Sobrerrepresentación legislativa: ¿Realmente Morena tiene más diputados de los que merece?",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQlFEaWkwMW9xenM3ZTdxbFBlUUh6dUFPbkpEZ3BIU0NhN0piQUtKRG5ScDFsUnRxTG5qNGJfMWJENEgtT2k2UFBZS2FjS0NmRjdONkNsUE50UWtZWGQ2WkZ2QmpmVWtOV19mUVNndHJIWTRZR042amYzS0x3MHpRWVhIMGttUjFDNzB3MUt3VG80anl3OWh4a0xoZkxFTDBrLXBqanRER01lMVBuT0NGcVZlZWtMak5qM2xET1ROcmN1WDd6VVJzblFRZUFTMTVYUjl0Y3R5X3h1X2x50gHwAUFVX3lxTE5mb21oR3RyNkFMdm9qWmo5LWQwRkVOUERfdHBLck1aV2F2S2xPMWlLYkR0Zk5LS1gwSVF1dlY5VFVYOVVNWndMVEIyTFVoeU5BaC15UlZvemlRejhHU3pCQUt1aHUzOW9JdU1kaGhkQ3VDamdNTmR1eWhEUnFYV1o4MmIyRTBpVnRfby1aMFZuMnFWSmtTZ2tFS3NRNnVKQWNpX0lPaFB3by1EUWdhdW5zWmpjcW4zdnNHVW00SUF2ejRDMDBwTHUtTFp1eUhxQjdmZGtvNjRoT2FfMkRVMDdyd2RTdlBvTmRTS0hWdjRxQQ?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 20:00:29 GMT",
-      "description": "Sobrerrepresentación legislativa: ¿Realmente Morena tiene más diputados de los que merece? El Universal",
-      "source": "El Universal",
-      "outlet": "El Universal",
-      "domain": "eluniversal.com.mx"
-    },
-    {
-      "title": "Iglesia pide al INE evitar sobrerrepresentación en el Congreso; ‘No conoce la Constitución’: Noroña",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNb2k2NVNsWGd5d0NScTRnaldlWUI3V0VmQ0RIUUltTGxuVGVUdzFOeVBub1FfTEJWV3JjbHd4ZERrNWtnTnY5TkU1dWRMQy1nc0YyR2xiMGpfUWJmbGV1NDZHVVFrUzJoY2JrV2lTcmRIMlEzaFNlNl9kMGVYT3IxeEdYUk5DTzNJTGw1bkF6alYtZFBVdF9VblU2anJMQXEzWmFYV3J2Q1lYY2ZJcUlCN3FYc1Y2d0F0eXk3MFMwSldyaUxHdzl0dEhkQmkyUlBfVERjZkxfOV9JMzgzcjdkRWpB?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 19:17:51 GMT",
-      "description": "Iglesia pide al INE evitar sobrerrepresentación en el Congreso; ‘No conoce la Constitución’: Noroña El Financiero",
-      "source": "El Financiero",
-      "outlet": "El Financiero",
-      "domain": "elfinanciero.com.mx"
-    },
-    {
-      "title": "¿Sánchez o Feijóo? Así avanzan los resultados de las elecciones en España 2026 en tiempo real",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYlRDSGMxeE1XSnR6WWFMUFdmZzF6VTZ6VWJYa1JXcllpS0RXSnVRc3oxWDhWbThtUXFRdXlXdms4Q01hUXZjNHZIWlBRWHRGcmhCN3RNMU04TDNhOXNoZVVYcWxDSVFsaUE0NkJFUWVsSzZjYUdjcXdsTVBUZ1plQjBuVXNJODNpeDZ1Smx0d1FCUXRldEQ2cmxwOUtROUtIWVHSAaIBQVVfeXFMT3lHMjdieVhKeUdXYXQxLUEzSVFud3MyTl94a1Z1MmQ3ZTZHU2JnaG95TUh2VDNwTTNONG9nR0Y5bGpiSGFaTDNVYmotVU9BNldId3VyM2Vpc1FMTnl4UkxTR2t5eVc4UE8wT1dPWW1GaHc4YXpQSk1FaTNOeC1HTUx3UVlyUjRPNnBzaGl0anRLWG4zdWUyenFBNGVkNVJiYlNB?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 19:17:00 GMT",
-      "description": "¿Sánchez o Feijóo? Así avanzan los resultados de las elecciones en España 2026 en tiempo real Milenio",
-      "source": "Milenio",
-      "outlet": "Milenio",
-      "domain": "milenio.com"
+      "title": "Planilla azul gana la dirigencia del SUTGCDMX para el periodo 2026-2032",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX1U3MzllWlc5OG51UzJVYlRTMHZFdTV0NF84ZUtzWHI0UGtNenBqbnItcnpJOTA2TjBGcXNQWG1IMkRibkpDY3p3LXItMjJwVGF2V2hERUtfMTNxYWNsUEFyMjRWVHQyQ1AtSDNRS2lvLUZwS0lHb1cwVS12Wjg3ZHpmaWw3ZXlHdU01UEsyOXdLTmY5S2RvU0QwWk9BUWU3WHIzVTVKZTc3NUNXRU9Uc1NmY9IBuAFBVV95cUxPZVhEaEZHSng4RFVSQ1FOX3VqLTB3dFdQRE16YVk0Mk1HekVTekJLUV9wc1BsU3pPZGxmTFhlM0VORFNVUW9IcDMyZl9vdG1XWVdDc0doc2R2Q2NRX0tIMVUxckFYbnd3WG1sbHFydFk2Ym1vNjd1WjBhaU9POUZhTmNXNm43aExmTHJTNWl4RWVGcDlzTTJCLXl1TktGZ0pBd3dRNEdzdmNOczBXblVJY3Q1ZzQ4QWNn?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 18:06:31 GMT",
+      "description": "Planilla azul gana la dirigencia del SUTGCDMX para el periodo 2026-2032 El Economista",
+      "source": "El Economista",
+      "outlet": "El Economista",
+      "domain": "eleconomista.com.mx"
     },
     {
       "title": "Cae en Querétaro Sylvia 'N', alias 'Chefona', señalada como líder de una red transnacional de tráfico de personas",
@@ -284,40 +436,22 @@
       "domain": "elfinanciero.com.mx"
     },
     {
-      "title": "El luto y el amor después de la muerte: Siri Hustvedt reflexiona sobre el duelo, en ‘Historias de fantasmas’",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNak1rNmVQdXRCcWZuR1F2VS1qYU93cUtHWmVvWDZwUERCbVB1SVl1T2ZSQU5uMkRzUDlyRHBUZTJrempPVXVSejBVdk5rY190YWJRbjhwMjJlNk5iNEJ4SjEtUlplbGd3VDQweWVVdGFIbllkdXdnZlBWd1NqdGlDNnpkVGM1Q2JuOTgyVjZvbkw4UVJvZkVHbURJdVFlWVRtcWVIWGFrbjhJaUE2dGFFcHdBWjNTRjJTSW9ZenRiZG83TWNSUTg2cXhHYzFGQjZ6WnRZbkZnTTlqZXVZYTRNbHV3?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 13:59:00 GMT",
-      "description": "El luto y el amor después de la muerte: Siri Hustvedt reflexiona sobre el duelo, en ‘Historias de fantasmas’ Aristegui Noticias",
+      "title": "Iglesia católica pide al INE evitar sobrerrepresentación en la Cámara de Diputados en 2027",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObzZTTDVhYUR6MlgzeVV2T2wtUVpFa2NZazZYYmpXS0MyZFRQY1lXUzNsMjkyX3puanlSdGRWZnlDdzgwd2tEYXNnMkhFWXRPUzV6MmVOZ25fRVhkR0VVclk3Z1M1c2hJX0dJT21kRmVOMDlHRE53LW9UQVdRNWhBZHpLVGhwM2JRaEZReGdCZ09ic1FveEl2bDd4cXExd09PQ1BVSllMbUlBXzRMSERRTm9zd0dlZHhTaHg2MWI5RmVtWXBwNW05dDFnVk5KQQ?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 14:22:00 GMT",
+      "description": "Iglesia católica pide al INE evitar sobrerrepresentación en la Cámara de Diputados en 2027 Aristegui Noticias",
       "source": "Aristegui Noticias",
       "outlet": "Aristegui Noticias",
       "domain": "aristeguinoticias.com"
     },
     {
-      "title": "China advierte que la \"reunificación\" con Taiwán es \"inevitable\" tras avance del oficialismo en comicios local",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnl0V05qOHB1cHhmaFpheGtuY0xRejRQUzAxWkxTZEVWNWlSdVAzUThUcnVpQndUWW56Z0Vub2ZYVlh5NnY5bXhWMHk0OS1ab1g1UFNCMDVqSmYtN0FrVTFhOWJHNWxzSkdYNFR5OGxGVWJkaHR0S2JteHhOVmxvTXZ1WmdETGNzcnFRdnhmQkFPQW9lRm42a2MxWdIBmwFBVV95cUxPUExOZDRVTEhja0RwQWpZU2k4aTZ3aGRza2VwX3E2cUFHRVYzaGplYm9qb21jUFdDT0hGVVJlaDdwT2UzMVVlcTNqU2oya2Mzb28wNjRUekpscHN5WWI1WFpTdVpsRW10UmY2VHI5MVN3N0hWT3VYZWFJQThKTkpnU193UnBGQktwcGx1bm1nTEYtcW13QnRkN21jRQ?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 09:30:00 GMT",
-      "description": "China advierte que la \"reunificación\" con Taiwán es \"inevitable\" tras avance del oficialismo en comicios local MILENIO",
-      "source": "MILENIO",
-      "outlet": "Milenio",
-      "domain": "milenio.com"
-    },
-    {
-      "title": "Gioconda Belli recibió el Premio de Literatura en Lenguas Romances de la FIL",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkZ2dWQzcC1nek52WVNuVXR1Z3hLd0R4WG9VY3o2ekQ0aVhVV3NuTEZyaGJzZlBTaExLRHFVdEljMnFFeFVmcTR3OEpvMDBfU2NLYnJDRkg5SHRPbUhIbHkwQnVwaktBczU0dm5tSXJFUUZTTHA2dkRHdFRsQ09EVnc1NXlsZGw4QjNlQzhsV1B5allJcXZheG42VHE3OU3SAaQBQVVfeXFMUHFzV0E0VE5xUjUzdDFfM19JZHNxdWI0cDNOeV8xd0JDZVlNekl4UkVzYUdzTmZpRXpua25UYXBBc3ZyNGNqNGt4UmxkV2xBaThSRGpjakM0WjBqZnJVYVUzcEptN3lfTF9mWXY0aGlpdVJXQkh0V0huWDZLTGhlbUZFV2ZQQnZtaWJRWXp4QW93ZHc3eW8xaG9TV1AxVkFnVVZsTFo?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 04:04:36 GMT",
-      "description": "Gioconda Belli recibió el Premio de Literatura en Lenguas Romances de la FIL Excélsior",
-      "source": "Excélsior",
-      "outlet": "Excélsior",
-      "domain": "excelsior.com.mx"
-    },
-    {
-      "title": "Vinculan a proceso a “Chapo Isidro” y dos detenidos tras el operativo en Guasave, Sinaloa",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREJWVVI4VDI3VVBpZ1d2bjBLVnFwWF9zQkNqMjRxdkNYT2doRWdVQl9NXzZKSG1oT0wtQ1gxRVAyblQ0Tnl5d0c1c2FXME9iWHV4N1hYTnF6REZfWTlOQUdyQWVSTWllWDhOYlVmWndhZ2hHb0pKdm9Bc3dTZzJwemoxaF9XYkN0ZFVsTFBSbnVUQTJKcnh0S9IBngFBVV95cUxNaXQyMUplMUJoUDRLZ2k0UEF6T0ExejNFRFRLdnVuYXpzS01uZWVGcG9VdXpURjkzRi1oSlhBOFVtcXdrZklPNVBXYV9FelpHUTF2ZUZyUEQ0UXFuU25xWjQtUmhLX2tWUkRTaUJhNzhmTkdQT0I1b2ZkNFM0U2V5VjljZlZBMmtrQXVkQk1aX0NBNVdXR2ZMekYzdER6UQ?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 02:15:16 GMT",
-      "description": "Vinculan a proceso a “Chapo Isidro” y dos detenidos tras el operativo en Guasave, Sinaloa Excélsior",
-      "source": "Excélsior",
-      "outlet": "Excélsior",
-      "domain": "excelsior.com.mx"
+      "title": "Temporada invernal e invierno astronómico, ¿cuándo empieza cada uno en México?",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQzJVbzkxUVRYdjJaVVA5bG5LZDdvUFJZTHhiWWtGN1YwZ2dUeFBHNnluS2tZdmw5Ty1wZDFZUWVvNThvRWdEY0hudlk5Z3lIUGl0Q3VlOGQtWFZoVUVEVVpEVVpzRUtidUxKVUV2OHk3WlVrbENjNDdaSTBsR0w3M2JRemJ0VTlBTkRWT1Y0MER4RmxkbXJ0ZkhjWmRIVzkzN2NXZkVySnJKQzZUSENPTG1MUDctTFpRV3fSAb8BQVVfeXFMT1B3UHNyQnFjSDdZRS1lcVRUUkFCNGNwNW9WRDVfcE52REJqaXVxc1FILTdiNVNOUzZIR0R3bUZvdlFIMkh3U21HbWVNcnFxSC1DX1l1c3hURzFMUlVsNGREajFPNUVIcHBCTW16Q20yaGwwZWxzMk90LVMxQXB1eVN4cWpMRE1tbTRPeEJ2UHlsdk9IQnlQNVZOX05xTkEzX3I5R0I0QWlBWW1JUXFkb1FqdjVnSlV6SnpOWkZuZjQ?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 12:00:55 GMT",
+      "description": "Temporada invernal e invierno astronómico, ¿cuándo empieza cada uno en México? El Economista",
+      "source": "El Economista",
+      "outlet": "El Economista",
+      "domain": "eleconomista.com.mx"
     },
     {
       "title": "México Femenil clasifica al Mundial 2027 y a los Juegos Olímpicos 2028 tras vencer a Haití",
@@ -329,24 +463,6 @@
       "domain": "eleconomista.com.mx"
     },
     {
-      "title": "México captura a cuatro individuos presuntamente ligados al tráfico de personas en Querétaro y Tijuana",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONlRtWFZ5WW9kd0FwRHppc1ZUcVl0YXdtNlVkVEdaaFZmUnlScWlUaGZuWWNBdmIwc1h6bjY1TUwwUEllV2E2ck95U0c5SzR1M0ZjT0hzMTExNTBvcUZlOFFtbmJkUGczSVVoLTg3WmhpT0JMN0NCR1RDcGpoVnpXZ1FUbjl6S3BhZURiNXUyYkl0SndEQU5NbWVDc3FCdDNWeTIwZ0YyWmRxRlNObDN5TWpEdlU5Z2EtYUdqMzR0MVlqNlJ4TW55NTczQjdGNHJqeHVQZ0ozRFBkNGFMUW5UZDdOUzlLTXdz?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 23:06:40 GMT",
-      "description": "México captura a cuatro individuos presuntamente ligados al tráfico de personas en Querétaro y Tijuana El Financiero",
-      "source": "El Financiero",
-      "outlet": "El Financiero",
-      "domain": "elfinanciero.com.mx"
-    },
-    {
-      "title": "Sheinbaum presume récord de refinación de petróleo con 1.45 millones de barriles diarios",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONGo0ejIta2dBMGxTSHp3b2l0eklfSHRkSm45a0tjTjFaTUtyckFaOUxBaUVSdWxQRHB1amlMX0xVMjdxTXYzY1BpVmtmZlpvQmhIdlJHcmVJM2FrdGZuSkVwV0thb3pGY21WZENmZXdCX1hvTE0yUnN5d0NEZ0pZUm5jbWFPbDZ5RUVwQTh1OHdtXzMyY0cwamgtWHlueGVNbEtaZVltWGdWZ2dpS0xoTkFJeHZoQVUyQnZKRHluU2trQTN3dVJhdnN4eE44Wk8wTmhNbXFTTEE3dw?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 22:01:00 GMT",
-      "description": "Sheinbaum presume récord de refinación de petróleo con 1.45 millones de barriles diarios Aristegui Noticias",
-      "source": "Aristegui Noticias",
-      "outlet": "Aristegui Noticias",
-      "domain": "aristeguinoticias.com"
-    },
-    {
       "title": "\"Welcome to America\": Exjefe de la DEA pide que México envíe a Rocha Moya y \"El Chapo Isidro\" a EU; sería \"un mensaje contundente\"",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQ2FkZGlqSUtBZV9tZzFnWjRKZEk2OGs5YkJBMVFabGZScGZIV3NrRG0ySi1YVi0weUEzMHZEeHVJa3JtMGg1cVkzR1dPUXZRLXBycExCdUVlZ1h4OXFOdEtxc2toaFFoNVVqalZZOTBpMWxldDl1U3VQTVpXMFpXYnJNSkp3YzM4TDU3Ym13TndETG55MVExallreU42d1RLbkdvNko3ckZWN1ltSDVScGJlRDA1R0NNLWFDRjI5N2JuZS1FeXhRTVl6TjFzcjJ3Q3JPRFQ5bWN3ODBLNnRLUUNjTUR0cXlqWnZaVUpEV0x2d9IBhgJBVV95cUxNcnNuM2F0Rmh1VmhFX3NXb29mOTFuM0VwZmtGNzUtUFRBSVpXRDFTNlRRZ19WN3JudkdQTElGa3pxaVhMbG5YQ3U1U3piUmkzUUo5cmNqcVpOU2Q4SFIxU1hibmtsYjd0ZnFqSGVZcE9fb0tOa29CTkFMUFVQME1JV3dFTHZvMDVjRU1wM2VDZDY1cURDWm9LcVNFdEpwUi1aWjVadGdWQW5QNDNCZ2dsZm5BX2Vyd3NZRDRqZmlNanhRaGJLVTBVbE82OXVRRXlINlpnNzVZQTR6OWs0WGtwNGhtS0kyXzVGNEdXb1ZJNHdaeUZTMjdwOF9mcWpXa2FNajVjeUl3?oc=5",
       "pubDate": "Sat, 28 Nov 2026 21:20:00 GMT",
@@ -356,49 +472,13 @@
       "domain": "eluniversal.com.mx"
     },
     {
-      "title": "Relatora de la ONU llega a México tras prohibición de visita a Costa Rica",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVjdPM05EcG03M2dMXzRaLTNPVXlYcm5XdUY2bVR3OS1wTzB0VUdsSkQ5R3pJMmdNekUxbmFkT2djOVJVdjF0WU83YjY2SkxERG1KZzFaNDk0WkNOc18wSmVNR2U0ZEg4OWVxb2pwVzYxWjd6QU5paEhZY2RZVXJBbjhkOE1TZ0xWbjhKNWs5UkhyS0xmTUF1M3d2WEJ0WXRVeGpIVlV2N2Nib0F6X1c2SEpmTFFrRHQ2NXBSNUpLUjBCd9IBxwFBVV95cUxOQy1KTTYzMUhDU3lELWpPaXMxZXFXSlpaMEZSaUVYUjZpdU1WUHJXSzNyYnkzNU9mbXFqYUFKWlNlOXZZT1A3QzJXUDZEcm9Jc3BubVVpZVJFUFkxQ1V4YW1sQlY2T0lrdzJPU3ZONGxuQkNMRlZBSklidXpEZk82MEt4dUtfclRaVzVvU29kVjB0aXBNV1FDU2hHN0xHaXhXTXNTWUMzejIxcy1CQnpsbldfQjk4M2hDTGNYZTdhUjRPZS1SeEZv?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 16:48:29 GMT",
-      "description": "Relatora de la ONU llega a México tras prohibición de visita a Costa Rica El Economista",
-      "source": "El Economista",
-      "outlet": "El Economista",
-      "domain": "eleconomista.com.mx"
-    },
-    {
-      "title": "Llaman a Fiscalía de CDMX a investigar denuncia de Ximena Santaolalla: \"el tiempo no disminuye la gravedad de los hechos\"",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTUZSSHRBQ2tFamJPT0FxTGJNdm1IZVU2VnltV1ByeG03N3V0SWg0SUZPZGF6emVzY3lxZ1dSOFhxdkN3WXV3UXg1OUdvREd0UkdiX2hUVUJRZVVRT1lSaExfeEc3NWNGMDhoWWVzU3pBLVdnZ2hKYWZHejM0MTg4b2FJQUctOHM0UVlnamhVQ2REbzBWendqdmVKZHdsaGFWZDNxbGQ4UXZZQWNRUHlSZ1Nwd0FnNFRwRl9NOWRha1pWb0ZkTC0zU3BKc0JxZU9fX0c0eTdSRzYyaHpkYXR5dzNUa0Flem5mVFI00gH_AUFVX3lxTFBraXdIVG5mRjgweE0zbmQ2akZpMHhkRnExMUJUbnJrdGNzc0JTMERHNnl1SE1QZVFka3psM3lnT2xtZlZ0b2ZJa3hrT0NVVTJkY21KYllSbjdFSmVVZEtIbEZCcHA5V2Q3M19rMTA1OVo1dTRiRmlOZjNXaDB0akRzNzYyUFFXWXNzSlJHOHRQTTV3dTJoNjFCcnlQaHFqUGxWd0hjYy05Um9ORS1mX3VDeG0wdVJtMjI5VW9aUlh6Z0x6eHFpVk9Bank2dGlBcTlWWG1Hd09PZ3kxelptZ19iSWU4dmpkUFFudGpuOFhydGdkTU9CRXpMWktjNXItQQ?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 00:15:00 GMT",
-      "description": "Llaman a Fiscalía de CDMX a investigar denuncia de Ximena Santaolalla: \"el tiempo no disminuye la gravedad de los hechos\" El Universal",
-      "source": "El Universal",
-      "outlet": "El Universal",
-      "domain": "eluniversal.com.mx"
-    },
-    {
-      "title": "Wall Street cierra semana de ganancias tras el regreso de Jensen Huang a Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNajl6WUhwQUQ1ck9sRjFWMGxvbnRxR05QRVFRZjgtcXpMRmZsdm5uT1Y0UldsSzNZV2Nicl9fRW1wTlFvdmF1VlFnT0oyVWJPbGR5UjlNbnRWbUdSOS1xZGt4Vy1YRDZtT1lRNVBaX2FObzY0VV96cnpocE9vWlRFVEFvMjhxUXIwVzcxa3NsdkhERkxRRFJabkxYUWJ6NmZ3UldjaWxsakNXNHcycjVOSHFPS0Q0MVBwVDVVSGc3OVNSOTTSAcgBQVVfeXFMTkg4SHdDX09mSFl3UVFDV25qMDdOMnM4M1BKVGRsRWRtS09ibTBkWGRsaTZkbk9mYWFESG41LUh1UVRnQ0RkdFRNWEJ0Wm9tR0c3VzdzWWs5cjAwRnhKSFgtd0Z3aTJkWGpUakJENmJkU2IycGVEOWZYN3JTOHk5WGRfZ3JkNjByYWUyOTBPWHRWbVZCN09CVHZHVTBGM09LaWN3cG5lTUVEZnhpc0ZnQjdnV1FfMFR3cTc0SFhRSUg2bUw3LUdDY0Q?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 21:45:55 GMT",
-      "description": "Wall Street cierra semana de ganancias tras el regreso de Jensen Huang a Nvidia El Economista",
-      "source": "El Economista",
-      "outlet": "El Economista",
-      "domain": "eleconomista.com.mx"
-    },
-    {
-      "title": "Relatora de la ONU dice que Costa Rica debe responder por falsas acusaciones de terrorismo",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa3dsUnllMDVfbGx3Y3pzdk1pVkhWaWNJX2c3VDhRRldfYTgyb09hZzBpNlAwSnZnRl9uZDF5OVAyU1ZtOWJONkdaR29uWVhqSG9aQ1djVTItQWx0NnZwc0pxWWwtT2M5RTNCR19leUk4MzQ1Ml82OUNhOHNMSWJYTjFuRXV4MTF6RGpXdlRza3A2a1ZfSHJRVm5rVTVUbUlLNG1CalUyWnFIY29ZZEtzTnJ6LTVFZW9uQ29rNDJXc0g0TWEwaUFDQ1NoOWNVV1k1R20yLTZJNkp6QdIB3wFBVV95cUxPLU96ZWtWSk1sUzNpQmdwUlhGX3hHUUdCQWx1Unh3SlpzVDBRcnVOdndVOExQNlAxaGFwOUpCN1JRTlRNY3BRLTFpOEhVSFd3WjVyek5jUGROM2RqMHZlMXVqQjRVci1janhnei04Z0ZCcTVfYUo5ZWhqbkI5V3lYY1YybFNGSGNFWnpuMHB0WEpKVmVzc1FEbUJYalc2aUgzM1BUVXNObVk4RFQwWUt5cDd0THdwN3RPYW5PZEZQWnd1ZTRobzVoR1lTOE1Gd0pYSm94VkJ1QlgwUlpOUXlF?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 18:47:19 GMT",
-      "description": "Relatora de la ONU dice que Costa Rica debe responder por falsas acusaciones de terrorismo El Economista",
-      "source": "El Economista",
-      "outlet": "El Economista",
-      "domain": "eleconomista.com.mx"
-    },
-    {
-      "title": "Oficial: Gasolineras y casetas ya sólo recibirán pagos electrónicos; SHCP determina estos 2 sectores como estratégicos",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeTBYcVRVTHQxc0xaT0hTX0JMcDB2aEcwNmlPSnNGTV9yVE14VW12SWstdjl0cm9fSXZHdS1Bbk9wTDNDazloZWVaZEVWSmJ2ZF9OaUFXZUs5a0VSOW9SeXdqbUE1V0M1aUJjeXJvcmVlRmIyYzBDT1NzTnF0Ty05TWVJbWl0cmVQbllBeFhENF9YNEVJZ1RSa0lRUUNPQjl2ODZuVDBNaEdfRkRaMFBlbDlzLUVoQmVwT3FUa05MVVJ3Snl2MjdwWXZLUmlmd3dZTWotajE4ZTNpMUF1MFBxVFowZGZpMHhueTJqVFREOUFDUlhQYjBDU9IB_gFBVV95cUxOV0RHQWx1UF9KekdXLXg3MzFJQ1RLbVFxVlZwd2s5SERvYm0wNWNXdllleFhvXzZ4OEJDVlE5VWFLNTNQa0dVTmNEc3ctenlzWVVSRkpZZ0V0eWI4QW1FZnB0SWdUamNZcEpPYTB0MGNqN3N6Um9rWnpZTkRtaVRXajZLWnk2OXp2YnBlalJJSFNkZDYyTk1VTmJQMGg0WmZ4Y2lyQ3ItLXl5M2FHanNFS2d0TkdObjA2TzlIUlNfRUFsRE1pTlZGNVc3QjJOSmVLVkR4OWNOb3JRSGZOa2lZVEVfc3Q2RS12UllxUkMybFhIRnY0QU9OcWJUS0JHUQ?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 12:05:53 GMT",
-      "description": "Oficial: Gasolineras y casetas ya sólo recibirán pagos electrónicos; SHCP determina estos 2 sectores como estratégicos El Economista",
-      "source": "El Economista",
-      "outlet": "El Economista",
-      "domain": "eleconomista.com.mx"
+      "title": "El coco de los fascistas",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZmxjcHVMSW5VQXZ4ZnpZRGxlUWRYX1VnNk9jWmlnUWtvbGZpNnpHTlFCYjNmWkU4QjRhNEF6bzZ4S3FJdmJIWEVWbTJVa2NEck5yczgxUjNSelZTTjhoUmtqbk4xbXpJUVVEVUN0UjJVaXYxLUZRZG5ZMlpaQ2ZVTFZReXNmVFAyNkt4Q21BZ0xNQTRDSDJiTtIBmAFBVV95cUxPbjFPYW41MUFrQzZMaHFGVTRSdUY0NVZIYl9aV1FoYjVkOFFEZHplVkQyRHJtOVFVMndKbWZNSEtSMzZKbG82VEZrUl9CRldzRDB4NWVfc2lKck03V1hMX19CS0E1RS1jck12ZmhnRjIwTDBITUx5Z3dPLWFXZmF0bE4xa1NHT0NKSTdrajBDS0ZucGt2cEVCUw?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 06:01:01 GMT",
+      "description": "El coco de los fascistas MILENIO",
+      "source": "MILENIO",
+      "outlet": "Milenio",
+      "domain": "milenio.com"
     },
     {
       "title": "Seis se pronuncian por aplicar votación efectiva contra la sobrerrepresentación en foro INE",
@@ -410,49 +490,58 @@
       "domain": "aristeguinoticias.com"
     },
     {
-      "title": "Durazo contra Colosio, la traición",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcU9CM20wR2FWSnJjZFcwVFJ2YTFSY05IQk9pR2NSb1l5aEhienlGbU11eEs4ZUlLSTNKT01UMTBjNS11Y05acGNXMDg5WEhGcEFySjJDS1QwRFVVMkxsU3AydWJjMHgzNzJYN2NvNktjUjhvdHBadEN6eEdVRnhpNmdsZGFyNHA5OUpWbnhSSEpFZHMyN2NaalA2UTBIUdIBngFBVV95cUxPYlZJa2VnLWF5S3RnNTJJb2l2N3M0TTA0OU90Z01SbEltQUQwT2phQ010VzhMVEJrVGE4VjRzZm9UcVBWc2hYRFQzR0NFSXppR1FhX05zTG9HTVVxU1plQktERUxLN09ESFRRX19sVDNSTU9LbzFPaXZsbmQtN0dtTDk3b2lJSE9uMGdkU256VktxSHNqMzJrLUhxWERWQQ?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 07:17:35 GMT",
-      "description": "Durazo contra Colosio, la traición Milenio",
-      "source": "Milenio",
-      "outlet": "Milenio",
-      "domain": "milenio.com"
-    },
-    {
-      "title": "Muere querido actor mexicano de las telenovelas 'Rubí' y 'Clase 406'",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWWExemUwcEJYTWhWaFQyUHdjYWx3bHJESXZyd1J5Nmd6RkRCUXVYVm9PanN3X1BwVGNuenNGX1RYTUNXWUpSTGxod0J5bVZNaW1lYkR2RnJ1d0U3bUlvX2lDOXlyOF9VV2d6RVVnY2JubjNvaE1PcUhwcF82RU5oSmFrQXFyMEl3akRNUllZOFBsMW11RU9n0gGXAUFVX3lxTE9fMlpGV0RHVEtHcDJ3eGJwX3cxTk40VzBIcnhFNGQ1alltSWJIYndSTVpiWkYwY2hfTUFDaEtJRElXam1OXzlrcjNBZmxFMDZMem1rTFd2RjM5V28xSWZzTC0wZ2xzQVlWMm5ZSkVMMmI5VS1WeFBMN3F6aDZ6aGxFOXZnLVVaZldzSjFjTTdjeHdEYnF1bWs?oc=5",
-      "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "description": "Muere querido actor mexicano de las telenovelas 'Rubí' y 'Clase 406' Milenio",
-      "source": "Milenio",
-      "outlet": "Milenio",
-      "domain": "milenio.com"
-    },
-    {
-      "title": "La Estafa Maestra - Animal Político",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNenZkVUhXeVEtVjJBYnphM1pteWt5RDBScjNHdmo3UDdTbnJDaGE1cEVxSTAySndDN2VuX2RaYWZ6bHdSRWNIQnZGWGxIZzVtMFVOeFN1T09xQ010N3RjTXBtQzBCeGxCaVNhZFFub2s4Zy1VcVFqRS1CRTRhNld4ZThPUkJhNDhzeUZ2RVh2ellWd2NQdUFsdEhJaVBYUWFmWHRZWGhR?oc=5",
-      "pubDate": "Sun, 09 Jul 2023 22:02:51 GMT",
-      "description": "La Estafa Maestra - Animal Político Grupo Animal",
+      "title": "Código rojo: ¿cómo hablar con infancias sobre lo que está pasando en Jalisco?",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZU5ncGdQenpZbnpaNTBsRGNZXzVvVG9QaGRCQkVNUlB3QWZUUDBkMGpvbjNsbldCeUl0OHpLWFZfSzZlcU00Mk5iampQUG16VjRZM0UwcWh5cWxZU1dJcHdJYXdqUVdlSXMwUDZTMXp5NzVwUzVKQUhUUmhnOW5UaHcwSkxWYWVfME9CeHM5MXg0S3hhXy1RZE1sVXMxQQ?oc=5",
+      "pubDate": "Mon, 23 Feb 2026 08:00:00 GMT",
+      "description": "Código rojo: ¿cómo hablar con infancias sobre lo que está pasando en Jalisco? Grupo Animal",
       "source": "Grupo Animal",
       "outlet": "Animal Político",
       "domain": "animalpolitico.com"
     },
     {
-      "title": "El Sabueso - Videos",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2UTJzNkpQaE5NaVNGYThNTWRoUHZzQWwyc2lRZWVtcU5iN1VLanR6RU94bUlFd3NiMWxKUTZPc2h4b05HMUVJRXNVdk9qMTVhcWJac210dXZTY0Y4OVd5QS1SM3Z4OFk?oc=5",
-      "pubDate": "Sat, 08 Jul 2023 23:06:38 GMT",
-      "description": "El Sabueso - Videos Grupo Animal",
+      "title": "Miedo, castigo y estigma: el fracaso de la política de drogas de AMLO",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90NUhGVUs0eVJwdzBSUGxmNGFLLU9EMlpJWEp3cTI3VG5nWWpsREFlM3lEVlhlTHZ0OG05dWJVOFNJa0tLQ0FHcGx5R2VQVUh4SWN3cjQ1TE9PeHVORWx4bkZkNmhvZUgwRkwtWDdtZw?oc=5",
+      "pubDate": "Tue, 28 Nov 2023 08:00:00 GMT",
+      "description": "Miedo, castigo y estigma: el fracaso de la política de drogas de AMLO Grupo Animal",
       "source": "Grupo Animal",
       "outlet": "Animal Político",
       "domain": "animalpolitico.com"
     },
     {
-      "title": "MILENIO | Noticias de hoy en México y el mundo al momento",
-      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9vcEpmdkwwRWV5UTl2RFRhSndhOVNHX1pDcEtOR2JBcHRyNzZDdTFtTU5UQVY4MVFIbExiMw?oc=5",
-      "pubDate": "Sat, 26 May 2018 23:00:52 GMT",
-      "description": "MILENIO | Noticias de hoy en México y el mundo al momento MILENIO",
-      "source": "MILENIO",
-      "outlet": "Milenio",
-      "domain": "milenio.com"
+      "title": "- Grupo Animal",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMWxZNkhNYnYxRDZ5VmdWUVM0TC11S0tldVRaWUFKeTNaRmQwOWZDSVNXMzJBcGJzclhrSm84dUVPV19OM2JKWlJ5MFloVnl3Nm5GMXNnQzRuckg5eklUcGdzOS10SXU5Z1QxbFJWQzd3SHFhUUJwc2Z2QV9rOGlHOHotbmtuR2hxUG5KUVp3?oc=5",
+      "pubDate": "Fri, 04 Aug 2023 02:53:02 GMT",
+      "description": "Grupo Animal",
+      "source": "Grupo Animal",
+      "outlet": "Animal Político",
+      "domain": "animalpolitico.com"
+    },
+    {
+      "title": "Detectan 2,280 tomas clandestinas de agua en seis años; uno de cada 2 acuíferos está contaminado",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTdlbXVmQXAwbEFEd2NFakJ5aFB2eUZwOElUUzF0WHExb0RZcnhJWW9TdVpMYU1EbUxUU3hYVDJqVnpBTGZkc0QtdTgxaWkwckdTS2lVTVc5VkRZd3VDVkRNQkFONWtleUdoNDdKRjRwTkFRcUVmMkRObG1IWDRYcUNFbmNEdw?oc=5",
+      "pubDate": "Tue, 01 Oct 2019 07:00:00 GMT",
+      "description": "Detectan 2,280 tomas clandestinas de agua en seis años; uno de cada 2 acuíferos está contaminado Grupo Animal",
+      "source": "Grupo Animal",
+      "outlet": "Animal Político",
+      "domain": "animalpolitico.com"
+    },
+    {
+      "title": "Una guerra por el dominio del país: la rivalidad entre organizaciones criminales",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBISWgyVzM1LVhKRjhydEppaTVCcEpYUi1OVnpRTVJDTU9VXzdObjZ5N2h6ZkplVWc2R1A0NHU5bnJWc1Z6UVU1WHRVSFNUWkJnLXhSVlZnbGhaT0ctWXJsU2JCYVA4amFVd0VnMFpVZw?oc=5",
+      "pubDate": "Fri, 23 Oct 2015 07:00:00 GMT",
+      "description": "Una guerra por el dominio del país: la rivalidad entre organizaciones criminales Grupo Animal",
+      "source": "Grupo Animal",
+      "outlet": "Animal Político",
+      "domain": "animalpolitico.com"
+    },
+    {
+      "title": "- Grupo Animal",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWHhHWUhsYTRBMDB0TnFnMEduWnczRHVId0JnVi1KTzF6WEp4QTZXMm4tZUppV2F4Mm5Sc2dWdUNlcVlzcXR5ZmNMOEh3T2lkZjVHMjI5a0RMNnpOUk9SdjNyNElUVGt4Y2g4YmlYTHM4LWkyR3FYQWVaaXE3SU0yQU5WRUxOeFRnYklDamhVdi1VenJGdTFuUXdwd2lwVi1lWlNCNGlsTFp6ZlJiTFhVMA?oc=5",
+      "pubDate": "Tue, 13 Aug 2013 14:37:12 GMT",
+      "description": "Grupo Animal",
+      "source": "Grupo Animal",
+      "outlet": "Animal Político",
+      "domain": "animalpolitico.com"
     }
   ]
 }
