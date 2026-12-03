@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:34:21.089Z",
+  "updatedAt": "2026-12-03T01:11:45.948Z",
   "sources": [
     {
       "name": "BBC Mundo",
@@ -28,16 +28,14 @@
     {
       "name": "The New York Times",
       "domain": "nytimes.com",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "The Washington Post",
       "domain": "washingtonpost.com",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "The Guardian",
@@ -60,17 +58,178 @@
     {
       "name": "Deutsche Welle",
       "domain": "dw.com/es",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 6
     }
   ],
   "items": [
     {
+      "title": "Tras perder las elecciones, Pedro Sánchez enfrenta investigación de la Guardia Civil",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRnVoYTViaWpkdm5od2VZZ1JWRzhzcnpaM21odjM2Q3VZRzlTaUo2VzQ2R1hLaFkzSWxELTlyQU50V2R4bFk2R0ZYUG5FbVZYb2N5emlqV1lRZ0tWZzJnenUwaUtlWEJKOFdvaWp6V09nQVpnMlVNSjJ2NzdjTmxwV0stNlhmMlNOVW14VExaejZQUWhVUU01R3NJUHNEQ3M?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 22:10:48 GMT",
+      "description": "Tras perder las elecciones, Pedro Sánchez enfrenta investigación de la Guardia Civil The New York Times",
+      "source": "The New York Times",
+      "outlet": "The New York Times",
+      "domain": "nytimes.com"
+    },
+    {
+      "title": "El Gobierno envía 200 militares a Zacatecas tras dos explosiones en el Estado",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdWUzRTV6M0FUd0wzTWJyT3AtZ2ZleVJaQ19LaDRjOF9IWHdxd0s2YVJIUXFRSDVaVElNTWR3U293SjdfeG5nTlZTeHdHWTktRXctWGY0bVJpT2syWG1IblBnTjlDdUJNWk1XMk5FM3JDdjVUYXZ1VUZVUnJGZHF4VHdzMTg2akpSMXdVWEpMNVJNRm0yYnNHZFpraVlUclZ3ejd4RlFwOEJEWjM1MnZac1YwR3pzN3dndDNj0gHPAUFVX3lxTE5zX3dCYUlpS0xrcDJYQlU3QnhKR2U4OFcwUi1IMU5qaGlfZXRERkZxbmN0cmtZNWwyY1IwS0NtcGZoTEZhNXJHWGxDMjdxMnFzZF9kZHFDVXBEdlIwY2JNdHRqa2JJWXRmVFFtQzFDV1VmS1Uwemg0Z3gtUnQ2bHk2bVB6VlBLTHJ1VFBra1dIWEFvX2xMUDhlYUVaMU03S25VdElWNTFZQVZVVFV0RlhnV0piY0JNLWdNQ0oyM0pZZVM4d3pjRjJxYWFKV1huTQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 19:04:27 GMT",
+      "description": "El Gobierno envía 200 militares a Zacatecas tras dos explosiones en el Estado EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
+    },
+    {
+      "title": "Científicos recrean un ritual para hablar con los muertos y descubren algo que no esperaban",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUy1iWkZGbWVhcnZzRVd6X2dsdzUtS0ZNcC1NNlZIRkJ0cmwzejBacVVOV0RkZVZGWnFyaFFwSjV6clVGVnk1ak1TelctYmJ4TkpfTzRGbHdMNUwwQkozT0o1aHNtYllwUGJydGZ4Z0NudU9TeXE4SWJzYWxoV3B1RUNmZUROZHZxTmJsSkptVDZPbHo3MEdxd25tUjkybjNtQk5vNWVUTUM4NlBqUjFSekI5Skh3T24ySU8za3QxSURjd0VXX3ZyYQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 18:54:52 GMT",
+      "description": "Científicos recrean un ritual para hablar con los muertos y descubren algo que no esperaban DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
+    },
+    {
+      "title": "Melania Trump decora la Casa Blanca con flores y un árbol holográfico que desata burlas en redes",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWRBZ2N2eEhhc0JTREVoVmFjMlVCZ2pRMlkxZ1RCQ08ta1RzYW9NYlJUUHdmTWt2Z2w3N052U3pPODY2eGlhQlh6Z1pjLUFpdzlJTFJEc28xV2R1UU5BSUY4Z2VHUFBLWEFZbTJzUThObnhlSHFmT3pzSDcyc19pa0pIQXRjQlIyajQ2bVhlbGV4N2tnclJ5cjV0UDZWcS12bE4ya00zSGJxOHRnXzdadEtFdUYyQ09BZU9iQ1hDampIcWJET3E3WUF30gHKAUFVX3lxTE12ZDB2QkFybkFFd3ZmSEktcjh2Y25xSEJKVVdxVlgxYjI1OEs4Y1loaDVXOGc5QTRqLVFVSVNGendLUkFzeFpuN253WnUzcmtHVTZsOWFTOTJnZldwc0lIX3N0QnRWZndCWXhXMXNBaGJfQ1lLNnpYT295Wm5vM0ZZeEJOUDQweWVLVHRfNmVKaHQ4YVhFRVZKNXRTaG4tRHlMdzBCMHlVWnVRaUpUNGYtTG1JMUlyWXlvcGpHemhjNXBVYlZ4dXlBT3c?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 17:58:58 GMT",
+      "description": "Melania Trump decora la Casa Blanca con flores y un árbol holográfico que desata burlas en redes DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
+    },
+    {
+      "title": "Un dron ruso se estrella con una fuerta explosión frente a la Embajada de Alemania en Kiev",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYmRFdzR5VU5xb2pRRG5JRnEyUGdOUjlfR3Zxa05WeWZGMXNZenNGY0Y2NlRwQnpXZGtEbDhiZnBmaFIzYmtBb3VmU1dmdWZ4eHZyOURVWDFXeWxTeFBxYUhzdHNaZ3F1RklmWUt1aGtiMm9XMXByMTF6RWdlaGtqWG56MzIxc0E1OWVveXlZeS1zSW80RVVNc0xpUWc4bGx2MXk1ZUpUTFljY1p3bVlxQWFXT3pZR1luUmZZaGNicTlMTVJuTEg3Ry01QlZOQnBWRTE5d25TVGQ0WGZ5MGhENW5YMl9LTlA1REtOWmlRLVFpd0ltN2FHeURqYmzSAfwBQVVfeXFMTjRmUFZUMmJ6N0VkNlE2empIUGlEaXNOakp5SjRYZTVWSHowT2lWREhYc3RqcEJrcE5wZ3hyMEdORjNqY2lvZ1NndEtBb0hDbGRRQ1gybzhNZFZhdXpWZ3hJeDc1R05tQ3J4bEZMVTczZmh2RGJUZjlqT2REbnF3b2ZtNDJVLWQ1MktUUTl5NWVWWkZpNFBmYTFuYXljc1JkQVNOenYyZE1uZmVPenFoRW1oRlFyRl83NkRxU0F4WklSd0VBYXVNdGxYLUZEaV84Y2FIMl83a18teGNCN0ZjLU9aY3RkanNVa1VXN0xqSV9OdFl1SHVsb0c4Q2Zh?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 15:59:56 GMT",
+      "description": "Un dron ruso se estrella con una fuerta explosión frente a la Embajada de Alemania en Kiev DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
+    },
+    {
+      "title": "Cómo el fallecido magnate Warren Buffett se convirtió en el \"inversor más exitoso del mundo\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQOFFPbFdfX3dLc3dKRDZrMTZmLWdwQmNPbjUxa3RnSlg3Y1EzcUh3MGhfT0FQUjd6RTlaOFRuUTN4S2J1bm1xMzVRREMzWGtnVGtXbGV5OU5zTzF50gFiQVVfeXFMTmRab1pBbHdMZFlBSW5SVGF0QjFjYTE2d0piZy12YjAwS2RNZkdoUnZ1RXBtZnJuRXd0djNUSUFkOGdMblFVNmw2LWw0VFR4dlhrTDZXM01OR3FmSmpvQnRUZ3c?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 15:01:31 GMT",
+      "description": "Cómo el fallecido magnate Warren Buffett se convirtió en el \"inversor más exitoso del mundo\" BBC",
+      "source": "BBC",
+      "outlet": "BBC Mundo",
+      "domain": "bbc.com/mundo"
+    },
+    {
+      "title": "Rubio alerta en la OTAN: la guerra en Ucrania se \"metastatiza\" hacia otros países aliados",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmZ6YWJlZmlrMVpOSk5hVTFyU2lhYW9XRzBCUE5sak9HSGpXc2NISU1NemxJRTYyU0hJc2JZbXQyNEtWQktJNkFCSVJqRElJemFjZGNwOEFxZjFXUUxBaXNxcXUzTGRjeGlCUEhWZHluZk1RUmNZUkdTaWVZalh2eDBfZWU5UGk4bmNRWWxHc9IBjwFBVV95cUxOTF9NX0k4Tno1ZkVPQmsxZktVcHZLaGh4SmFYZk50NEZuYVVnbWpoZXVyVXZsQk9zenhNOE00OW5EdjJEZWh5NHQ1NERBY25uWW1JSWdKVmdtVEphOHZleGpJbjNnYVM0ZjgxajV0RTR3Qnd4N0oyaHYybkw1X2daSXFldXVjSThhaTZ6ckJSMA?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 14:58:10 GMT",
+      "description": "Rubio alerta en la OTAN: la guerra en Ucrania se \"metastatiza\" hacia otros países aliados DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
+    },
+    {
+      "title": "Un incendio de gran magnitud se desata cerca de la Ópera Nacional de Kiev tras un ataque ruso",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeUF4N3dLSERfa21sV1MxRUQ5Z2JMc01sd083aHZDNGFISEs3OG1IWFAyYnNMLTlFU0JGbWdYcGlJcWUydkFCb05HOGkxakNIYzhkVlczRHRrdGhqTXRNN1BaNUhuZ3JYaXNjMGRmNHJhT2hDVEhNUkNKZklWLVJQVkxuYkFDaUxLUF9oY2tKWUMxeUd3RUp6YnBhcVVscXc1cHJVVFFtZWJiMkNSY09TZEZxaEhzbWdTbzJ0RS14T3ZqSDFJYXhKdEkxREh4ZTE2dlBMeHFUNFJpZk1jQWFQYWZ2RQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 12:57:17 GMT",
+      "description": "Un incendio de gran magnitud se desata cerca de la Ópera Nacional de Kiev tras un ataque ruso France 24",
+      "source": "France 24",
+      "outlet": "France 24",
+      "domain": "france24.com/es"
+    },
+    {
+      "title": "Del alquiler y el delivery a los abogados: el miedo a ICE afecta el bolsillo de los migrantes incluso sin ser detenidos",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVl8zeHdlZ1k0SENCYUljRHJYVXFTc1VfaDRIdHU1LTFmS3FiZk8zejdmTWFzdXMtcHBjOC1Oal96bnRkTVFmdEI2SmctS0dZbGJhN1JWbVVGR21fR3RpbFFjSGtNRnREOEduRGhsZUxRTktYMmZ4ZTJrMlllMnY4T3B0WjVZNnVPeFg4?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 12:13:00 GMT",
+      "description": "Del alquiler y el delivery a los abogados: el miedo a ICE afecta el bolsillo de los migrantes incluso sin ser detenidos CNN en Español",
+      "source": "CNN en Español",
+      "outlet": "CNN en Español",
+      "domain": "cnnespanol.cnn.com"
+    },
+    {
+      "title": "La nueva variante \"perijove\" de covid-19 impulsa un aumento de casos en EE.UU.",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZkpPOGdITTZ2MV94MUdIWGJhbTZPOU5Ic0xnMWgwa3ZUWmhPUHJfdlpuRXhBd3FmTDlvSlpmdzVVNFVZTTQydFlIRS1uV25OMHJSaFlBS056bmI2UmsxUDcxSUJTR2FCLTJza3prS0Y3S3pqbUh0MFNBNUpVNUQ4WA?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 11:24:00 GMT",
+      "description": "La nueva variante \"perijove\" de covid-19 impulsa un aumento de casos en EE.UU. CNN en Español",
+      "source": "CNN en Español",
+      "outlet": "CNN en Español",
+      "domain": "cnnespanol.cnn.com"
+    },
+    {
+      "title": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPMzJfd1o5bTduQjUyUzhpNWxydVVTVHdtdUY4THYtZzB0d3p2R0Z0ZFZsbVlpUDRkUVhGeUxmV2VHRUhGWEFyTnFteEhVYTQyRm9aYXdrekExc0ty0gFiQVVfeXFMTUktQ2dFR0d4TFRlZDZmN3JYQXZOMzVXc2JCTDBpNmFpX1EwODNBNEc5LUNvTzJLZnJKVmFkQlc3UFVzTDVjNTlIWFVLVWhEaDVjbl9xaWpFZ0tqOFNzamVKRmc?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 11:00:17 GMT",
+      "description": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención BBC",
+      "source": "BBC",
+      "outlet": "BBC Mundo",
+      "domain": "bbc.com/mundo"
+    },
+    {
+      "title": "Coalición no es lo mismo que partido: 10 claves para entender la sobrerrepresentación",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcUs4ZW56S0R3aXNERHVsX0NzeUtrYkNQck1qTzlRUW5YbFpQeE1KLXN3SGllbTlvNmZxZkFkd3o0T0JNU2FvLVZjNjVDbENTTlA2Y1RzQ1ZnRWJIWnFUclV2U1JhSFlVVnBCVUtxLThyVE1oemJfbGZTR0ZUY3ZMV05ZUjdhWW9iWWdhVzNDaEVSUzZfZENvQmdQQm5HcE9HMzR6cms2ZDdOdEs2c01BLWI0aEhtR2I1N1JKWi1PT0RwbHRp0gHYAUFVX3lxTE1qeDQ2SnBEeGw1bnFYTmFILXowMW5JSUJTcHVKTEF4TGhFVkNrc2c0clZRbzJ3ZC12b25ESWp6aXpoeHVUc2VPZG0wTG9GMWRZalBTTEFJZVBjdEpuZ3hCY3VVWlJKV0U4REJSVXIwT0E0eks2WDZoSW95MkpXa2dBZUl3TUxNY2RMLVl6MHVfX3ZsVTJYUTlDUjZnSmUwRnFzanZOMUxhZ2xjbGFNeGZhaGdqaVBieUNKT2VFczdwN2V3Q3NXa2xXblNoWl9rZ0lVaEx2Y0M2VQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 09:30:00 GMT",
+      "description": "Coalición no es lo mismo que partido: 10 claves para entender la sobrerrepresentación EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
+    },
+    {
+      "title": "La batalla por la sobrerrepresentación atrinchera a la oposición en el INE",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQmN3SnFYNHJRajJJbnJGU1hWZm90bEFaUFNHRzMyOGgxR0EyNEtVQVhfbmRWNktTTUljaUV2REtsYl9IS3JuSWVMRHBQSEZIUEVpa0gxbDZlYlFTQzNmc1NBa0R2TmViNk5yOU9PX19TZENrZFhzQXZ2Q1VuWEc0Q2pMMUNFdzVJZURYVU55U2lyMm1OdUZsQ0lGUzFLWFU1cVhjUGF3WGMzVERXT0FyX2J5dlI5UnfSAcsBQVVfeXFMUHBVbnJVV0pyNXBtZXN3dDRDNk9WUnN1WHZPQzJvYUdTLUlXYkJQY1dOVGR0elpyVXpTVjlyS0hjSEFsdU1Pdjc0QTQwRS1waTUwQ3BodVprS3VpUXdGU0FPbUtPOTZubm1hLUw4YktqbUJYSFBqQmJDU3cwR25oR2kwQU02czd6T3U0MnpQX3NCci04LXFIQzZJaUh6UnVRX3BjMkFjZGNBZ0UwYWRLYklqcGk0SWZGOThMN1VMRjQ5QWE5UnliS09MWlU?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 09:30:00 GMT",
+      "description": "La batalla por la sobrerrepresentación atrinchera a la oposición en el INE EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
+    },
+    {
+      "title": "J. D. Vance pronuncia un discurso muy alejado del estilo de Trump",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTFZPOC1EUm1sUWNqSmQ4UTF5a2ptcENZVjMzenF1dXlhNHlDY1lZUVRPd0c5ZG5udEZXZk5aZWdqWEkzNnZvVXl1NFdRVW8yc1F4dXduem9rX2taOEVDalNhZTllUndwTXk4SlpvYlZKOVVFcEVpQmZYVkRfOWpZN0xaUXFBOHh3b0J3?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 09:28:00 GMT",
+      "description": "J. D. Vance pronuncia un discurso muy alejado del estilo de Trump CNN en Español",
+      "source": "CNN en Español",
+      "outlet": "CNN en Español",
+      "domain": "cnnespanol.cnn.com"
+    },
+    {
+      "title": "La jota es ya Patrimonio Cultural Inmaterial de la Humanidad",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTGszWVpOQ3hBUE8xVU5UNDk3c2hVTmJMY2luX2JzQXhySW1KSC0xTXdmTmpFV1NrbXRnS2J6VEN3QWFtdG8tN0QwLVJaXzhKWWxPWU5qcDZ0clp6LVZOTmpXQlVoVXBjOXY3OXFQSDNjTk12cjA3SFZ2MkpiQXdaRl9faFVUTUxRRlRBbDc5RWpRSE1SeDdpQzNULVJ1MHgwcHhNMUZn0gG6AUFVX3lxTE4ybWpxU1FCWUhjUHlUbEZ6VHRsLXB0X1dUS3c0M0hrMHJ6b3QyQVRJMlNvN2lYUVRyLXZHa1RyUjdtMDZubUtJTkJ0ZEJCcGZLbHNZekZfQ05XaktiUWxiaFpwWHpGaTFzZUFXTkN2WmdvLWFsTGl4bEF6YldjTWFFVmxJeFZ1b2NBdElZV3lrbmx1dnV3dm9EdVUwV2dabmpIMW9lbmFURGhwaERINEVRRGtBdnZ6TE5LUQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 08:17:17 GMT",
+      "description": "La jota es ya Patrimonio Cultural Inmaterial de la Humanidad EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
+    },
+    {
+      "title": "https://apnews.com/ap-sitemap-202511.2.xml",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OZmRYS3JYd1dZOHJTX014N1BqdWVENzZHMFNUNHhLQkx6U2tENm8tOHhFV2JnXy1tREkyZ0ZnOVNoU0gyU0RITE02dXpWS1N6aTZoVg?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 07:44:13 GMT",
+      "description": "https://apnews.com/ap-sitemap-202511.2.xml AP News",
+      "source": "AP News",
+      "outlet": "Associated Press",
+      "domain": "apnews.com"
+    },
+    {
       "title": "Warren Buffett: Muere el reconocido inversor y filántropo estadounidense a los 96 años",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91WENxZlVaQVg1VFMyOE5PcXJQbGptZVB5eUhpYkQ3eWF2T1RuaXhQeU9COHdNenVialMwdUtpTU0xc254YXhnZGN2SGloa3BRNmw4YnpSRnFOOWQw0gFiQVVfeXFMTTJvdEUydEgtRlRoRDg0Z09QcWYxamMzd0lpUkVvVDdnZ3RwU3RwV0xBcllhdVJvVDAtUTk0LWcxRFJDTTBnX3ZJZnZJMkZ5bFJNSGVzZE5kY1o3NEVpUG9ZOXc?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 23:41:05 GMT",
+      "pubDate": "Wed, 02 Dec 2026 05:53:40 GMT",
       "description": "Warren Buffett: Muere el reconocido inversor y filántropo estadounidense a los 96 años BBC",
+      "source": "BBC",
+      "outlet": "BBC Mundo",
+      "domain": "bbc.com/mundo"
+    },
+    {
+      "title": "Por primera vez en una década, más venezolanos regresan a su país de los que emigran, según la OIM",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiUUJ4enZvdHdIOXoxUkZPZVp6aGZ0eU5SdkNsbGV6c2ZjNk1zUEJDdElsNE5oSVF4OGN1N29uUE95RWRoSTBLYjhWb1NlNVc2TkQ1YjBsYXZDLU1u0gFiQVVfeXFMTkJkSXU5VHFidjJ5dmtfM2VJTXowcjZRajRSZ0g3VHB6bWhhdWdjOGRnaVNkamdBUlJfWjNBTG5ueVR4cmFva200ajJocUJzRVFKbDRBN1J5emlJUENpX296X2c?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 05:53:40 GMT",
+      "description": "Por primera vez en una década, más venezolanos regresan a su país de los que emigran, según la OIM BBC",
+      "source": "BBC",
+      "outlet": "BBC Mundo",
+      "domain": "bbc.com/mundo"
+    },
+    {
+      "title": "De enfrentarse a Trump a denunciar la situación en Gaza: el vacío que la salida de Pedro Sánchez del poder en España deja en la escena internacional",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5eXdiNG9pcmNYeW1pOTJYbDA0al9DT2R6SVFLM1IzdWJBc1N1LUpKcDVzd3BRUldHaHRWUkljUmNXRzd1OVNZdUtIWWRxdDZjbVNSekY1eUhONGRC0gFiQVVfeXFMT3pWNUt3dHdCWDNfSGlCZnJfZFVlVEtOS0R3R00wT3ctUnV5ZHkzd2pvdDlqYkNvSEpFcW9mYm9qNGFUTWRpT25lUTZGRVdjSEFSczI5bVpxZFVJaW9OeDVSZXc?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 05:10:13 GMT",
+      "description": "De enfrentarse a Trump a denunciar la situación en Gaza: el vacío que la salida de Pedro Sánchez del poder en España deja en la escena internacional BBC",
       "source": "BBC",
       "outlet": "BBC Mundo",
       "domain": "bbc.com/mundo"
@@ -78,11 +237,38 @@
     {
       "title": "Muere a los 96 años el inversor Warren Buffett",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHBFRGJvN2xYU1FxSWdKSWNtQzJMQ2dSbWVFU2FPZTAzdTdXakJqUkpSazlLby1WQ3BoTGlnV1hKa3BIVWFURno2Z0w5Mm5CbWtycERwa1FUZW13Tk5xRkJwYXJlMThyeDVQbUt4SFJEUUJCUjdoRTg3MURlYllzUnhCSQ?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 23:20:00 GMT",
+      "pubDate": "Wed, 02 Dec 2026 01:48:00 GMT",
       "description": "Muere a los 96 años el inversor Warren Buffett CNN en Español",
       "source": "CNN en Español",
       "outlet": "CNN en Español",
       "domain": "cnnespanol.cnn.com"
+    },
+    {
+      "title": "México rescata a 360 migrantes que estaban en poder de traficantes de personas",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPWXNaQ1VkeGVvN2xMZndzM256Z245NE9fTGMwNmhPN255ZldHVGEyY1F5djBsMGVVZWhVODhPdmxHcWx2Z1AwRTcwU002dEVnLXFaT1RzbVpMYldIeThYRUtuSDl1N3hMR2JZZDNURjYyUGRGb0VDR0Q1aVNlajVKYUxIX2x4YVZPYkY1WEc1azJiTWZMZ3F1eHA4Q1ZmNW1nQkFWOVdEMGRuSkhydjhBZ0MxSl9OUUk0UEM0VEdSdDYtM0pvXzBqdkRMZzBGbG5YZW9kYTI1ZDBzZG82aVlNT01GZmJmNFZGU3JMcVd2MFU3Smdya09iRWRwR1FMU1VWSktzVm9adzd6UdIBigJBVV95cUxQaWsxZmttcndVZjlYb2pKTnlnX2xDX0pyd0NtREJDYkZZLXNIYkxILUI5dUp5WVYxUU9iTHFBQUdqUzlwUzVIT2lwMV9lLVdFUEk4aTh5dVR5Q2t1LWxTd1YtN185TzJabzFRVFdiZ1lMOVZLTlNRdXczSUZkOUsxNHI5TVlKdXZFTlBYZklIUUw5ME1jVml3ZXhZc1haY2JVNjlsa3FnQjlDMXFabVBQUktmQ0k2cGN1TWtuUURNR0h6UEtaLUhlTnQ0NVROQXBxdnVXOTRoYW1uLWl6UlhqTHZxRW5ib094LWNBUVh5R0tJN1FSVGJSTXljek95M0xPdTMtbTVFZ2Qwdw?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 01:47:45 GMT",
+      "description": "México rescata a 360 migrantes que estaban en poder de traficantes de personas DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
+    },
+    {
+      "title": "Sandra Bullock, Hugh Jackman y otras celebridades despiden a Michael Caine",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT19CRjlZeUJERVAzX2U4QkFablA0VF9kLVBCVW4yaEsxa2Q2Qkp1UU95MHY2bi15eHNnc2xBbEdPLXJZOUt1RkhKTHZDaVI3Rk9NdkVqN0FIcjhmUGVCLXNJLUk4bkFBZUFUZ2FndTlOWDlESXJWN1gtSEtONEFmaXVZRVEzUmpJOGlvdGNaZW5PWWlFZlZkdm9WRVJRMkI4UHJUa3F6STQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 00:21:00 GMT",
+      "description": "Sandra Bullock, Hugh Jackman y otras celebridades despiden a Michael Caine CNN en Español",
+      "source": "CNN en Español",
+      "outlet": "CNN en Español",
+      "domain": "cnnespanol.cnn.com"
+    },
+    {
+      "title": "Muere el legendario inversionista estadounidense Warren Buffett, a los 96 años",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYnlGQ1cycXdkcW9WNzRBZzlHaFVvclNfNGtiQXR3dnVUOW9jV2dZUEk5NGFGQWpyRDEwZUZmS1pPdUl5QWRzQlEzdnIxNkRZYllWUFNyR3lIa1dpdWp4N09HdXNIMFBEVlBGMXRVcWZIdXdEc1Z1UUhSZ0lzZW41Wko1YV94UUE0TnNuR2xxc3pKYTJ2QVMzWG0yTjPSAZwBQVVfeXFMT1Juckx4VTZaQnRuZjgzd1RpaDA5VGtUbmk2N2VYNmpiSFpjdk9IUm1IYXFYSFV2M0JQaEprM19QcEtvTi1fUnZUUEpJOUhpVGpaelhCMmREWjFLM2RkRjFmQXNiNWlqT3lIa3F3T3ZGbGxRbm0ycHhzMUxTSTY5QU81UHNvdW93YTFCQmc0em1mZklLUlVRQnRtOW1F?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 00:13:50 GMT",
+      "description": "Muere el legendario inversionista estadounidense Warren Buffett, a los 96 años DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
     },
     {
       "title": "Muere el legendario actor Michael Caine a los 93 años",
@@ -103,31 +289,13 @@
       "domain": "reuters.com"
     },
     {
-      "title": "Las remesas a México alcanzan su mayor nivel en dos años y acumulan 53.255 millones de dólares",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVzU1S1ptX3E3QkJGZWJFYVQ0R2JZajlOaXI5aXByQjNsMlhBblRTaEx5S1VSS2k0Y3lBNVpUMWJ5OHJYeGVBdWNfSVdfQU83cGpoRmh4bUQzcENJcUFIaUFUd0pDMWlia0lDZnpPOHdhUGFMOS1DWDJQU3JWNE9DM1NnRWRRZ0xSZzczbFJSSDFKVUtTdUlEbmxqQ1c0ZS05S0hudVRudXpkU3lpeHJCbWNKUW5sM1BXaC15R09yZDlsTnpyd2x3bjg2bUdrY2c1VWMxcUpUVHd4cDZQ0gHwAUFVX3lxTE5FVk9yYjNVOF9PMHkzbloxd0JXZl82QlhjUUplWUwwc05zRnRpYkhhb05sZzNBcWkya2tQR2tJYTY4dTdZNjBoeFF3QlAtZXBEYW9Zb2hVSnpOTDBsM291ZnR0QUIxNFMtMkdxVERIMWlGaHRBWU5FX0g5dFpfWmM0LU83ekFGSkhFRmVjc0luWUNCWXI4QVh4dnpGekg5bDZjNGdYQmZobktzRzlGbnRLMl9UX3hQMDluUkpERFJXb0Nwc1pFYUFXa1JuWThRMENGNVVLM0w0R3BPYVkwMFBOTXJ2MzZ4ZGd1ZTdianNiRA?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 19:01:29 GMT",
-      "description": "Las remesas a México alcanzan su mayor nivel en dos años y acumulan 53.255 millones de dólares EL PAÍS",
-      "source": "EL PAÍS",
-      "outlet": "El País",
-      "domain": "elpais.com"
-    },
-    {
-      "title": "UN chief calls for drastic change of course on climate change",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHplM1pHeFhoT3VvQ01qMGN6UF9qTnhkVEs2WWx0NmN5c2FydzFHZmJqTnVHZ3ZqYmJRMTBoMXFYQVVvTEltcHdxbEVWRXVlcExYZ2IyZnJfaVZVdzdhdUptNkNHYzRyZVdlYzNhTll1anVzWVVod3BYV1pXTF9KdEl4MUc0Q0NDUnZKOVdTT2dTWWJtRVhfZWJWTHBjNDBBNHFoWnB4djNnZw?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 18:46:54 GMT",
-      "description": "UN chief calls for drastic change of course on climate change Reuters",
-      "source": "Reuters",
-      "outlet": "Reuters",
-      "domain": "reuters.com"
-    },
-    {
-      "title": "Un coche bomba estalla en Zacatecas en la frontera con Jalisco",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzlZU2pTMlRFVFd2SExCbHpzR1NubWZEVnlZbVd0TjYwcDRVR2dlM0pMb1dka3E0aWZLRVVEb2ZSQ3RIQXBOSmQxNUd4MmU0OEZxek1IVUhaa1kxeXQ5Qmltd1VEd0sybDhneGUzWmV4ZUJad0VITGJkdzBMZGFXaFlBSjUtQWRhbFphZFItdFR0TG5zWEJmYjU2YXhEblYwVFByc1ZENNIBuwFBVV95cUxOcGtmWU1BMzFud1l5UnFWUHgxRDVnS1NEbUsyb2lKYkRpOVROTTVhZHV3YS05QW0xVExJd1Nla3ptWEIyQ2I2bXZYRFpybll2WHJkMG93MWhGN3gzSmtESTZEOFB2MnNSTnFQLUtEOVpCTXE3cGVKbFRRaGlraVFkZVI0LXNBT2VLbTV0UVl3ZzFmOW4wLTZCZ3lCdDFiRS1qN0x6WGx0NVpPOHZwRXdnZ0laQkFuckpqTmVV?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 18:24:05 GMT",
-      "description": "Un coche bomba estalla en Zacatecas en la frontera con Jalisco EL PAÍS",
-      "source": "EL PAÍS",
-      "outlet": "El País",
-      "domain": "elpais.com"
+      "title": "¿La Tercera Guerra Mundial está más cerca de lo que pensamos?",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjRPOWxxNUFXT21vc0tLclR2enBEdzEzNTg5b040S1ZQNURmRWx1cFNhbFRxQU82ME8ybjBxQjFKSXRuMXpqLWwzZ1RHQWNnM0FiSXFWZGlWZnBkaUltRGI0LWNyRGNxQmszZ2kzMHllTlJtdXhockllcV9Vc01wYkRuazdVdw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 18:09:45 GMT",
+      "description": "¿La Tercera Guerra Mundial está más cerca de lo que pensamos? The New York Times",
+      "source": "The New York Times",
+      "outlet": "The New York Times",
+      "domain": "nytimes.com"
     },
     {
       "title": "Muere a los 93 años Michael Caine, leyenda del cine ganador de dos premios Oscar",
@@ -139,15 +307,6 @@
       "domain": "cnnespanol.cnn.com"
     },
     {
-      "title": "Por primera vez en una década, más venezolanos regresan a su país de los que emigran, según la OIM",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiUUJ4enZvdHdIOXoxUkZPZVp6aGZ0eU5SdkNsbGV6c2ZjNk1zUEJDdElsNE5oSVF4OGN1N29uUE95RWRoSTBLYjhWb1NlNVc2TkQ1YjBsYXZDLU1u0gFiQVVfeXFMTkJkSXU5VHFidjJ5dmtfM2VJTXowcjZRajRSZ0g3VHB6bWhhdWdjOGRnaVNkamdBUlJfWjNBTG5ueVR4cmFva200ajJocUJzRVFKbDRBN1J5emlJUENpX296X2c?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 16:44:48 GMT",
-      "description": "Por primera vez en una década, más venezolanos regresan a su país de los que emigran, según la OIM BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
-    },
-    {
       "title": "Colonos israelíes queman y vandalizan dos iglesias, un monasterio y un vehículo en Cisjordania",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdkNndktNQjJlaGRrbEMzMFAwRWVxTHF2a1NfRzhjZ1lYS2lGLXZWSHd1LWRCakMwTExTXzhEZmEzdDhZUHVuT2hNaWFoNVotcENhbnc4STdSczYwOG1NaklGVXNxQ2pCa3pzeV8za1BzS3lRYkh3c3VfTEVDdjBDYi1STHdubGE2UDhLZjJNbXZVLUJIWk92T1pKcXlJOFhKeHVoWWlnd2dFal96Nnp2dW95THZmdHdqeEw2SHpNdTBnWkpmS055ZHFqZVg2dGtHbUw2MURJWVhnS19sdjhsT1RKV0ZZMkR3NlE?oc=5",
       "pubDate": "Tue, 01 Dec 2026 15:17:13 GMT",
@@ -155,15 +314,6 @@
       "source": "France 24",
       "outlet": "France 24",
       "domain": "france24.com/es"
-    },
-    {
-      "title": "Los abogados de Christa Pike afirman que la mantienen en aislamiento después de que Tennessee no lograra ejecutarla",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdktLTHNBc0xSOFJ4R3ZGeFpIOXdQQmlhTkkyT2IzeXV1VWd1SkdscWdGTGhJTjNRNkhTNldfWEoxSjh0WXlpaGFVbFBQOUZQNkdQV3M3WXk0VllZbHNkcHN2NDJLV3FTQ3BNUU5LbXNmUG9rMTNBQkJUWnRPUXNuYnJoUHpvZTBLd1J1cjd5MA?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 14:54:00 GMT",
-      "description": "Los abogados de Christa Pike afirman que la mantienen en aislamiento después de que Tennessee no lograra ejecutarla CNN en Español",
-      "source": "CNN en Español",
-      "outlet": "CNN en Español",
-      "domain": "cnnespanol.cnn.com"
     },
     {
       "title": "¿Y si solo votasen obreros, mujeres, jóvenes o católicos practicantes? El voto por renta, edad y profesión",
@@ -175,85 +325,49 @@
       "domain": "elpais.com"
     },
     {
-      "title": "\"Negarle la entrada a Francesca Albanese rompe de manera radical con la tradición de acogida que ha tenido Costa Rica\": Laura Chinchilla",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mLTl2QVNxN3p5bGEtaWc5ZzBwQnllOHpvQUJJbTV6MHdjUV9vTHcxZG4xZy14T010amdxWmpKenNpMDN1Nnd3SWNyTVZhZXlVWV9aQnE3WnZmd2Jv0gFiQVVfeXFMTVI4ekdqcHVwNTdOS1BzczQxNkJBR0F2ZWdFeTBYbDJpcEtMeUp5NGJ0TkQtYmwxbVZsMDU1VEZEcnFVdUxQc0Q4akdIdG0ycTFuVHM3Zi1rMEtxaXNKR1E3WVE?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 13:49:07 GMT",
-      "description": "\"Negarle la entrada a Francesca Albanese rompe de manera radical con la tradición de acogida que ha tenido Costa Rica\": Laura Chinchilla BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
+      "title": "Eisenkot suma a Bennett a su coalición y avanza en su intento de desplazar a Netanyahu",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS2lGTHprYUJpZGo1SUNCOW85Q2JZMXlxWTY5a2FKbmhJVnVLdFFyMFFrckVqZ0pCbjloYTVNNmw1M3A0ODVpZmRRUEllZVBvVlhOQ19sQWNIWmFYdFdIUzJoZGJQbURROHZPREthWmNnLTRtazlOTHBCOTRwQkdwUjBpLXhGaHpMaTFBRjBMYmhadWpOblo3RldmSHJDRzJucEtFcXd4QlVsWnljMDJ1blFwaDJoaHdhUHZ1UHJpYUlkVDd0YjFvdzNfYy1xdnVCZThkS2pSbXhWc3cxWkF5YmxvdGZyZzA?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 13:53:01 GMT",
+      "description": "Eisenkot suma a Bennett a su coalición y avanza en su intento de desplazar a Netanyahu France 24",
+      "source": "France 24",
+      "outlet": "France 24",
+      "domain": "france24.com/es"
     },
     {
-      "title": "Bukele alardea de sus logros contra las pandillas en Haití. Pero la situación no es tan simple y los riesgos son altos",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVFlQdmFoR3oxVjFjN3c4QzZUTlhuVmlqS2lOTHhLSGtiZ1BndTJKT3F6S25VQ0hycWFva3U0TkVjLThMbWdZZEQ0U3RNNVZLUXZ1MUxrSENtQkZZWE1kWFNZRTF1cWlKTmptS0pzcjlPOUVtV3NyUVRhYlBfNWIzbHF2NDRPUUFNbDQ5OU81TW9QRWhaUm1iUXFDMFFoSjczUmc?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 12:26:00 GMT",
-      "description": "Bukele alardea de sus logros contra las pandillas en Haití. Pero la situación no es tan simple y los riesgos son altos CNN en Español",
-      "source": "CNN en Español",
-      "outlet": "CNN en Español",
-      "domain": "cnnespanol.cnn.com"
+      "title": "La extrema derecha gana terreno en Europa",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV2N6bzNXQVl1T1NpZllpRnU1V3hNQUZxVW05aTAwUGtKM3MwMFJnODNUSzR0QV85SG1aemRmSDQyUmw2WjRWaFZIODltOGxHak5veC1XM3o3b2Z5bHhtWTRCUnA0RlRsZ2Q0a3hEWkNGZV9Menl5UWFXOHhrVFpDbFloazQwdw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 13:00:03 GMT",
+      "description": "La extrema derecha gana terreno en Europa The New York Times",
+      "source": "The New York Times",
+      "outlet": "The New York Times",
+      "domain": "nytimes.com"
     },
     {
-      "title": "Lanzan el primer tráiler de \"Star Wars: Starfighter\" con Ryan Gosling",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYW91Y29qeUxjazVHNVFvajB0VXI2TzE0bjhoVVJ3TERFSHFBTXZVTnlNYkNlampEd18xQ21tYVJ4MFZTMTc2N0FEOTNBRllCVklhbGxocHZ3aEZTdU1LNFdIbzRoMG42ZFJETkJMeXVOX0RHSlpmSWVkSmthMWRqVmNCNVNndFM0bW5YeVlKY3d3ZzJ6S3ByVjVjUQ?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 12:18:00 GMT",
-      "description": "Lanzan el primer tráiler de \"Star Wars: Starfighter\" con Ryan Gosling CNN en Español",
-      "source": "CNN en Español",
-      "outlet": "CNN en Español",
-      "domain": "cnnespanol.cnn.com"
-    },
-    {
-      "title": "\"Pensamos que el VIH es una epidemia del pasado y por eso bajamos la guardia\": por qué aumentan las nuevas infecciones del virus en América Latina",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNWWU4QWdzSUVPcmZiY0lfUHFnaVplYnZhanQ4ZjlHMnQ3OFlNMWZ4M01BSFRaYVF4Z2FvWGVTZ1piZDJnVEFVV2NoaXhPTV9yaWstb0tpVEN6a0Jv0gFiQVVfeXFMTkJxQkdDMXFkUE5VVjJEX0ROTGRFVzVrUmhjOXdGVERWenlnMlNnNmpGLW1zblVYc29tNUwxV2VFOVVHVWJoVlRXc2VPWG8xZWlFZnAyNUI4ZW4yMF9MYnlvQXc?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 11:29:58 GMT",
-      "description": "\"Pensamos que el VIH es una epidemia del pasado y por eso bajamos la guardia\": por qué aumentan las nuevas infecciones del virus en América Latina BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
-    },
-    {
-      "title": "La niña de 6 años que parece una anciana de 80 y sueña con ser médica",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tV1hKRXp3QWdjNnFHQWNCX3FzWUZ2bm1lMkVGX3BCeUpZRC1QejRXTEhiNzd4Q2FPU3dpVXQyWDNqcUNvelR3R1ZYcnl0OXRGdnJ2RUE4VkJmbUlj0gFiQVVfeXFMT3F4c29QWnZidjJvRGlROTJUa0tBaFp4NnZiMHFHd19aUTB5ejFVSlVxZGJ5a09RdkRTSU9YRzdwZGMwV01DSUxMd00tYk9rY0xDc3pXdlFlaU85ZlVoc1FOYmc?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 11:04:51 GMT",
-      "description": "La niña de 6 años que parece una anciana de 80 y sueña con ser médica BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
-    },
-    {
-      "title": "La caravana zapatista llega a Ciudad de México",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLWlCd3pGcWJuV2RCU1I5aTkzZ0VZZjhFZ2EydkRBSGpMenpnMFVzVy12WjVwQkJSVGRLYTY2TlYzWk1iRGxhLUM5SF9GNzE4RW5iVlBNdFFGZ0VkUmNYU1NYM1B5MTNPdVRacVJNTThJMnh1ZTBySmYxczZjQ3ZQc0k2X1hJX0ZkSS1xTkpuN0dYQdIBpgFBVV95cUxOVjBMWXNrNmtseEJxZnA2NWM1VDBnZzZjWkFrU0U3YmdlSlR2LWNOREtIUzYtcVJEcElnZU9TMGFTTnMtRU04LTF1TmI1bTNQQ0UwRU1iWFI1RVphdEFDcHItM2V4aFNQTTNnQ0pwcmxxMUQ2amp4bHpTMTBBUmY3Tm1EdU4ydWtVUjFDRlJRVjZReENDWWJUVWNjbmM1ZUZWcEVuYVFR?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 09:30:00 GMT",
-      "description": "La caravana zapatista llega a Ciudad de México EL PAÍS",
+      "title": "Ford pone fin a la producción de coches en Alemania con el cierre de su fábrica en Colonia tras casi 100 años de historia",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOTlLVXp4M2RpakljWXdFUjJHVHZRamZ3UzhVV2RzVlp4elVlRC1ta3c4MC05SU9xeDFLVk1SNDZlb2cwUDA2bHJmSzdoclMtbmR6Qzg4Rkd4YmNYRmdjVmVaQ0NwZGxnN0p2Zi1YMml2QldmZXdBcTRRcUpkWk1mQ2VqbGx2R3R5REZibUpaZ1RFRTJBbDFTcVhlc2FBUURsbzM1UGYwSlhrQ1d5dTBLM3N3MUVOVEl4YnZaUkxaSDgwcm1tcnZ5bnNXM1NnVW8wa2NJVTdCbHVvVmd2OUdIOFRHMmF3R3pZZi1jbVMzdXNaMmlfeHVodtIBjAJBVV95cUxObkRmR0t1ZF9FblRyU2tQMkZNcDIyY3BaWUw0S3g1R1FhTzA1ZFdwU19jY3dUWGVTZ0Z0YV83R3Vnc2djMGw2MXNQRmtaeXd3RVNWZTJfck1SODZkUEhFQ2V0d1ZLQzBrRDJCamdhVklLaUlXaHM0b2E3QXdGdXMyamZMenkxUlYwdUItRnVhbnJVMXllblVxaVBqWk00MUhuTnk4allidUtPc1pWRDhPTXAtNUpUU0pDTHFWX2t3UUU0THZSQl9XeWRnbmtMUGJ1a1ZRNUpQY0c2QXZBR2Q1cmlCQm05eHpHZGYyaENtYUJJdjZBMjhnc3RhblFJZTBzM1lTc0xVenZlVDZn?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 12:08:57 GMT",
+      "description": "Ford pone fin a la producción de coches en Alemania con el cierre de su fábrica en Colonia tras casi 100 años de historia EL PAÍS",
       "source": "EL PAÍS",
       "outlet": "El País",
       "domain": "elpais.com"
     },
     {
-      "title": "Los desplantes de Lenia Batres ponen al oficialismo ante el dilema de si debe presidir la Suprema Corte",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWWZvWkJaQmpqclROV2RSQUx5bDZkYkxaTU9aYzh1U3lUNDVWQzZJamVKRnQxMHc5VmQxcEZoSW10TGQ4eVdDTm5TVU1KYWdNSEVXNEU2MGdTT0kyWk9LaFNqdnJQNUdjTlY4M0dQM1gyRnRiSHFZMjB2S2tKWk9TcHBCaG9xMkxNNXliSjBOMFBoODNLMzJCbEx2OWQ1QzhJMXhqRy1KOVdCWE52UnJONndKTTcxTW5vb2d5UTlpQ0liM21OLXRVZzVubERuMmRjbWFJM0FQeDByWXdTdFHSAfIBQVVfeXFMTnNCSmlBcXZFU1Q0S1c3dDd2QUNtMkRVMDJUYkZVNFRoS3J5bml6S1NVRkd6VVpyXzNPUm5HWXhpV0l3eUIyQm15d0E1Mm94cFpCRmYzOVh5RG5IS2VSQUJMVXNsR0IwTW1GY2dNeGVCb01CRDVZQkdzSzg0QWlWSjBrMWxqSXZjQTc3c1lPQWJEWS1HX25BUHdhbmJHTUVlUjlKMWNKY2xudS1mdjV4RUxNdGx3a19vRERHRGNGazhqMjd1blcyTzhMZGtxYlJfOVhEekU5TUNNS0dxNEFqcUZmT2Exc0p6NkFCXzdPT2FEWXc?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 09:30:00 GMT",
-      "description": "Los desplantes de Lenia Batres ponen al oficialismo ante el dilema de si debe presidir la Suprema Corte EL PAÍS",
-      "source": "EL PAÍS",
-      "outlet": "El País",
-      "domain": "elpais.com"
+      "title": "Caos en Bolivia: transportistas desafían el estado de excepción e inician una huelga indefinida",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLVJrTXpxQ2tjbWc4SEVtbkFOeGFaLTFWb0hSNks3SnJ6YzNpaVFqVGdJWWVvcGRxamNzTnVqZnZfN2k2bGNhOVZMb3JXeVd6NG1EVUhRQks1S1ptY3NWS0hkZjFYcFJRTGc0SE8tUkhfUWhqV0ZQLTZVNTlCUnFHeE50cG96YXR1anZLa3FlV3ZuY28wX2VuN0JFQkd5Z0ZXZWc4enl6NlJmQjRCQ2dId1ZZRVhaQzBMSFh6UEFVUVRWT0YwM1lmLVJiZFBSN0FBWUZJU2F2MVY5eFRiV2paUmhyT2ZtMzJzY2M1NlZxZzJEMjQ?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 02:24:33 GMT",
+      "description": "Caos en Bolivia: transportistas desafían el estado de excepción e inician una huelga indefinida France 24",
+      "source": "France 24",
+      "outlet": "France 24",
+      "domain": "france24.com/es"
     },
     {
-      "title": "El INE ignora a la oposición y aprueba un acuerdo de sobrerrepresentación que beneficia al oficialismo",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb2lqZ2E0U0NRUW5TaDRTck5rRzRfRGwyakJ1ZTlvbTBfM0kzOEhzazI4YUx6Z2ppN0lIRmU5RklhRE42ZXhLSmJ3eW11S19WbGJST0RkaG16OWRMamFUNlBoa3V3NnVlVnRMOF9fZTVBUTZoYjVhOEdmTGJNVnlHV2FHd0hZNExmaFdCa2FxLXZieGF3bzJtRXZ4NGN0WnJyVjcxMERaOTRVcUdya2s0R3NVdWtBYnlrMU1sLVFmdU1UaS1FbDRiWllIRHFBUUloMll2OVdxTjhjUWdj0gHwAUFVX3lxTE5CczcxQVFzc2wxWjNpSWhBNGZPV2JxM0hVblRMdEkzSEhsSW9Ta0NBR21UZFQ5d1VrRDZMNkxFWnZxYjI1QWtRUmZYb3ZsWXVNV2VNOWtzUjBjaXZ0cDFqWUR5UDRmOFNWbm9yVnloWEZfMG1Pa3B4X09TQVpFMHJzenBaaVdqc2V5N1RCZTUwNE9OZXY2b0dVLXJ6UXE2anZfUlV0MnVWTlNrUzZTV0d4anRoNUhMY3pIT1RKbFcyY3NRUFphUHJmUnBkeEZLYXNzZ2ZTdXlxcVZ6U2JxM0xlYnV2X0pPMWJnQTM5TTI1Tg?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 09:30:00 GMT",
-      "description": "El INE ignora a la oposición y aprueba un acuerdo de sobrerrepresentación que beneficia al oficialismo EL PAÍS",
-      "source": "EL PAÍS",
-      "outlet": "El País",
-      "domain": "elpais.com"
-    },
-    {
-      "title": "Científicos dicen que muchos sismos recientes son más coincidencia que motivo de preocupación",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaTMzS3ZUSWxYQ1o4dmYwVDZDVGVneTlQUzhCTDVFc0V3Rm13QnJldDVGZkVSMGdNLUlpc1A4R1hVTlJPSFdpRDJLaDE4TFg5V21ZZ0NlQndtbTNnVkExRUtNOG9YTlo4SGhiNXZMTU1IZm1YYVVvMVVmaWJqemFJNWtHSk9sbjh4QlNkQlBNSnI4TmFvLVhyaEpTSGcxY1F0VnpqMg?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 03:50:00 GMT",
-      "description": "Científicos dicen que muchos sismos recientes son más coincidencia que motivo de preocupación AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
+      "title": "Bukele defiende su misión en Haití: es \"voluntaria\" y \"no habrá consecuencias\" para quienes la abandonan",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUWIwZUg0T0lqREl4NkN3blRFQ3dBVE9nT2JHY2hQNVJFLUZfcjdkTENHQVpIbENVWWlVZHZQaW0zd0ZjRWNNOFpRaFZxOWVkcUpWb25fUDNhWjBPQUJuNTNzQlhTdF9HSnVmb19NaGt4S0lpODYzTVJlMWo1TW1SQWhjYmV0dUlwRmlreUMxQ3dNY3dOdDhYcG5CVk1KWGVKbGNwUGdfMF9lN2NGQkVQdThXTUwyS0lTUXNYT3lKbHpxUUxUMmhqQ24wd2tRc2tLdGFzX3FwcjJlcnJKWjhMcW5zdl9VMElXbkNmRVA4bng2VThQbEpfak41MnFUWW1S?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 00:20:28 GMT",
+      "description": "Bukele defiende su misión en Haití: es \"voluntaria\" y \"no habrá consecuencias\" para quienes la abandonan France 24",
+      "source": "France 24",
+      "outlet": "France 24",
+      "domain": "france24.com/es"
     },
     {
       "title": "Gold Reserve asks US court to reopen Citgo auction to new bids",
@@ -274,6 +388,15 @@
       "domain": "reuters.com"
     },
     {
+      "title": "Medellín: dónde comer, beber y bailar tango",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNDQySWVWcENlVXhwOEtBR1ItUTNVY2xBV0dibUdwX0JHRWc3VVlXQVJJNmNZNzVsRmNoY2ZqVWhMZHBmTHljRk1sbXJXems3WlhMdGxidEVtaE1NYkZBNUlGTm01MTlfT29QaklYd0NMWHVhMjYtZ1lmM0hsMzlaV2VzM3hXRjc4N0dWbU1tOUxhVHJrT3lzaHZfMnA5TUlVdmc?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 22:35:04 GMT",
+      "description": "Medellín: dónde comer, beber y bailar tango The New York Times",
+      "source": "The New York Times",
+      "outlet": "The New York Times",
+      "domain": "nytimes.com"
+    },
+    {
       "title": "Kim parte a China: primera visita de Estado de un líder norcoreano a Beijing en cuatro décadas",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTnNqTEw0UjM3NDNzbTRXQ05HT1ZPbldTMHQzUVJTVW1lTWlLRGMzalRNSlMxMkQxNTk2VjR2SFMxMDRRR3B2RUNZbzFuU0ZaMlQ4YXM1bHVuYmkxVDh6dXBvOXU4M2NROENZdTVHa3d3Ml9MZmRYN3FhRWJIRmhOcm5tRlNmcjhmYVZqSlpsbVlwR2RfWGhpUzA4SGdhdzhCWmFLUEdHbzRUOTRqWHYzcWlma0RxelpKckhNMmlfZWNfOTdHMXNpZXhvamxUMU1ZYXFtS0lDWDBXRGlJOWVEeUFsdkpzNzdLaDBmUUFkY08?oc=5",
       "pubDate": "Mon, 30 Nov 2026 22:23:31 GMT",
@@ -283,58 +406,67 @@
       "domain": "france24.com/es"
     },
     {
-      "title": "Sarkozy deberá cumplir cinco años de prisión por la financiación libia de su campaña, pero no irá preso de inmediato",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOdXNjMHItbFFSLTNYVGptaUJ0bnZwMkxIX09QaTJsLTJLYnVkVFk3ek9TdnZMNzVVcHd5WG53dHlvdFdCQm45WkxNYmtubHlpUHFWSXFFRHJhSmd2V2MwRHA3cktvNlNiT3ZNMWswcDhzUXpuWUNBTVB6VDBkN1lRNWFQM08wSUxtZGkzMzhVcDNlUW5RVi1xVGxCU2xNc2xjeGdpaDJXSXJ0TTdyVGpOXzZBWFNiU0pLazI5czEwZVgxUjQtaVlaOHVXenZGbWE1eE1lU3poWEJqTjZVVW40SXFEY0NxLTRka1ZxN2JpcFQ4Z2hSTmtoNXZscGVlbGExSkctakFMNDhBYWtHQlRMSkVIdw?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 13:23:01 GMT",
-      "description": "Sarkozy deberá cumplir cinco años de prisión por la financiación libia de su campaña, pero no irá preso de inmediato France 24",
-      "source": "France 24",
-      "outlet": "France 24",
-      "domain": "france24.com/es"
-    },
-    {
-      "title": "Exclusivo CNN: el máximo responsable de seguridad de Irán promete provocar una \"crisis económica\" si EE.UU. reanuda la guerra",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMHF4N3F4eVNYT3hQdmFpdzRobnpVaXhTN1pJNUZfclNiMlFhajJ5aGxUbjhqYXkxX0NfOWs3Sy1jZGNMNmxrdHFveGdLcUNrUEJUeEVuTGJwei1wbGtmMk5xMDhYeUhxUW4yOTZQdUpzbFIwWFdQZHZxQUhXcFlqMW5nNWJBNDNneWc?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 08:28:00 GMT",
-      "description": "Exclusivo CNN: el máximo responsable de seguridad de Irán promete provocar una \"crisis económica\" si EE.UU. reanuda la guerra CNN en Español",
-      "source": "CNN en Español",
-      "outlet": "CNN en Español",
-      "domain": "cnnespanol.cnn.com"
-    },
-    {
-      "title": "Ataques dejan al menos 6 muertos en Ucrania y Rusia; Moscú afirma que derribó más de 1.000 drones",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYTlRd0hsR1p4ZHUwSUF2VE9saEVKNWpQM1BQV2NHOVhsSWtFZXRRZFJpVmg2YUFXeWs5SXE2VXdhTjJGMjM0TVRtUDNyQmNZMzIyRmdTdlJuanZEa0tXeUxHWEstM3Y2TTNYYS1BMVdlRlVTSF9qQVc2M3pwd3hrQkY0TzFLWmZuOWttMXd3My1pU3pzU1dxSWEwZ1ZqVjR3Z1pmejFocTNObHI1?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 16:26:00 GMT",
-      "description": "Ataques dejan al menos 6 muertos en Ucrania y Rusia; Moscú afirma que derribó más de 1.000 drones AP News",
+      "title": "Tope salarial, temporadas más cortas y lunes libres. Las propuestas en negociación MLB-jugadores",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON0daODZ1Q2xYNTRjbXlEZ0ppMTNjLWoycThJTnVhd1B3S3NPUzBBSmtfQjVwQjhYeklIb2Y5VWo4eUphaEtYMXVUR3VDOEp6NHQtbGI5X0lhdW9mcjlLVWh4UmxOUE5mZHhVSGVSOGx4a3F1THBDX2dnVjRvamdUbnplSmhUbzRMdC1nd3E4eHBVQQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 19:55:00 GMT",
+      "description": "Tope salarial, temporadas más cortas y lunes libres. Las propuestas en negociación MLB-jugadores AP News",
       "source": "AP News",
       "outlet": "Associated Press",
       "domain": "apnews.com"
     },
     {
-      "title": "En toda Francia se celebran manifestaciones contra la violencia contra las mujeres",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONGkxVkczbDJobktkTHJrRThneF9JWXpvVzljZm1JZW9qb3p3emRCM3hNRG1RMnYzbFN5Tm83anB2WTlhVkxpN0d4SmswOExuWWVvUkdOV1BVbVlCdVBHNzdSelNoUXFqZHdRQWYyZjY3YXJ0TFJVU29VeTJZbzlfNzNvYVBsbGJsYkFqX2N2eXdvMVMxSDh1anRzN3ZjZTJDX0xyb1hNUkpSSWxJaG9mVEhVYldWQTd3RWFKOTMxZnRNdlQy?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 18:14:08 GMT",
-      "description": "En toda Francia se celebran manifestaciones contra la violencia contra las mujeres France 24",
-      "source": "France 24",
-      "outlet": "France 24",
-      "domain": "france24.com/es"
+      "title": "El presidente español Pedro Sánchez dimite como líder socialista tras su derrota electoral",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGFvQXdZUnRKZ0thcE5sNWJxLU5ZbF9HUDZJOGx1Nm5NRWhQVGNBcUxhajZFMEZYb2lFWEU0UDNnaHhHeE9JOTNyNnpUaXpMck41NXJOcWpVNVhHOENpSzhSMDR2N3dKZXQ5ZDhEMkxabTNINW9WQXcxZHZmd0FxTXpMUXJVODdlUXBsTVhGMnlEU3RyUExSWWc2dw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 13:49:00 GMT",
+      "description": "El presidente español Pedro Sánchez dimite como líder socialista tras su derrota electoral AP News",
+      "source": "AP News",
+      "outlet": "Associated Press",
+      "domain": "apnews.com"
     },
     {
-      "title": "Zelenski descarta expansión de la guerra al Mediterráneo y rechaza \"amistad\" de Trump y Putin",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMlZyQk03S3poT0VTcFpsSU9lUXFteTNqWnhHQWhsYkJOaXhFeENJSnJtdEx1MzZlbk1oSkhQcVBQWFlpTWhUWk5mUnJ4aV9WTVVNb0tqU2NGWGJSdTUtVWdVSFJzOS1QUDRCTzhzdm1MUEVROXZ0aWJhTUtLSnVpS3pqWUZwODd5SElueXF2UjMtU3N1MC1JUnVSdHR5cXFTUUdUSjRYdllVb0ZDQzlJbnhVUHJNek9acFpNNEVLNFlLeXNuci1Hem1RWjRpY1dLZV9yV014YWR0ZVlmVXc?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 17:48:36 GMT",
-      "description": "Zelenski descarta expansión de la guerra al Mediterráneo y rechaza \"amistad\" de Trump y Putin France 24",
-      "source": "France 24",
-      "outlet": "France 24",
-      "domain": "france24.com/es"
+      "title": "The Guardian speaks to voters as Spain heads to the polls in general election – video",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNalpCdGlvNUNDTWhzRmltc2YwUHI3RDB1eFUzS0o1S29SMUppajhIS3l1cjRQUDdUMEV0S1pDTkt6OHRIaEo4eXBVV2ZMZEZxdFVnR01qRFBXM2Uwa3B3a1N0b20tOVpnUnVwTVJCY0prVTNEQ2VOYWFhelNWME9RWDlKNmJ6UnQxMjNSeVREdlpVSFFVc0c0QjJ1NWQyc3FzQ2R0OQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 08:09:00 GMT",
+      "description": "The Guardian speaks to voters as Spain heads to the polls in general election – video The Guardian",
+      "source": "The Guardian",
+      "outlet": "The Guardian",
+      "domain": "theguardian.com"
     },
     {
-      "title": "Costa Rica bars UN rapporteur on Palestinian territories, drawing concern from rights chief",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVTFhaERnNklOT0hXZlRoWndkWUtRRnlCZ29PZ056TzdPaEpDdExUWWxGZTVadkRrS3ZUQm5yMUprcEw3WUZnMW80Y1ZBTGVjY2JNaExHV0o0SXIyWGpSb3hjUS1lVkR2N1VWeXFveTN4OFNEMTBET0NXR1E3WUVJQ3Q1djcwR2pHVlJQNTExNnVHSG8xZ2IwV3NZeXdaaFpMWVBsM2FXUFAwcktLNEpuV0U4QVEzSEhZX1JJOEhLRmc1bjd6ejFBLWd2NA?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 11:16:28 GMT",
-      "description": "Costa Rica bars UN rapporteur on Palestinian territories, drawing concern from rights chief Reuters",
+      "title": "Live results: Spain 2026 General Election",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRTNwQ09tSkFSMll0UG5DZGkzV0pzT1N1WFU3XzN5S3lCdFNiS29RR3VPZmpENVNlM2dyaVBzYm83TUV6cGNVeENLZVRUVW9jWlNBV09XZC1neWRac3VTZmIwR3JBQzBXdXQtNU9mU3EyWk01cnd3?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 19:33:00 GMT",
+      "description": "Live results: Spain 2026 General Election Reuters",
       "source": "Reuters",
       "outlet": "Reuters",
       "domain": "reuters.com"
+    },
+    {
+      "title": "Bezzecchi wins sprint, Marquez penalised after fire",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZmktVUxMMHFqTzkySUdpVFV3eXRWV3k3N2pmY0IyVG92UmdNZktiaTlQV1h6WjZTSGlwU3NtVktlVGVfQU9qY2NSV1RCMHJSTTE0dXRLU1h5OXZ4dm5kbmFJQ2JQcW40cmdfSnJFNXlWMmZmdzZWTGpqRHd3cDJva2l0MWZuTjg0bk91cWwxcWJkUkxLcFdkeHFqRm85MDR4?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 16:32:57 GMT",
+      "description": "Bezzecchi wins sprint, Marquez penalised after fire Reuters",
+      "source": "Reuters",
+      "outlet": "Reuters",
+      "domain": "reuters.com"
+    },
+    {
+      "title": "La vida de Pedro Pascal comenzó con una ruptura. Todavía lo está asimilando",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ra1I0ZUUwNHdFVGRWc0VVUF8wWDZQSjI5b0pBOUdoU3lnU3VtYldKOUFVbFdjS3B5VmhxaWpCQWlzb0ZWcmhzWDNiWHhjZDV5VGFvYzlhejJWMXJxUVhya2h6M1J2UURJMHNybFNHQldVV1FqcE5QZkxpS3docFE?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 13:40:25 GMT",
+      "description": "La vida de Pedro Pascal comenzó con una ruptura. Todavía lo está asimilando The New York Times",
+      "source": "The New York Times",
+      "outlet": "The New York Times",
+      "domain": "nytimes.com"
+    },
+    {
+      "title": "Partes de EEUU se recuperan tras la tormenta de Acción de Gracias que empapó la costa este",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTmNRUzFWYkpRbEVhU3EyWkZIRzY3Yi1KY3VPVzhjOHFIbjJ1NklvZ0l4UDN6cHNOV2NJcXFxZjh4Wlh2RlFjT3A0WGdYWDd3UFNYUnZSZVpzSXI5U1YxN19iandmdlAzSVl2ZEtIU0o4N25XUmQzRWRuRkxZSkdfRS1CcmVPTThEMmRwb2RQUWR0cEpadm9zdGVkVUlnTzY0aXBnYkFkV0k0N3FnbEthTndB?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 07:19:00 GMT",
+      "description": "Partes de EEUU se recuperan tras la tormenta de Acción de Gracias que empapó la costa este AP News",
+      "source": "AP News",
+      "outlet": "Associated Press",
+      "domain": "apnews.com"
     },
     {
       "title": "Cargo ship sinks off Cuba, leaving one dead and three missing",
@@ -355,28 +487,19 @@
       "domain": "apnews.com"
     },
     {
-      "title": "Diario privado del papa Francisco detalla una profunda crisis espiritual y encuentros con el diablo",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMGxOLTFfY0R0Y1kwRjJWck1PSjNnNTRWMjc1TXU3RHA1eFNHT2xHd3VxYkd1QVdlNjdPTkJHM3pvbTRSMXZMcWJpa0lEeEJJMUFabVpiZVRPb2w2d2dobU9valdlNnpVdGZnZ3M5QmhGbnhKcmU3NTJUeGV0c2hENTdaM2ctanU1cmt0dFlCNFhQSXV3S0ZfdWk0YTRTbm1MdkVhaXJpUE5Tb0QxZHow?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 15:07:00 GMT",
-      "description": "Diario privado del papa Francisco detalla una profunda crisis espiritual y encuentros con el diablo AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
+      "title": "EE. UU. pausa las operaciones militares conjuntas con Ecuador",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcEtHeVA2UFR5ODRQVm1YWXN0NXU1Z3BuWDlLWHNwVU9meDRTQlhObDJ2R1Bic2FEcG5Mb2xEb2NXX1pJVmR2SjQ5TUdWTDF6Vm51OVlzcVFXcHM4WEZpQ3J2X3pkTDVqSjdMREQwcGtVU3ZmdkJKZWlxQXpUOEVsTjlkaGdvaTh3elVWS2ZFZlQtZmY0UTQwcVhTNDBCX2F4YldqeEQzeHFuRHc?oc=5",
+      "pubDate": "Wed, 25 Nov 2026 02:54:39 GMT",
+      "description": "EE. UU. pausa las operaciones militares conjuntas con Ecuador The New York Times",
+      "source": "The New York Times",
+      "outlet": "The New York Times",
+      "domain": "nytimes.com"
     },
     {
       "title": "Trump respalda restituir al director de Nvidia pese a acusaciones de que tuvo amorío con espía china",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTU0xU296eVdYRDBwT1FsaG43WnNzaUVxN2VpYWtiRUpYdXhnUHdUN1JKZkFWOWJJa0FLSUdqWWlvdENjUElla3BwMkplenFVLTZsN0E4TUkzOGRsYVZGMENtbEFmT1NfcGNVNEtWS2FsYUx0MG9UY2ZPY3g3RUNILW1FVjUxNnFuU2xVcnBRd0pLRER3aXhFTmVva05FQWpoOUdhN2Y5MWlOcnJXcXc?oc=5",
       "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
       "description": "Trump respalda restituir al director de Nvidia pese a acusaciones de que tuvo amorío con espía china AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
-    },
-    {
-      "title": "El rey Carlos III habla con jefes de gobierno en Antigua y expresa \"pesar\" por la esclavitud",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX0dHaHoteEhreWhGd3JLaE1SV01qNUxkN0dqZXN5cFRFTDdTdFZOcHVaZ3huU09iYldmWFlTbkNtNi1UZ2J6VVpRYi13WDRKN0lBR0pKNEtLMTY1V281ZUJkd0l0clFIRWVEUkZEeVBkLVc0aFBDQWFwU1FYYmJRaUkza3hBM0JPblV1NEFEakFmNl9OOHNxVVE1dW95Ym5QNFpFOQ?oc=5",
-      "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "description": "El rey Carlos III habla con jefes de gobierno en Antigua y expresa \"pesar\" por la esclavitud AP News",
       "source": "AP News",
       "outlet": "Associated Press",
       "domain": "apnews.com"
@@ -409,13 +532,58 @@
       "domain": "theguardian.com"
     },
     {
-      "title": "France 24 - Noticias y actualidad internacional en vivo",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5aWUVWQTV5LXdHUFdVOVFxRS1zYlM1UHhDR2kwdVotN3hEU2ZsUEcwekRVT3V3VzM0R0JlTTF5VThRUQ?oc=5",
-      "pubDate": "Mon, 06 Aug 2018 08:41:09 GMT",
-      "description": "France 24 - Noticias y actualidad internacional en vivo France 24",
-      "source": "France 24",
-      "outlet": "France 24",
-      "domain": "france24.com/es"
+      "title": "Advice | En ‘la ruta del lechón’ de Puerto Rico, 4 lugares para comer delicias asadas",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1bkFLdTg3WjZqbzRBN3VJdS1STnd1WVFSRUcwRERfUW51MFJqUWwySUhpT2VkN3dwVV9tR2FreEZIbjNySlo4Y0FuMlpaZkJUMzRwOWMwNy1aN1JvZjBpbENrMzViTE1wUW9fNWhrbXEtcDZFcHlUZ2VB?oc=5",
+      "pubDate": "Wed, 26 Oct 2022 07:00:00 GMT",
+      "description": "Advice | En ‘la ruta del lechón’ de Puerto Rico, 4 lugares para comer delicias asadas The Washington Post",
+      "source": "The Washington Post",
+      "outlet": "The Washington Post",
+      "domain": "washingtonpost.com"
+    },
+    {
+      "title": "Opinión | AMLO quiere minimizar las revelaciones de Guacamaya, pero son gravísimas",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamF5Z2VwSnlHUXdFVkVOS0ZndTVHaTFpS3YzVHNmUHZkRkh6U3NSVENrc0FBaWJkQXVOM244OUhjTjV6RUdWTDFlVjFMZVNSVDQwS1lwUzlSZlB6NVNDZXZySnE1bHNWcW1SeVZBdHR5X0lRZVQ0VUVMYi1qUmZZR01NMm1hN0Vwbjl1cjJuLXlKRzZnOExNbDM4N0hJRFFrNzlUSkI0QUE?oc=5",
+      "pubDate": "Mon, 24 Oct 2022 07:00:00 GMT",
+      "description": "Opinión | AMLO quiere minimizar las revelaciones de Guacamaya, pero son gravísimas The Washington Post",
+      "source": "The Washington Post",
+      "outlet": "The Washington Post",
+      "domain": "washingtonpost.com"
+    },
+    {
+      "title": "Opinión | Rodrigo Chaves sigue los pasos de Trump en Costa Rica",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQU9JcDFpdWdfelJSbzg2RkluOTlfcFJHTmxJYzhteGcwaTA0WXdKQWw5YlJjQmN1SXRRWnlPY2xjYW85SjZYSzVsVllWQlNvTlA4Ti1CdFBJVWdLa2k4TUZReE9peGpqcG96aDVzV21qZFpYLUtrYnpiUHNxZDRyUlRIaFJ2c0hBY2twUmotb0sxOFlXeFFDeXowTW43MmNkV3ZRUXpTWU80VDctS3lsa2NhcDJiRGdHUlVib3RQdUl2T1NW?oc=5",
+      "pubDate": "Tue, 13 Sep 2022 07:00:00 GMT",
+      "description": "Opinión | Rodrigo Chaves sigue los pasos de Trump en Costa Rica The Washington Post",
+      "source": "The Washington Post",
+      "outlet": "The Washington Post",
+      "domain": "washingtonpost.com"
+    },
+    {
+      "title": "Opinión | No basta con decir ‘no a la transfobia’, hace falta posicionarse abiertamente",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQUxKeWU4RGl2cEl2dDNxeUxGOEp5RWNudF80V3B6aVF5M0tQTGIwcHpBMkZUajc4TWQ4T01HYWlkWHZudjlqV2Z2WHVpcUp6QUplRUViVVVQc3hvb2N4V1dzdXNHRVdzR19KTFM5S0N3QVZzZ3J6U2JadE9mc015LWVVXzRjeXc4VVh6Zk5DMnZ0d1JPNDlmaTVCMFRKU1gzcW9kNGxXbGVjeVk4R2sxNWxWMDVzampx?oc=5",
+      "pubDate": "Mon, 29 Nov 2021 08:00:00 GMT",
+      "description": "Opinión | No basta con decir ‘no a la transfobia’, hace falta posicionarse abiertamente The Washington Post",
+      "source": "The Washington Post",
+      "outlet": "The Washington Post",
+      "domain": "washingtonpost.com"
+    },
+    {
+      "title": "El abuso sexual en el sistema de orquestas juveniles de Venezuela, un ‘secreto a voces’, por fin quedó al descubierto",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOEdkRHhScjV1aUVCRGhwaGxlZmdFT253QVlUTHphcGZHR3hHbU82SjVNcmV2eXVVNUpKNURRQ3JqWEVLMXdXYTAtVmdhUGJ5eHNlNGY1R3Nuc2FZWUtrY3NpQUdJVl93N2Q5Vk9LaUpGMVYtVHBvYzBhUTZ4TENid0JyUklaUmFHbnlCaDdtMWNYTEhuaWx2c3VLajB4N0EwZFVQNmJqV1NCRFpmQ0hvZ2hhTkRSTkxOOWpmbDFlMTlQR1dPcF84a0hjYw?oc=5",
+      "pubDate": "Sun, 30 May 2021 07:00:00 GMT",
+      "description": "El abuso sexual en el sistema de orquestas juveniles de Venezuela, un ‘secreto a voces’, por fin quedó al descubierto The Washington Post",
+      "source": "The Washington Post",
+      "outlet": "The Washington Post",
+      "domain": "washingtonpost.com"
+    },
+    {
+      "title": "Opinión | Estados Unidos debe agradecer el trabajo de los inmigrantes",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUkpabWctNmtyTTdmeEFRY3lwcWxCQUl3eXBNTzVTMEtwcmtmSDg2UXRkSVFIRzZwY2UxSjlBMnl5Nk4wb180LXhqRFhpWllJLUFPWVVLR211dEZqeXhFSGZHbjE5eHhGcUd6UldERTlnUnBNOEh1VVBuTVg0enlKX2I3bVd0MGt5c3Y3YW9IbEZ4S1BpOGV5TUI2RUc4MUViUGwycEVROVVTcXQ2ZW81b0FDT0NDbTdnbnc?oc=5",
+      "pubDate": "Wed, 15 Apr 2020 07:00:00 GMT",
+      "description": "Opinión | Estados Unidos debe agradecer el trabajo de los inmigrantes The Washington Post",
+      "source": "The Washington Post",
+      "outlet": "The Washington Post",
+      "domain": "washingtonpost.com"
     },
     {
       "title": "La Liga fixtures | Football",
@@ -431,15 +599,6 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tZEd2dW5wQUlNN2VhYnNLQ0RidmdWT1M1U2tOQUREMHp2UlYwS0pBOU5CbEZaVHJlb0tqQjgyYTBMRFNVakx5RVVfdTFFWTdOcmpOUWJ5anRIM29pOEJ4ZTVYVEhHVmFMUXBFdjc4NlQ4Zw?oc=5",
       "pubDate": "Mon, 09 May 2016 12:26:27 GMT",
       "description": "The Guardian in Spanish The Guardian",
-      "source": "The Guardian",
-      "outlet": "The Guardian",
-      "domain": "theguardian.com"
-    },
-    {
-      "title": "La crisis del agua de la Ciudad de México",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObTVMTDBaa21sMzFoRFJmeldsTDFDTks0NHRfWGxXbDR6eFhkaWhnWFRZbFhSSDZScDNnUzNTLXpzdmE3ZFF6WFh0QTBMbVZpNHFjLXNQc0ZRVkJnSlRXanZrWHNyb1VWU0ljZ3NTRjVmNGZzc0JOWEd5WUhEcWZHZTdLSHVraGkwN3NUZDF0WUJZdw?oc=5",
-      "pubDate": "Thu, 12 Nov 2015 08:00:00 GMT",
-      "description": "La crisis del agua de la Ciudad de México The Guardian",
       "source": "The Guardian",
       "outlet": "The Guardian",
       "domain": "theguardian.com"
