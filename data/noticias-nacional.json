@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:41:14.296Z",
+  "updatedAt": "2026-12-17T11:59:08.145Z",
   "sources": [
     {
       "name": "El Universal",
@@ -22,9 +22,8 @@
     {
       "name": "Excélsior",
       "domain": "excelsior.com.mx",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "El Financiero",
@@ -41,9 +40,8 @@
     {
       "name": "Proceso",
       "domain": "proceso.com.mx",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "Animal Político",
@@ -60,6 +58,87 @@
   ],
   "items": [
     {
+      "title": "Proceso destapó el caso Samuel García en 2024. La UIF esperó a las campañas para congelarle las cuentas",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkM0dlRwajFjM2VxZEt5d19ud3REVER1ancza1l2T3lBTTctbWN6RmRnTUc1WTlrbElMaElONEZ2dkR0djc3d0dDZFdpRDRQcTItYXNxZmR2SmhMTlBqUlo0MEJzcl9rcVdSOWRMaUpHOEVodkNvTjFMb0tCRDNkX0dtUXQwQmNaSHVIbG1vSzFVWHJyMnJadkkzc2U0eGNJN1FCczJR?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 11:00:00 GMT",
+      "description": "Proceso destapó el caso Samuel García en 2024. La UIF esperó a las campañas para congelarle las cuentas Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
+    },
+    {
+      "title": "La CNDH se enreda en su propia opacidad",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWjJzVFZmR1BaQWpsVG83WjRPdk0tYV91eVR0NTVzQURIdmdaaWY4cEJFOEtGbmxVNHg3QXh0dlhtMGpwcnJVdTRWbEhuYVVmbmNpR1hfdU41ajBOVWx1VDVLcFd1b1VGc0dYVDlFdzVZZmFrenJEZHRkRVVBYXg2M1NzR25lSGs5bTdfUGE5aDF2M2k4SDhhekxfRk5SQQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 11:00:00 GMT",
+      "description": "La CNDH se enreda en su propia opacidad Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
+    },
+    {
+      "title": "Director del ICE admite detenciones antes de tener órdenes de arresto",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTnFrVzltWE1BSkZWLUR4S1JvTkZ1T3FEZkNxYzhVQi1SMUxubzFJdmJkTnVHWTBndl93UmU0QWZEemZKQlFIQzVEMm90UDQ2RDBiS2dqTHU3cXJEWXhlZVljb2QtaDNxeXMzaFBfSk1DY2ZIaTZrLWdrTTY4RC1wazlvOUFpWC1UbGxERDJ6TnlFM09lWkZmaEpqVFVkUE5nNEFMNjNSZUY4bVMwV3lZMEtuRUdOS2Y0czF4TVhJb1pNdklYbHZxelZreHdsZw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 10:58:12 GMT",
+      "description": "Director del ICE admite detenciones antes de tener órdenes de arresto Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
+    },
+    {
+      "title": "Telefónica cierra la venta de su filial en México por 450 millones de dólares",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONU9naFlKRWd2ZlY4SlRselhWN0w2RXVFeUkxNVdCNmNuTmZla0pEaDUtZ2RFRHRxUDZ3VExtbXE4NnFzcl92cE1mZ2hKUUVwX21RZUxsVzJBZkdaVXlCbWJYTDFZUndzNExsZ3c2N2RhaFBldnpZUlFlUlc4eV9CcDlOWUdwNmN4ZXdPZkNoNzhZWm8yQWRPUVhtRlZsbGQ3Q3BsM3hyTnRDMWND?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 10:58:00 GMT",
+      "description": "Telefónica cierra la venta de su filial en México por 450 millones de dólares Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
+    },
+    {
+      "title": "Destrozados",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sa0Itc3dUU3VCOUt1bXJETlJmVENGYUZYOVd2WGNIejN6VHdKQU53ZG5mdjQ4b1hFUXJ3R1g5NUdPWmozXzEtNDJOOXZZcHZLWk42bHVudlVEMmRUX1VpWVJqYmV5QzDSAWdBVV95cUxNazFpWmhBUEVHdXJVcnhPdkdsVHBUT2Q2QV9iT2xwVFhWVXBCYUJMUVlydGw4YXdkVTBvV3Nwa1lEUEkwOUh0dUxvS0wzZm04UHN4cVhadDVGMktXWkNydXVSdkhJMzdz?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 10:57:35 GMT",
+      "description": "Destrozados MILENIO",
+      "source": "MILENIO",
+      "outlet": "Milenio",
+      "domain": "milenio.com"
+    },
+    {
+      "title": "Adriana Soberón",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZnpJNTJ5bXg2Qm52MHRISTE0TnJrUWhaUWF3Njd2MnBiMF9LUVRRcmxEbXd0aXlsZWlZQUpoOFJTUWRpV2I1SnRzWV9FTHMzMWNFNV9VVUliWTQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 10:42:00 GMT",
+      "description": "Adriana Soberón MILENIO",
+      "source": "MILENIO",
+      "outlet": "Milenio",
+      "domain": "milenio.com"
+    },
+    {
+      "title": "Contrabando de chips de Nvidia a China fue advertido por el Departamento de Estado de EE.UU.",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc2RTX1hzdjhyanBpcE9NalBmczZ4YUxLZjAtQkpEV0U5QTJ4SWtuVnZoOU9BZ0JtdWpwOTNhZksxc3h4ZmtydVlFZW1uMnJEQVdiQ0JwSm52RXRUc2tYeHlUV1lVVU1FZlU1Wkdrc0V6ZldvWTFoZVhGeklra3cxcjl6cVFhSlNwUXotcXE1MkN2em1WT19OR0hsZFJQalE3THppWW1aYkhBMHN6VzV1NXpuT01BVTNwM1JCVFZKOS1LaGNJS2FJN2QzVFFGUQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 03:12:00 GMT",
+      "description": "Contrabando de chips de Nvidia a China fue advertido por el Departamento de Estado de EE.UU. Aristegui Noticias",
+      "source": "Aristegui Noticias",
+      "outlet": "Aristegui Noticias",
+      "domain": "aristeguinoticias.com"
+    },
+    {
+      "title": "Se despide Telefónica de México; concreta venta de Movistar",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTGcwX2lnR1h5TUNBSURYUHUxWlNNNzBEZFg3emNVX09WV1RMUEYycm9UM0VGZHVvNFM1bWYtQU84Sy1wQUtsZWlqN3l6bF9odEp1QlN2Z25qQmJEcktCdTNQQV9ldUNRU3FWUGxTT0RtZFh3OVdQbVhJc1dYTzI4ZUZlVWdqQ3AyRzBJbzBPRHJyRHcxTTdn?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 01:31:07 GMT",
+      "description": "Se despide Telefónica de México; concreta venta de Movistar Reforma",
+      "source": "Reforma",
+      "outlet": "Reforma",
+      "domain": "reforma.com"
+    },
+    {
+      "title": "Suman 341 periodistas presos en el mundo; China encabeza la lista",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLW1KaC1SZWxteEEwT01GcU42dTlGVlRJUmVxX3JJMTdDT2VocnRCS1M4RGNsRXVrNkFCUUltaG5XakNtS0pzMkhwbTBSbXlCaWk1R2F0VnYzRGpaU05nS3FMZWU4Ry11TUVNRDBVYlVSNnBWcHpOalU5REh0UWNIektUZWU0WW1CWGJVbXFKbWFCaHBmZnVZcHBnVnpsTURrVW0tWWsteXBSdw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 01:16:00 GMT",
+      "description": "Suman 341 periodistas presos en el mundo; China encabeza la lista Aristegui Noticias",
+      "source": "Aristegui Noticias",
+      "outlet": "Aristegui Noticias",
+      "domain": "aristeguinoticias.com"
+    },
+    {
       "title": "Hallan camión robado con chips de Nvidia valorado en 200 mdd",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWJ5N292blgxZjE4VTRSbXhNNzgzZThDVlVxZDlkdEJfbnlnOGJtUzZiZXR4UmJmRDQ1WVl5YlctdElRTV9xMXVJb1R5eVpVMTU2QjZWTzBKa3pvV2NsbGhDdzhXVlNOV0dXSlRqNXlTWlhfeWduUU1JcE5IRTM5S2dwZ2w0RFk0Y3MzSGRGbHFoUlBXbnpxY3JLTmF5dXNRWnJGcg?oc=5",
       "pubDate": "Thu, 17 Dec 2026 00:47:00 GMT",
@@ -67,6 +146,15 @@
       "source": "Aristegui Noticias",
       "outlet": "Aristegui Noticias",
       "domain": "aristeguinoticias.com"
+    },
+    {
+      "title": "Investigación contra Samuel García tiene autonomía y sustento jurídico: ASF",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU3RMVTlPN1hHMjhkM2ZuWU1leElPYVk2TGQ4WW9sb2I5OHZ6bk93NUUwUTFWamY4NXdfLVdqLWRQc0hiel83MktJb0NKZjF5OVFPSUNXdlE4VWs1a2E0aFlHLUdCSk1mRUc1cEtTa3VFSWNGOUFGT0IxbzZuZHJ3N3hsZHByUTlhYmpha3Zn0gGTAUFVX3lxTE9jMy0xaEVwUlRCUFNiN2RoazliVXNKYmFpR0NoWVhKQTA2dlZ4T1BUMkZsMGZzWU5vNWE3SklrSmU2aUlZbTNEcXMwMDNHN2d3azE3T0JtNGM0UFJYY0E3ZjJ0aEJyWGRmUmNNTk5mYlNmb00yWWktUkV4LTdrMEQyc3ZJR3dlWVhtQkthcFRQRlVRSQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 00:07:39 GMT",
+      "description": "Investigación contra Samuel García tiene autonomía y sustento jurídico: ASF Excélsior",
+      "source": "Excélsior",
+      "outlet": "Excélsior",
+      "domain": "excelsior.com.mx"
     },
     {
       "title": "Exvocero de La Luz del Mundo cayó tras caso de violencia doméstica; amagó a policías con arma de fuego",
@@ -78,13 +166,22 @@
       "domain": "aristeguinoticias.com"
     },
     {
-      "title": "¿Qué pasa si la ONU no elige a un nuevo secretario general antes de enero?",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdDY4ckphdmRXdG1NbUxQVjliV0YyYlNnMXI0dkFWS0ZhSVpoOWotc3hNR2hyV0tNbGhCaFZOdmZPVjA2OERMUWN3c2ZOYWtnMGZTdHF2LVlBXzQ5R09NZzMxSnJkUm5mTnhuUHlJOXpYUEFZLTNuRHBlUURGdzVoU2NqTmV5RTF0U2xQa0F1NTlZNDJ5T0hmS29VRFdsZERXVFRBSkttRWNYSThMVXVPajFXVWM?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 22:28:00 GMT",
-      "description": "¿Qué pasa si la ONU no elige a un nuevo secretario general antes de enero? Aristegui Noticias",
+      "title": "ASF defiende indagatoria sobre Samuel García; indicios datan de 2022",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMVVFUHBNQWRGRnVYeEdjSGlkVEhEV2ZwcWMybGY2UFk4eXVONDk3Rl9FUEVhLVpUWkI4MTZJYXRaQXRiYndDLXBfUXgtSU9RMkhVZ3poUGNQMWtHcEY0ek5icVY3Q0l0SGNvOXNVRU5ZemEzUnVpQnc1U0o4UVZ3Zi1BMnl4TVFEdE5MR1hSUjZxQVl5YWpRdUdmMDc1a1hKOGh6OXpBa0ptblZqMmVr?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 22:38:00 GMT",
+      "description": "ASF defiende indagatoria sobre Samuel García; indicios datan de 2022 Aristegui Noticias",
       "source": "Aristegui Noticias",
       "outlet": "Aristegui Noticias",
       "domain": "aristeguinoticias.com"
+    },
+    {
+      "title": "Advirtió ASF lavado de recursos en indagatoria a Samuel",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUy1jTDJ0U01lQTl2QmpTNWVnMUVZd0NzTXp3aWJodmFPTkpwbV9rOUl6R1dWSDVnVDVaeXlOSWtVb3hRdUJkZEpndUtBV2ZETEVwQ3BRMS1TT3c5X1pHR1RpOGF4TmFhTFJrZVRCLVRfNUwzMmdpZzFXY1hPZFhoM01zU2x0emdfNlllUlp3RGJZWEU?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 22:27:53 GMT",
+      "description": "Advirtió ASF lavado de recursos en indagatoria a Samuel Reforma",
+      "source": "Reforma",
+      "outlet": "Reforma",
+      "domain": "reforma.com"
     },
     {
       "title": "Pone Sedema sellos de suspensión al CAR del Atlante",
@@ -96,15 +193,6 @@
       "domain": "reforma.com"
     },
     {
-      "title": "FBI incluye al mexicano Julio César Montero Pinzón en su lista de los 10 más buscados; ofrece recompensa de 10 mdd por \"El Tarjetas\"",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYmRvQWU3QkVQTFd5M2huRmtfWGhTdzBMXzdkR3owS05aYkwwTVppdUZpdWZaRTR4bUJBRy1LeUpJak42NFdZSndoT2ExRU5POVJrOGFPa2d4bXh0aGVzYy1Jd0xzamxJUTdDY2p1cWFkcGVtc1BqeE91QThJQlhXWjJ4Z2xYeEIzdTk3X0ROTU5QZkdoX0I1OS1iQzVIX3dTRU1IRXZiV1ZBRmVkUXgyc0ZrTFNfUkd0ZkZTQUpXRUwzdVpXTEk5WTJIcmhsUEtzaG4wTmY4a0lYWHB4TTc1NUY5ejllNWRzNllCWVByakJ3MTlkSTRvZGlTd9IBjwJBVV95cUxOX0txd09JWWlCTndFYURCMnVmUDZpTXYycmpWSjRWM0gwby1FSTJ4R1N3a3R3SkEwR2dSRWQwT21qNGI0eXgwdkdWWUtneFdYZFZxdUxUc2FRMktnaXFvTEZlbHNvLXpkRlhvS2pILUxyblVjdWNodmo4aEZja0ZNMXYwOWF5cDJWOE53Y2xVQXRUOUpmYUtYaE1wVlIydE83QmFxdW5ycEJqTWRHcDdNNnQzNkZFdzdqaHRvb3BZd016MG5hZEVnZ1ZoeXZOWUMzM3JMQ2lkVk9DY2NHdllHLUZtM1JBUU1ZRnBYdTBoQnpGcmZOT1JGYllOYjQ2YnVMVXNiMHBveFR5Uy05SkM4?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 21:41:00 GMT",
-      "description": "FBI incluye al mexicano Julio César Montero Pinzón en su lista de los 10 más buscados; ofrece recompensa de 10 mdd por \"El Tarjetas\" El Universal",
-      "source": "El Universal",
-      "outlet": "El Universal",
-      "domain": "eluniversal.com.mx"
-    },
-    {
       "title": "Mark Carney bromea sobre la memoria de Trump tras el G20",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeG1ucWZadl95V0QxZmVsTkp5ZU9NNUV0Qk1kUTRUOGZpQm9BS2hhMERuN2JTWEJSRW1wU2RreU14bnMwYmJiSEJkbGs2SXNRcFZVQmFsdTQwcEVieEtQRGEwckllNDE2Nk5BdUdPbVRVdVJwREVZRUlFUE55SnVXUWJ0bkRZdTNla0w3ZkJkRC1Mb3lxcEFuZlJUYzIxX0k?oc=5",
       "pubDate": "Wed, 16 Dec 2026 21:22:00 GMT",
@@ -114,13 +202,22 @@
       "domain": "aristeguinoticias.com"
     },
     {
-      "title": "Reportan hallazgo de restos humanos en fosas de Chihuahua",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMnFlYmpETGNfeEF6cWVNNXhvaHZzSnl3emptN2h3WW9WVzZGWmJ1b3lFeFdyc3BIRkhiTzZSM2l1WFVteU82Vl9lcHk4NkVQQkFvT1lQdDZxUU0wMEk2Nmo1RmZkc3kxRE5ycWtOdlN6YmNnekY4bWpiWVVjYWtZcHJ0c0wtR0pRd1FDWk9UTkNhclpRVGVtUzU2SHBtZlhMT2c?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 20:47:00 GMT",
-      "description": "Reportan hallazgo de restos humanos en fosas de Chihuahua Aristegui Noticias",
-      "source": "Aristegui Noticias",
-      "outlet": "Aristegui Noticias",
-      "domain": "aristeguinoticias.com"
+      "title": "FBI incluye a 'El Tarjetas', del CJNG, en lista de los 10 más buscados; ofrece 10 mdd de recompensa",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWllaSjhSbGxwU1Q0M2NKYllSeXkxWDc1UUN3UGZnekFrVGxZSjd1M0o3XzhmYUxFb2Nxa0ZMSW5aTkhpSkZSWmxWaE5MSnBPTlVTM04yVWlfdlZlUjFtdGR2b04zc24xTFFYejVfXy1Yb01aQ2FTenRSLVY2SmxUZ2lSNHFZYWxMeWlHcHJVWk1Vb0dqWGlVNEV0R0xHMGtmd1ZYZVZVeGVDdHB60gGyAUFVX3lxTE9NYkpiMllYUzladk1EVWpNbHJrNTA2ZkxZNFl1UTMtb1lTZl9tZ1pReE9RZ1lqSzEteUFyQk9nbndhUkJTS0VLcVFsenl4UGw5bzMwNnplTWNYTmpCY0IyNWpOQ0c2bkpvWDFZM3V2YWE4cTE2WnVXNHhIYWZhRDRGUEFMYmxkdWduSmpUOWRtWFlQQUgwNUlZcjlJSDZzclM3czZ4RWVPa05rdk5ZdWx0Unc?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 19:40:03 GMT",
+      "description": "FBI incluye a 'El Tarjetas', del CJNG, en lista de los 10 más buscados; ofrece 10 mdd de recompensa Excélsior",
+      "source": "Excélsior",
+      "outlet": "Excélsior",
+      "domain": "excelsior.com.mx"
+    },
+    {
+      "title": "Aprueba Congreso de la CDMX Ley de Rentas Justas",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ2tMSjUyZ3NhTEl4YWkzcmQzZlZtbms5TXFaUUdTYTFyUHdqakc0eVFPT0d0Y0JmT0plVm1sQkdPc251OXV2a2FBa2VfRnl2bjQyUkFVQ3FCdzFEaHdlQnA2dlg5cl9NY1N3Sl9FTjZOTkIwYlg2RUhQaXlLU0ZVemZFb21IMlpRSFE?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 19:36:02 GMT",
+      "description": "Aprueba Congreso de la CDMX Ley de Rentas Justas Reforma",
+      "source": "Reforma",
+      "outlet": "Reforma",
+      "domain": "reforma.com"
     },
     {
       "title": "Congreso de la CDMX aprueba Ley de Rentas Justas",
@@ -141,6 +238,24 @@
       "domain": "elfinanciero.com.mx"
     },
     {
+      "title": "Sheinbaum respalda la Ley de Rentas de Clara Brugada en la CDMX",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeDhFWFU5VmtYRExaYXkyRE8zdldXTUhHU0ZNZjNIQkpiSDgxbkIwOUZtUFpzMXh6cFVocE1pUWVwTi1hdlNoTGhXdktuY3RNQlJSY1RhNWpPR3BPRnl0T01mX0JKcWp6eWpDZGYyMTUzcFVNeUpDMGtMQkJ0Nmd2emZ6WXk3LS1m0gGOAUFVX3lxTFBiaUtuODV6WmtvMno1dlppeVlKUlpFUnNJZXNRQWNsU01jUzNDOFlLenJiT21MaExINFRvQ1FwV2RnRmRmWS1IZ0xIbVBBWDUtUXhleGdEckNqYl9VbGdSZ2NwY0xaOGlta0pkV2Rtd3dUOGFpMmZNNTZ2Zm1NVVdNMU9STjJFS1dnODVyZEE?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 18:20:48 GMT",
+      "description": "Sheinbaum respalda la Ley de Rentas de Clara Brugada en la CDMX Excélsior",
+      "source": "Excélsior",
+      "outlet": "Excélsior",
+      "domain": "excelsior.com.mx"
+    },
+    {
+      "title": "FBI incluye a 'El Tarjetas' entre sus fugitivos más buscados; dirige esquema de fraude y lo relacionan al aten",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORXdTOTBRbFV1R3J4aFpWa3hzUE85S1ZhR1dfX3hERFUtOF93VERmVmtNZ19CbTBFcEZhMm9tSXpMejh3eDhRTUhMNWNjVHAyZ3VXZjNQc0hncGFuOE9JQV81LW12UUU2TENfQ1pkSDR4SkptMzA0bnZlMTRSNGJWZlNUMHJ2aTZTNFJHVlV30gGOAUFVX3lxTE1OQ3ZRaWJQRzROVjNwdWpVZ3NaVEFSZXIybnJtSThZWFhCWDZybUVpTFYtNTdWam83NWxyQXh5X0NhaElBS2VsY2NBR0RqeWFiY2JGenRtYlRXdWUzeHJHS05JYmNrSFVoTUNWTVVGellzQjhhYzVrM2RmUnFEUWNjZFNpdjdyUlhKNVBEa3c?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 18:06:00 GMT",
+      "description": "FBI incluye a 'El Tarjetas' entre sus fugitivos más buscados; dirige esquema de fraude y lo relacionan al aten MILENIO",
+      "source": "MILENIO",
+      "outlet": "Milenio",
+      "domain": "milenio.com"
+    },
+    {
       "title": "Exdirectivo de Rayados destapa escándalo del Turco Mohamed relacionado con apuestas",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTHdfRjV0RDZSMUVCcjItMlFLM0FBU1VVOTZYRlZfbDA4Y2pYZnN3c1BfVVI2cVlURXpjbWFWS2V4QWc2ZVhqTTNRUDFKUHFCV0FiYWZ3VVNEVHI1QnoyVVd2ZjZzSkg4a0VjRVhhSkZmdWVrZ1JON0U4b21jOHk3dkFOd3VrMWN0X3pJY2JESWd3emdTbGJLTXlrZERiQVYwTDFJeUF4ZVZpZnBMeVdtTVM1eEVXd3YxTzYyTkEwSDF5cDVJb1hBSjJDeVZYbUk?oc=5",
       "pubDate": "Wed, 16 Dec 2026 17:43:00 GMT",
@@ -150,6 +265,24 @@
       "domain": "eluniversal.com.mx"
     },
     {
+      "title": "Aprobación de Claudia Sheinbaum alcanza su nivel más alto tras alza al salario mínimo",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQlBIclNZNUQ3MjJoSFFfU3k2R2RjT3g0TTJoajN4TWdTX0l1UVBtcG9zelZqSHlWS295YjBUNFpSUWpNY0VwT05kYzFhakpUTXY3TnVZaWE5QWV5blY4Q1NWN0p4SzVLUFIwcTBleUtvYXU2dXpLOWtiZExWSW5LcDFuZkttZWxpVmJVX1kzMXdPbmxaVzZBcDI1cWc5Z9IBowFBVV95cUxOZnl2ZEVvVnNCeXpWQms1cngwNVZSd29Zak05ZDlvelYyVHlnRkhsY01uaUJRdTc5LUtEbkJMX0UtTlZNQ0pEcW02WnpVc0pjcnhnOHNyaTBycVRuUFdKXy0tMG04WEFOanVJSnhtU3FYMWNHZ01qOWQtWk9BakxvZzBFVDJFYTlkcjU3djhRcmdpNTZYcHA0SmNJTi1aX2tsMkQ4?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 17:17:23 GMT",
+      "description": "Aprobación de Claudia Sheinbaum alcanza su nivel más alto tras alza al salario mínimo Excélsior",
+      "source": "Excélsior",
+      "outlet": "Excélsior",
+      "domain": "excelsior.com.mx"
+    },
+    {
+      "title": "Jitomate da tregua: Agricultura confirma que el kilo ya bajó; está en 45 pesos",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNl9aTlZWbTRjRTdhc014Wjd3eC1rRElPeUVwbF9wQU1GdW5GcVdDY2lmTDgyRDVMNERHWUd6NTZvUjVsREx4Vzl4LVF3OFJIMG1Sa2E4b0dJcDREMHg2Ykg5ZkZ1d2lmdGZtdnR5TGtjd3JGS01qeUo3amtWREl0SlAwTEVJM29zY1hyVFVmQVI3WWdzSTVCcGFKUzV6VzBmWFHSAacBQVVfeXFMTi11b0tPWjYxTDBCakRPZkJiM2dxZVliZWpULWZRTldlVFp6V21VdDd0YUlQTnVNeVd3LTdEdHQ5S29hbURkcEc0VHI5dHhkMHFDNEhQM0NPaEJVMEo5MDhZeUpCeU1XR092RG1PLThMZjVoN1BpUENLclFZZG9PaUc0QUtuWkVUWWRlTUdFYTJsWXpmaEl6a2xLYW91QTBPSVFKdzBhckE?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 17:02:44 GMT",
+      "description": "Jitomate da tregua: Agricultura confirma que el kilo ya bajó; está en 45 pesos Excélsior",
+      "source": "Excélsior",
+      "outlet": "Excélsior",
+      "domain": "excelsior.com.mx"
+    },
+    {
       "title": "- Animal Político MX",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcXQyV210cnlzNjJIVVhERkFnRlVsWE1ZWGZEV2VCdDVXZV9wSy1XVlNXZU14a3F3NHpSQ0IwcnlNeXFRdWV1NFAxYTY5STJpbmk0SXhtU1lGdkNFVHVZcVhWSFN5N2dpMWVSRkZXdmdSVGNnX1BRbmlkMUZrM3NpY0VOMkl6VU0yN3hjRWdBUnJleXgxMFE?oc=5",
       "pubDate": "Wed, 16 Dec 2026 16:14:21 GMT",
@@ -157,15 +290,6 @@
       "source": "Animal Político MX",
       "outlet": "Animal Político",
       "domain": "animalpolitico.com"
-    },
-    {
-      "title": "Insta Canadá a su población a prepararse ante ciberataques",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNkFqUXdFN3M4bGJNTkdGSkFUOFA2Rks5Q2w3WXNZUGNQemgyY0l6NkRULTBNTjB6X3BYT1VRQ0h0Z0p4RDB1LWRfSU91ZFVTTkp4MjlCczVuX0FxRDdvQzh6WDhEc25iS3JPOUM3cnpFS3Q1OVJLaGtzbXVCaHZMS1ZjaDhQczlPLTV5UmY0WXdaNktwRUdN?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 16:01:09 GMT",
-      "description": "Insta Canadá a su población a prepararse ante ciberataques Reforma",
-      "source": "Reforma",
-      "outlet": "Reforma",
-      "domain": "reforma.com"
     },
     {
       "title": "Samuel decidirá si deja cargo; niega CSP móvil político",
@@ -222,13 +346,22 @@
       "domain": "elfinanciero.com.mx"
     },
     {
-      "title": "EU no quita aranceles... ¡y amaga con otro!",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FVFF2dVVWMVgzRWJ5ZGxLUGVaWk1vaFBqVkdZY0ZXMmdjUWltM2dzTElkS3RXSGlZcXV5Q2lWMjBTMllvOUU2cFVGSmlfdWZOclpiblBCeEdWb3RUcGo3WnRJbTgzVldWVU9ZNU56YnBLc3RSREVaTHRaS0o?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 11:06:05 GMT",
-      "description": "EU no quita aranceles... ¡y amaga con otro! Reforma",
-      "source": "Reforma",
-      "outlet": "Reforma",
-      "domain": "reforma.com"
+      "title": "Samuel García y Álvarez Puga, una millonaria y facturera red familiar",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTDdyN1c5aEVoTlRxQzBqMmpXbGFxelFOQ0JTbFRpRXhzZXhFR1RveHRpNzI3TEhZUFJtTDE0NFJyOF9pWXc0QkRFaFpZdHhsNGd6WXNxTEtjNzdTRnZ1czZlMEFULWs3Qkx4WlJ4M2dzc3BpaHJRZkpjR3hfRmozZnh5NVlycUx3VnpnYmgyWERCYVlxNVFLbXVUQ2hiQi0wcFZWWHpKZERBb05QR3I1WEcxX0k3R1BYLW1QWHNDWk54ME9teFE3Ug?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "description": "Samuel García y Álvarez Puga, una millonaria y facturera red familiar Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
+    },
+    {
+      "title": "Las muertas del convento de San Jerónimo, escribe Héctor De Mauleón",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0tuVWhTTU96VmdYWkcxOXFCb1h1S3BBT2lIUjBFYlFfUVZZNWxZWExBOU9wYTNrLU5qdGhheEtOclNGU280M09Cc3hSVV9KZXNNaVprRTI2Tm1Da3hZUUFoNDc0Q2NEZExWeUlSMzFmOHBLdlBYMmVVZklJZ255WG15Y2lJcXZ6Vzdka0pBRnV6OVVoS2hnNHR5NTFHRVE?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 10:32:14 GMT",
+      "description": "Las muertas del convento de San Jerónimo, escribe Héctor De Mauleón El Universal",
+      "source": "El Universal",
+      "outlet": "El Universal",
+      "domain": "eluniversal.com.mx"
     },
     {
       "title": "Imposible no pensar mal, escribe Carlos Loret de Mola",
@@ -249,31 +382,13 @@
       "domain": "milenio.com"
     },
     {
-      "title": "¿Cuánto cuesta una vaca?",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNblB5eVpxTnJWdkg5ZEJCbllsWkZtVjlCS0thNVdXb3l3OE1hVWpxbGhneUVsOFV3N2VMUlQ3ZEdaeTA5dEhfdS05NE0yZ0JFeExvUTk3d2I3djNSalY2Zk9rRVd3Uzh3TFFWQkNCV3VwSjN6bXNPWkV6endfUkJRLXVwRTBnUzRQemfSAYoBQVVfeXFMT3VmYURPN1pYVGFMUXhsUEU4NUhhVW11c1ViQ2tMRGtJN2JDT3pKRDBOa3l1WmVubTh3Vjk5X2dmWms2VjdWdHpfTEJQaFBKS1lNdmktdkw2NEZKWFp0RmRIWE41N09LSjlrUXRmb2xYdHpDcDVUQXMzWEhDM3lwR0VEN3VYalJLV3Z3?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 08:17:46 GMT",
-      "description": "¿Cuánto cuesta una vaca? MILENIO",
-      "source": "MILENIO",
-      "outlet": "Milenio",
-      "domain": "milenio.com"
-    },
-    {
-      "title": "Dictaeducativa",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdGVjckx1V194clBlX3hqQmxycFBIMF9MV1FCWnhLeWh4amtJUEVMblFxbEd2WnZQdVdVZ3NCa0pTNHZrejVrM0ZuV2lydHV2RTJaNGhXMnk0MjYyWFFnMWhMaEhjQ21SZmFPcE1xODlPRFl1QzJYMHJJNy1walEzUTFVaE9jZ9IBhgFBVV95cUxPNHhvR2FmdGRUblctTzhMZEt2dzFjMlhpTEJaeTAtRkF5SDU1ZmRFZU5PS1V6WmlPS29OcXZBb2pEd2JBZm1kZ3ppOVAtR25INHdUZkh0WGZjdlduczlMbkl6cHZUUnpYNUM5SlJVYjc3UENuZFFKcjh2Uzk0ZTZUVGhoM2FnQQ?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 08:08:04 GMT",
-      "description": "Dictaeducativa MILENIO",
-      "source": "MILENIO",
-      "outlet": "Milenio",
-      "domain": "milenio.com"
-    },
-    {
-      "title": "El 2027 va a estar bueno",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNWZGRnRscjdxc0o1dTQxLTMzMmdwMFZRSnFST0ZwZ3k0N3A2SHh2bDdlWmRBc3BmejJ0ejNsTVVZV2pUN0lMQ2pQd19LdU1uUGRJcTRndlFtRzYwekVfTXVYMl9Bc1RQaWwycE9LVHo0ODg5OS1wOHJka2p5VkdLU09MSWVpbmxkSG9r0gGLAUFVX3lxTE5zRmRMWHRiMEk4UzMwZkRQcmJ0YlFuSzRLZFN3RktweGFkWUh5SjJWcmk1c1dKZ1hSaDU1RVh6MmdIZGR3dklyYXBmMGV1SnNjWDhyU3l3WTA5dFg2aUlJQjZPRjhDYkVXR2JBVXBXTFk0NVk2OURLNFZ6WElCTU5JNmVoRUtFckxNa1E?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 07:59:07 GMT",
-      "description": "El 2027 va a estar bueno MILENIO",
-      "source": "MILENIO",
-      "outlet": "Milenio",
-      "domain": "milenio.com"
+      "title": "UIF y FGR van contra Samuel, su familia y 40 empresas, escribe Salvador García Soto",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcW1LSlZGcHNVWjZjaUM1NG1CWXFOazRFV3YxN3RSdzNScVpGX1RSTWJoNWhId1paem5NOFZVbk1IZlZtRVp5Z3VxSEdFSDZYaXl3QUZubGE3bElZUXpaQ3RuZnJZazdrZkVxLTlBSVM1TEZGcEVtYlRCSDRLVXVIclAxOGpUOXl2cEdjLXB4X1Y4aTZFaGd1S01SWEhSVTE0ajQyNkdUWWQxcUppRGlXVGlnMA?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 08:23:14 GMT",
+      "description": "UIF y FGR van contra Samuel, su familia y 40 empresas, escribe Salvador García Soto El Universal",
+      "source": "El Universal",
+      "outlet": "El Universal",
+      "domain": "eluniversal.com.mx"
     },
     {
       "title": "Mentiras del debate sobre las rentas justas",
@@ -294,22 +409,13 @@
       "domain": "eleconomista.com.mx"
     },
     {
-      "title": "eluniversal plus",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91S0I1Z0Q1S04tVkJDU1NjaENLdkJsOFpyNzZtMzh2eExGRHdSR2ctT1NoR3dOS0tYbkt5YThVbE53Y1dpcTEzRlA0d2I2dXZLa3gwRmNVMHhGb2lLYlN4b3h3?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 00:47:54 GMT",
-      "description": "eluniversal plus El Universal",
-      "source": "El Universal",
-      "outlet": "El Universal",
-      "domain": "eluniversal.com.mx"
-    },
-    {
-      "title": "Acusa Batres 'artimañas' por dirigir la Corte",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOakxfcjBjNGc0Ymh4TFZnUVRoa055WFpvb1h1MDhpUU9ZODdoZTdlUTBzM0JodGNNZU5QNXZ2SF92R0pwTWZ2b1VmS1NiUEdzTFFOUm1GbzZzQkhBdFBwOXlKYTU3OGl3b3RPTjNPRHhhSGhqR2dZMmlrLXJhQVlNRnJTaw?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 22:32:36 GMT",
-      "description": "Acusa Batres 'artimañas' por dirigir la Corte Reforma",
-      "source": "Reforma",
-      "outlet": "Reforma",
-      "domain": "reforma.com"
+      "title": "Los jugosos despachos del gobernador de NL: Las ligas de Samuel tocan a los Beltrán Leyva",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRVpXZUU5cDlRUU5pNGFPN3NtaHk4LUM3dlhlQ3ZmRTEtT3AyOUdyajFFeUl4TExzWjlVSm1tSlR1TlQ4Y2tVZHZ5cGV5NHBub2pFNGxNWTZtbXFzeTBIQkZOMU9MMndpdkZLUFZoNXJuM3JaZHA3UW94WHRkZDJHdUVmWGpmaUFna0duNnZxaVNTdDNkM3VjaWlOd0RnRlIwZTBSSHB3?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 00:00:15 GMT",
+      "description": "Los jugosos despachos del gobernador de NL: Las ligas de Samuel tocan a los Beltrán Leyva Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
     },
     {
       "title": "Cumbre del G20: Ante Trump, Sheinbaum llama a un enfoque humanitario sobre el acceso a la energía",
@@ -330,15 +436,6 @@
       "domain": "eleconomista.com.mx"
     },
     {
-      "title": "Condenan a Mario Marín por tortura a Lydia Cacho, 21 años después",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRUlUQS1udHJ1REtyZlZyZHd2VGFDQlg4Q3puQmdOYnk3RHdRNC1FRkhoQ2E5aUFhZXlpdWZRM3BVdFJqV1FtbXh2SndHbzdrYXl6b1VyaGVUVkVRUWpIc2c3WlJqSXhWSjNQMVRXVnpLQUFFRnN2dmdaMW5FLW01RjI0MzlqWEtIY3U2NzZhcW5XRi1WNUZCWi1QUVJqQjdlSHlDdWFSQXg3TTQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 20:14:00 GMT",
-      "description": "Condenan a Mario Marín por tortura a Lydia Cacho, 21 años después Aristegui Noticias",
-      "source": "Aristegui Noticias",
-      "outlet": "Aristegui Noticias",
-      "domain": "aristeguinoticias.com"
-    },
-    {
       "title": "Greer revela que quiere impulsar un acuerdo comercial con México antes de fin de año",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbE81cGdWMEwyOEQwM29qV2tzVUVCLTdvN0NKdlFzZHVvLXVlaHYxNUY2a1pqUUVVMkNiMC1TaTF4YWJIb0F1T2VieVRvendib01oMmo4QkRNSUxUVGRKWnIxOGcyQ1ZDMVBjdU9KR0ZRSTFFdGR2Q3c3Y2tFcFYwWFFibGFlVEdjdGNZX25QTm5QOHZmdFNrb2xNNVdrbDI0SG54ZUNKaFhBYjVFOEI5UHhSRUVPM1hVdmhZ0gHAAUFVX3lxTE85TENqczVNTUxRWnVYd19GdC13MlJkQ1ByOGlSXzduSWUxelBqZXF0eHpZTUw2d0o5S3J1V3F3TFBVME5mT3NadVFUM3pCQWVUdnhtaUh4YUNWTHp0cThuTF90d3hFbWN3TnMtNnU0eFhPa05mT1VjeVdmOTB3bWVhSExlRUktMU5sMkl6VDlpUm5XN1Flb2IyMUgzbVdpckRfalhLOXg5VjFyUl9tRDNtRlJISEFBVjE0dnA3emRpdA?oc=5",
       "pubDate": "Tue, 15 Dec 2026 19:45:21 GMT",
@@ -346,6 +443,15 @@
       "source": "El Economista",
       "outlet": "El Economista",
       "domain": "eleconomista.com.mx"
+    },
+    {
+      "title": "Del examen fallido de la UNAM a la Casa Club de Pumas: el nuevo cargo de Ivonne Ramírez Wence",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3RyWDdpSExmYklBSm1BNDkta083eXk3a3VsLTNld3k2akQ5SERRRXVzRlZJVnV4MG1pRTdXT0ZYWDRqdXNHRnQzRTJTaVQxdWN6c3RxSHk1Snk2YmZaOHlGdk9vS2JmVWczbEdPMDVkejNTbHRyVUVUR1hXRmJpOUZkNUNMNHFsUUJDaU5tazNVOUQ0YjROcUZKbUNxcXlEdlJwNGhSQUxoZ9IBrwFBVV95cUxNcDlpV1Jtb1JMYXViSzNkemNueFc1M281eW9jdjRCNU9aQkVSLWdRUkhnWGhBamRZRXRBV3JqeXM3ckhQNEdYclBCUXJMeFo5QzU2dEF3VldkQ1l1ekRfeTg4ODJqRlpwOVRndXhBR2VsM0xWU3ExLUYyajNaOURURDFDLWpoSU1DbVdQckNnaEtOU05MV1RqMGpadkdHQkhUZ0EwZXFzZnBrOHpnSFY4?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 19:26:31 GMT",
+      "description": "Del examen fallido de la UNAM a la Casa Club de Pumas: el nuevo cargo de Ivonne Ramírez Wence Excélsior",
+      "source": "Excélsior",
+      "outlet": "Excélsior",
+      "domain": "excelsior.com.mx"
     },
     {
       "title": "México sube de la posición 10 a la 7 entre los mayores exportadores del mundo",
@@ -387,17 +493,17 @@
       "title": "\"Mi corazón se parte de vivir aquí\": a sus 83, don Juan Manuel lleva 15 años viviendo dentro de un Ford Ka en",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNzRMejNoSUhlSHB2UnBCTkpXdzY2ZHphS3lvR1YzTU00RUE3Z3JqQjA1SV9LTk1RdGhoZ19KdkxLdTdsSktvX0dFVjhCbE1WZXhjVVRTbjl1bndIc1VfYjRQVXdKbWZ2UGpDMDRzb0FMV2F1eHhMemphSy1CUEZ1MEptYl9XM3Etb0VmZWFDY20taVRGUmRUUFFn0gGaAUFVX3lxTE02MGdrTXhaRFphS2Fob2FRLUtET2tMbENWcGp6QXNENUgxVGtQUXpaa2d5dk13djFvSG1TTm91TGFXa1NCb0RvS0xhb3o3S1h3SWsxQktYdE5VeTcxRDVYT1o4YV94TXN1eVRrbnQzaGRXVGZGTEQtMXlDQ3BiQnk1Z3dqd2txRVBoTVIwMWxvNDhmVVh4dmR5OGc?oc=5",
       "pubDate": "Mon, 14 Dec 2026 09:38:00 GMT",
-      "description": "\"Mi corazón se parte de vivir aquí\": a sus 83, don Juan Manuel lleva 15 años viviendo dentro de un Ford Ka en MILENIO",
-      "source": "MILENIO",
+      "description": "\"Mi corazón se parte de vivir aquí\": a sus 83, don Juan Manuel lleva 15 años viviendo dentro de un Ford Ka en Milenio",
+      "source": "Milenio",
       "outlet": "Milenio",
       "domain": "milenio.com"
     },
     {
-      "title": "- Grupo Animal",
+      "title": "- Animal Político MX",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNanRyakRiNlVJYm1uWmJNTEp1TjFINm5rYjAya1BiSzVMdWF3N2NRSWNFLS1kLTJGQktEenNoSzNYaVFSWmY2dlFzRVRsRHlSUi0xNFY1VDk4TDhPUmd3SnByWjctNHZRQ2hvdU5TNlF3X0tjckJEYnE4Nm9zQTR1QlNlendnYnRwYy1TT2F3?oc=5",
       "pubDate": "Thu, 13 Mar 2025 12:07:45 GMT",
-      "description": "Grupo Animal",
-      "source": "Grupo Animal",
+      "description": "Animal Político MX",
+      "source": "Animal Político MX",
       "outlet": "Animal Político",
       "domain": "animalpolitico.com"
     },
