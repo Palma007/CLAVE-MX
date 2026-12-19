@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:46:10.455Z",
+  "updatedAt": "2026-12-19T18:56:41.761Z",
   "sources": [
     {
       "name": "Primera Línea",
@@ -16,9 +16,8 @@
     {
       "name": "El Uno",
       "domain": "diarioelunodetehuacan.com",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "Municipios Puebla (Tehuacán)",
@@ -77,6 +76,16 @@
   ],
   "items": [
     {
+      "title": "Funcionario de Puebla queda libre en menos de 24 horas tras atropellar a un adulto mayor",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNGpBTTZQMzVwM0gyU08tc0xnU2d6RDE3UzhvX0RHOGdqREpiUWkyTXRKYTZuVldTdzM3RjM0YVFGclRDQnRyalhvNDZtZ05iYmFPbDVkSEREVjBlRTVvZld6ZFU4R1lkcS16SlNoczFhUndBLXFGLVJSOHVFc2FoRTJtZ0tGQzFsNm1uenZZTmQ2WlpsNUppRTBNUE5ITGFNN1FuUS1OOVpJUzdvT2RqMDI1cllyR2ZBUEtwaXdVR0g1Q184Y1ZabkVyLXVHeEVKMHF6WXRzQm1qb0JaRTFzT2ZZTTJoR1V1SEsxMzkwWTRYTTVFQ3Rj?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 16:51:42 GMT",
+      "description": "Funcionario de Puebla queda libre en menos de 24 horas tras atropellar a un adulto mayor Periódico Central",
+      "source": "Periódico Central",
+      "outlet": "Periódico Central",
+      "domain": "periodicocentral.mx",
+      "group": "estatal"
+    },
+    {
       "title": "IMSS se defiende ante denuncia de obrera que sufrió amputación de un dedo",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjgxVzN4X2V1TTUzb1MwVmJYSGdQQzdwbkc5ajVvcXJGM1IxUkZwZXpUS282emZhbzlzNU1GdzduZEY1OFI0bmdBRmRra3ZoNzMyekQ1WEhIR3NSVlZNMDNORDNTSElqOXZZc3ZGZUFfWkViREE5ZEFQbVBvMXdQT3VnM3VzNGNYM0tSWDJJY2o1dTNLeUpHTFNlanJiTm9OTE1fWE9mR2piM2hDOHpTbUdIVDZNUQ?oc=5",
       "pubDate": "Sat, 19 Dec 2026 10:48:00 GMT",
@@ -87,13 +96,33 @@
       "group": "local"
     },
     {
-      "title": "Aspirantes del PAN encaran a Genoveva Huerta en mesa del CEN; dirigencia minimiza quejas",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLXp1S0k0VnR2Z3lyd1RkVF9uQXhBeGxpYlRHejhOZzNva1EtdDcxeHhtWDlCVURmTk9xYkRxM05wb2FoZzFLRlAycUhfNTg0Ri1XZEI5anRkTTgzWDhmaWlFcDJ1NG15eU1VdzB6XzFDYW9RX2JrbEJLUFdwb29Kc29nZlhpN055dmpfa3kwWnU2dmlIUXF2TVFHaGU3eTFuMEJ0UktVS2NtdWc1T3owQjk1VlpIYkktUG12MG5fc1ZPbjJ1cjliS21yYnY0cVNqcWc?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 04:59:53 GMT",
-      "description": "Aspirantes del PAN encaran a Genoveva Huerta en mesa del CEN; dirigencia minimiza quejas Periódico Central",
-      "source": "Periódico Central",
-      "outlet": "Periódico Central",
-      "domain": "periodicocentral.mx",
+      "title": "Condenan a cinco años a Adolfo Karam por tortura contra Lydia Cacho; Artículo 19 apelará sentencia",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRGl4Nm44eV9vZ2M1cDNjd1dWTlpXLWIwTjZIU29ITlhEc0ZOdjU0a0FxVGVpYTRYY3Vub0pDTkNUY2lzS1lmeXBTM054aC13OWFmdGxlVmJnQjdEdnlzSEZTSXVGUzh3RDZxeFpIWHRaclpNaG1FRmUxdzFBaHYyQzJPVlpIVVpVVWNqM0FsM2p3cy1PY1F2YnJ4V3dmeGIwVVgya3ZiV3F3ekhjdXBfSHF3bUIzMzgzWUhvRnItZG96a1hsSkVGdU9Ha2xvcHpzRjZzS1VEMHJaWXpaZXc?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 05:39:06 GMT",
+      "description": "Condenan a cinco años a Adolfo Karam por tortura contra Lydia Cacho; Artículo 19 apelará sentencia El Sol de México",
+      "source": "El Sol de México",
+      "outlet": "El Sol de Puebla",
+      "domain": "oem.com.mx/elsoldepuebla",
+      "group": "estatal"
+    },
+    {
+      "title": "Gobierno reconoce liderazgo migrante",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kNnVoQjdZYmwwc085UHVPSGxnVFNCZFhNazM0bEx6UFFhWDBVRms3aWxSSEZkSVl3Z3NBUGFoTjgzZHlpbEdpWFI2M3FRTWpzX3NlZ2RJdEtzdEtxbEtHblhybFh5Vk01TmYwMHVHcWNLMGtOWTBDNFdn?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 05:04:59 GMT",
+      "description": "Gobierno reconoce liderazgo migrante Intolerancia Diario",
+      "source": "Intolerancia Diario",
+      "outlet": "Intolerancia Diario",
+      "domain": "intoleranciadiario.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Pese a prórroga, poblanos dejan reemplacamiento a última hora y pasan 12 horas en filas del CIS Angelópolis",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWTRIX2RzaHNic1d6TmZCMkdlTGY5clpZUHp4WjFGVWEta18xYUE0SlpQS0dVOWZ2N2xEN2p2YzVVdmFMWlRHWDJpNjlYM2ZmdGREMHY1UHFXWldBVmJTWXJId0NOenhUYTQ4UGE1TURuQ09yTzd5elE2WDFIclFmVnFqeU5iZGJzMmw1U3RxTmtNOFMxU2lhUExkdF9lRWcxZUV4X1MxWVc4dTRtRk5BZk5YaTdTdUs4a3M4RTBVM1Y4dU8zMnFzQnRpMlhjcUxFZmhmcnY4bEM2MXhRdmlVWnNtWXJTLTJ0TkE?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 01:52:38 GMT",
+      "description": "Pese a prórroga, poblanos dejan reemplacamiento a última hora y pasan 12 horas en filas del CIS Angelópolis El Sol de México",
+      "source": "El Sol de México",
+      "outlet": "El Sol de Puebla",
+      "domain": "oem.com.mx/elsoldepuebla",
       "group": "estatal"
     },
     {
@@ -254,16 +283,6 @@
       "source": "Diario Cambio",
       "outlet": "Diario Cambio",
       "domain": "diariocambio.com.mx",
-      "group": "estatal"
-    },
-    {
-      "title": "Gobierno recupera pozo de agua y desata enfrentamientos entre policías y pobladores en Acuexcomac y Nealtican",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUDNMeFVmVVhxRVROVlZ5dGZvSHdtZjZMWFZhSHRzSEw3OHNSWDdQSHJGalUwWnRqeTQ3T1djUFBBelQ0OEFqM1pSZnlwR0E0QmFOTVJ5SnpZamd3bDhDUzJoMUs2cC12VHlnVUxFWG5POFBNQzZ4NW5oTExJNm9mbm9WaF9qRHNkRktMVnpuVUhJOEx4OHpOTHNTRzRiSEZ6enlKNkI4RWFHOTBZTmhMdlFlZ1JWMENxZFRPamF5cWh2OHRhZXBJT3RKaFo2dTdSZklTY05xNmN2UHg5aXRDcHowZEw3SWpXcERycXVR?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 06:47:10 GMT",
-      "description": "Gobierno recupera pozo de agua y desata enfrentamientos entre policías y pobladores en Acuexcomac y Nealtican El Sol de México",
-      "source": "El Sol de México",
-      "outlet": "El Sol de Puebla",
-      "domain": "oem.com.mx/elsoldepuebla",
       "group": "estatal"
     },
     {
@@ -457,16 +476,6 @@
       "group": "estatal"
     },
     {
-      "title": "Autos eléctricos pagarán tenencia a partir de 2027, aprueba Congreso de Puebla",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSEE3eHo3bU9MVnBfVWd0aXFYYmFJSHhLb3Y4bFdabEhtN003UVYyZ2VuLXJrR3d3dnJ5Sm1BOFpLTUtkbGc5LXhBeDN3VXkwOFVjZDFnQ2trdVhmNXY2MHY5T290V1N2NnpfMHpZUGdkamJDOHVWU3FKYkhBOGNIYmFtRzMtV08yajh2dFlBV1VxZ1NNWVBOa0kxTTg0cmtOSVIyQWZNNFFsRXRtZ0t1cHlDYWVZblBSQ2hKMFJ5d2kwUjg?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 22:57:00 GMT",
-      "description": "Autos eléctricos pagarán tenencia a partir de 2027, aprueba Congreso de Puebla El Sol de México",
-      "source": "El Sol de México",
-      "outlet": "El Sol de Puebla",
-      "domain": "oem.com.mx/elsoldepuebla",
-      "group": "estatal"
-    },
-    {
       "title": "Muere operador de tractocamión tras ataque armado en la carretera Matehuala-San Luis Potosí",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkxlcm0wa2RWVXhyR2dQcGpFM3dzc21jRzhjeXFJRmF5XzVXUE1nQ3d6X3paWkotNVQ3UnVzT0lTRm54ODdsQ1JXRjVwOGhEVHBMb2VNYzk3VGcxQ0ZzYjNiNGgwVU9HdnAzTVlJdDNZQ2NqUWVrMkVNZ3VyWExxRE9Fc2VZUWdrOXpySmZzRmtsSUtZZFJxVUhWend3X045b2J5MDJ3RGp6Q3hWblhYb0ktd1BLSW5zNnhnTkhB0gHDAUFVX3lxTFBCUnVDUnNQdUJ3eDBmWjh0TW52MFlrUFVNUkRucWZySlZzampGTl9ZLVRtSG95b3ZJU0F1c3poZXAwa0NqaGRDMkN3Vy15Yzc1d01sRHQ4bkR1VVA2OVN5N0IxMUt5X2Zrdl9URG5idFlMOGY2ZU9GQkFvUWlKZzRYSVExVy1EdmdZMjVCNkN2TGFpVEVmVGEtaFZwTzM4Z2RPOHZOOHl0S3pnbllNU0RSazRMaVRUUmRQNkdtbTFxUVpXSQ?oc=5",
       "pubDate": "Tue, 15 Dec 2026 22:16:18 GMT",
@@ -521,16 +530,6 @@
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQa3NVM3Z0ZmZHWXVJZ3V3S3FlcGdCaV9QdTFKaTh4WHF1ZVBVTVlERXdvUEdKaHh5Uzd6SHdZTzNTVFNIemNQSzBOUGZQR0F0MjltanpDTFlJVy1qb2s0NjNSbGdvQkNPd2JrcXFXM0t5WUYzNkk1Nm9KTGN3MnNvVFAtU01CSndsVEhSd2ZJcHhTWU0xUzRLbjZkeWN0bWVtd1NCTERZc2R2VjA1eTRHcGpqN1phUU14eVhvMWJueTJqY1h2c3lIa3NaempRRldMMFJSOEVTaVlrOXlpZE50S3R2a3kwbEtWRlpsNlBZRWE?oc=5",
       "pubDate": "Mon, 14 Dec 2026 15:03:15 GMT",
       "description": "Presenta Armenta resultados de su Segundo Informe y destaca coordinación con Sheinbaum Intolerancia Diario",
-      "source": "Intolerancia Diario",
-      "outlet": "Intolerancia Diario",
-      "domain": "intoleranciadiario.com",
-      "group": "estatal"
-    },
-    {
-      "title": "Anuncia Armenta Ecobús durante Segundo Informe",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lalBsNnJ6ektXZzRqYUw5b0NTQ0d5U3lQVm9aVWo0S3pUel96bGVDeHJncXpqbVFvRVZ5b25CRVIzb09HV21MR3dwd0ZvYkhZNV9RRmpST0t2YUNDRDFnNW1JSHBXTXl4d2Jhc1QtcXFyZ3d2LVF0SlR3?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 05:02:50 GMT",
-      "description": "Anuncia Armenta Ecobús durante Segundo Informe Intolerancia Diario",
       "source": "Intolerancia Diario",
       "outlet": "Intolerancia Diario",
       "domain": "intoleranciadiario.com",
@@ -657,6 +656,16 @@
       "group": "local"
     },
     {
+      "title": "Sistema por Cable, solución integral que disminuye costos, emisiones y tiempos de traslado -",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ0JkSjF2dHNIbVBrZklwdHJRd1ZuMkYtRWpQd0NMOHB4NFQxWVNvRHdrSk1tYVZtTy1BWGE2Z3VteGVXVjBHc2NlMkl0RE9aM1ZMRGVWOTNkRUJfZzF3QzVJZ25nNHdNNEpqUFRjQWZ5cERUNjZoN1FmUW84cVFOamFtNjlPWlYyQ0FYSFB1YmVHNmY0OGxsSFVMVEVydlpTYk1ydzY4cHFXSUJrYVRSQl84TlhqdElRY2tlT1pfMWRrT2M4SmRXa21HaXVkUXM?oc=5",
+      "pubDate": "Mon, 13 Apr 2026 07:00:00 GMT",
+      "description": "Sistema por Cable, solución integral que disminuye costos, emisiones y tiempos de traslado - diarioelunodetehuacan.com",
+      "source": "diarioelunodetehuacan.com",
+      "outlet": "El Uno",
+      "domain": "diarioelunodetehuacan.com",
+      "group": "local"
+    },
+    {
       "title": "El Sol de Puebla - Noticias de Puebla hoy",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0wMUJXRVg1T01nSmtxZW9TMW1udU5ZTDAyTFNXXzBncmFscFJtYXduajQ4NG1sZFdteGpvdWlFWkJOd1p6eUU4dQ?oc=5",
       "pubDate": "Wed, 11 Dec 2024 18:36:13 GMT",
@@ -674,6 +683,26 @@
       "source": "primeralinea.com.mx",
       "outlet": "Primera Línea",
       "domain": "primeralinea.com.mx",
+      "group": "local"
+    },
+    {
+      "title": "Participa USEP en las Jornadas de Investigación en Salud -",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2UydE53NllMMTlxbG1kTzBfazNaM1VIeERWRWtUTzFNWFl1aFo4eXdFWXg0aXUyLXJ0MTBxWkIxc245R2ZVcVdxZ2lyVkFnOGtxOWNxNXN5bDM1VWdzbmx0WllmaThUY2pPVGtWYmdyTEplOG5ERVhreENWaUNMYl9kdmpfTkNHRVlPT3pKTnRNa2p6WkV0cFZiSzU1aG95cVFxNk9kV0hUUQ?oc=5",
+      "pubDate": "Tue, 05 Nov 2024 08:00:00 GMT",
+      "description": "Participa USEP en las Jornadas de Investigación en Salud - diarioelunodetehuacan.com",
+      "source": "diarioelunodetehuacan.com",
+      "outlet": "El Uno",
+      "domain": "diarioelunodetehuacan.com",
+      "group": "local"
+    },
+    {
+      "title": "La bandera Siera y su significado -",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeTRxem1YUm1wNm50TW5mVU94UUZ5bEg1NXRRWC1EYW5oT3ZsOHdnY2pWWDZRTlRrYmFhYkg5alp5Znp4ZkFIRTFrc2dvcFpUbGlnRGJuWXFXa05tb05TSUptNFJpVHdPOU16WWotVkFwNFptYXZiVXF6UFVNdU16eTQ1Yzk2UQ?oc=5",
+      "pubDate": "Sun, 15 Sep 2024 07:00:00 GMT",
+      "description": "La bandera Siera y su significado - diarioelunodetehuacan.com",
+      "source": "diarioelunodetehuacan.com",
+      "outlet": "El Uno",
+      "domain": "diarioelunodetehuacan.com",
       "group": "local"
     },
     {
@@ -697,6 +726,16 @@
       "group": "local"
     },
     {
+      "title": "Contemplan colocar paraderos inteligentes en Tehuacán -",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTW15d0tKZnZoVUNjTGxqem1ka0p6eFNTY3I3Z0ctUC0zU3NFV3R3bHh4ZzJ4clBUWHRPNHlMdWtGSHhyVGc4Smg2MXdWZTVPcTZYeHJPOWJBeGYzZnRDa2kxVHZnR25tN1d4bHVRVi1aSnY5R25QbXJ3eEZXZ3VkU3U5d3B3UHRnbDNKblllQ0Z1U2NMQ3JXbXhiVGt4bUk?oc=5",
+      "pubDate": "Fri, 11 Sep 2020 07:00:00 GMT",
+      "description": "Contemplan colocar paraderos inteligentes en Tehuacán - diarioelunodetehuacan.com",
+      "source": "diarioelunodetehuacan.com",
+      "outlet": "El Uno",
+      "domain": "diarioelunodetehuacan.com",
+      "group": "local"
+    },
+    {
       "title": "La importancia de llevar una vida saludable",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56R3p1VFkweHZ6MkJRclZmdlI0MlF0cnVBN2lvWHc5UlkzRzJPNUkwSXVLMW90c2RLazNMNG5OdlExdjZIR2JmZHZWbWEzcVJnS2VKcWxRVQ?oc=5",
       "pubDate": "Sun, 03 Nov 2019 07:00:00 GMT",
@@ -715,6 +754,26 @@
       "outlet": "La Jornada de Oriente",
       "domain": "lajornadadeoriente.com.mx",
       "group": "estatal"
+    },
+    {
+      "title": "Olga Lucía deja el Congreso, se va con Barbosa -",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbTY3RDgwYzVQenV6REx0RHlOUXVkcHFxZndRZC1qYkNxSjNKUXpyaEdXcDBZWnpDbnFtTTNoaFhqdV9pZC12OFdtdXBjYVpXazY3aTY0dnIwbW9iSC1pVDFqVVEwVXhmV0VLdzUxUEppVDdJSnY4T2Y3RVUwb2dRTXB0RzI5R0paeVNDWnpPX2hsNTZmVmszS0ljZ3NuYVU?oc=5",
+      "pubDate": "Wed, 24 Apr 2019 07:00:00 GMT",
+      "description": "Olga Lucía deja el Congreso, se va con Barbosa - diarioelunodetehuacan.com",
+      "source": "diarioelunodetehuacan.com",
+      "outlet": "El Uno",
+      "domain": "diarioelunodetehuacan.com",
+      "group": "local"
+    },
+    {
+      "title": "Cinturón de Fuego, zona de sismos y volcanes -",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTF6VG5hWTJGMUVvX0QzMTlCQlVnYnFmNkdvZG5yZjNvbFJPanlQTDFKYWVad0N1QnZCS0NabDNTZUZldnNMeGhVR19MR3NCVW5VSzEtS2xUZUNCbnkxLUZxSzloZXN6VVpyMVJVYTh1NENaRzJ2OTBmZy16bjZXTmdnWTA5bDBvcURYZkJuVjhlSmVQQ2c?oc=5",
+      "pubDate": "Thu, 11 Apr 2019 07:00:00 GMT",
+      "description": "Cinturón de Fuego, zona de sismos y volcanes - diarioelunodetehuacan.com",
+      "source": "diarioelunodetehuacan.com",
+      "outlet": "El Uno",
+      "domain": "diarioelunodetehuacan.com",
+      "group": "local"
     },
     {
       "title": "Autor: Redacción",
