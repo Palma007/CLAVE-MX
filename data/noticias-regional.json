@@ -1,90 +1,799 @@
 {
-  "updatedAt": "2026-12-21T04:01:07.552Z",
+  "updatedAt": "2026-12-21T13:40:24.653Z",
   "sources": [
     {
       "name": "Primera Línea",
       "domain": "primeralinea.com.mx",
-      "status": "error",
-      "error": "HTTP 503",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "Noticias Tehuacán",
       "domain": "noticiastehuacan.com",
-      "status": "error",
-      "error": "HTTP 503",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "El Uno",
       "domain": "diarioelunodetehuacan.com",
-      "status": "error",
-      "error": "HTTP 503",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "Municipios Puebla (Tehuacán)",
       "domain": "municipiospuebla.mx",
-      "status": "error",
-      "error": "HTTP 503",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "El Sol de Puebla",
       "domain": "oem.com.mx/elsoldepuebla",
-      "status": "error",
-      "error": "HTTP 503",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "Diario Cambio",
       "domain": "diariocambio.com.mx",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "E-consulta",
       "domain": "e-consulta.com",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "La Jornada de Oriente",
       "domain": "lajornadadeoriente.com.mx",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "Intolerancia Diario",
       "domain": "intoleranciadiario.com",
-      "status": "error",
-      "error": "HTTP 503",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "Periódico Central",
       "domain": "periodicocentral.mx",
-      "status": "error",
-      "error": "HTTP 503",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "Ambas Manos",
       "domain": "ambasmanos.mx",
-      "status": "error",
-      "error": "HTTP 503",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "24 Horas Puebla",
       "domain": "24horaspuebla.com",
-      "status": "error",
-      "error": "HTTP 503",
-      "count": 0
+      "status": "ok",
+      "count": 6
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Avicultura de Tehuacán cierra 2026 con producción estable y sin brotes sanitarios",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWmN1d1U4QjVMNlJZTjNMcTBqamcxTlNHQzdBN1pxVUV2ZmhJUzc2Y1dwYXF1SVZ1bGtLRGdvR21ud0RncGpNOWJxYUxoV3FEdkk0QnExaEhCNGdiVV81SDZRM2lwYnI0QzBnNVVOcUxoQy1jdXFDVm1pMGE1OGhHWkpCNHl3VGpKVkRQQnBHZGZ4SmVINVp3akJPYWNFYlV4RVJCRHdLVFBOSllqd3VvZ1hCaFUwY0RPQUhPMFgyR0w?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 10:53:00 GMT",
+      "description": "Avicultura de Tehuacán cierra 2026 con producción estable y sin brotes sanitarios Municipios Puebla",
+      "source": "Municipios Puebla",
+      "outlet": "Municipios Puebla (Tehuacán)",
+      "domain": "municipiospuebla.mx",
+      "group": "local"
+    },
+    {
+      "title": "Familias buscadoras reprochan a Pedro Plaza posada en Comisión de Búsqueda de Puebla",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPb2tCal9HNzN4UjJuSDJleEFTMjcwVTZnY0owZlVTYTE0T21ROXQ2d3NKOWFUYmxlamlyOUxVVVlaWmZkTklYR1lzOGNRYjExQ2hJRUJOVEFyeTN6UHR6cWRhb080TTF4SGZzVTFVUE1MZ3lDOU5LM1I2Tk1uWVZMMm1EcUMycjQydW5uMmZYTm5UWW54U1hHN0NFbGNGUUZibGJVaXpVenJyYlhNalp0bkZydFhCdjhFdWs2SFV3azR4TVpySUF1QmtnaU9RSUVIQXEtVWJjV1FORzNfWkUxVHJkLTlXTUgy?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 06:08:12 GMT",
+      "description": "Familias buscadoras reprochan a Pedro Plaza posada en Comisión de Búsqueda de Puebla Periódico Central",
+      "source": "Periódico Central",
+      "outlet": "Periódico Central",
+      "domain": "periodicocentral.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Niurka Marcos gana el primer lugar de La Granja VIP y se lleva 2 millones de pesos (VIDEO)",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcFptc3d4YXgzLWpQWUFmbVhKSU42aG1PMlNVZG10ZmRNSE1ocl9NSjBEVzgtempUOEZoeGVrVTdLRjlPVGxJd1lWalZEVkJGNzlxSWd1My1xRnZ4d0RHcnNuWFp3cVp4ZkRoNkZFTG8zbjRaWXZKU01xLW1yaXZ5anUxUGtSRzR2RkIwVFpaU3ByVndxQUJRWE5wVk9BekRMVnlRT3BhVlpkQ3BFR0R2VE1LSVg1OWtHaHM2ckY1Z3NTektHbW5pOUJ2QzJUMTlOUXF2aU1RYw?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 05:52:06 GMT",
+      "description": "Niurka Marcos gana el primer lugar de La Granja VIP y se lleva 2 millones de pesos (VIDEO) Diario Cambio",
+      "source": "Diario Cambio",
+      "outlet": "Diario Cambio",
+      "domain": "diariocambio.com.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "“No me tomes fotos”: Mon Laferte estalla vs periodistas en el AICM (VIDEO)",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbW1mR3QyZnZxZ3hVdTVMNEFoRnVORXpFSTY5RnlYQ29yUWk4QTlvQzZDbTFSUDExZ0tyS0VSSVVCZ3dQQVRmbHJlTHhhMlE0UEhLUGVSQmVwSWw1V1hkR2FrNGpJSXdqdW9TWkRLc1lmQ0hFeVN6bFNSd25XdU5uelBZTHVBbnYta1lOTUhqc09yNURINHJ3OUVGa2pDazJHbk5ZOC1GQzRhNTVLbEEweUo3TVNQUGhtTW5OdHRR?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 05:05:25 GMT",
+      "description": "“No me tomes fotos”: Mon Laferte estalla vs periodistas en el AICM (VIDEO) Diario Cambio",
+      "source": "Diario Cambio",
+      "outlet": "Diario Cambio",
+      "domain": "diariocambio.com.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "En Nealtican se asomó la sombra de Chalchihuapan",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb096QVpaUUxWUXlfTDJJSEljQkxWa3dDMGo1QnI2SzRoU2xmWkJnY3doc0ZzX2lqV0s5QzBkNjNxZXRuZWJMeXN0YnpqZ241RjBBTGZhaVZCSmYyQ2Z1cnV2UzVqUkFlSDB2RW9aSmhJdzFoSkNKLWg5Z1ZoTDNLYWs5REJxQnNQbHVvbTNTVTdIR3phVklXN19pY1RMQ2RDUTJob3hB?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 03:00:18 GMT",
+      "description": "En Nealtican se asomó la sombra de Chalchihuapan Periódico Central",
+      "source": "Periódico Central",
+      "outlet": "Periódico Central",
+      "domain": "periodicocentral.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Tehuacán cierra el año con 30 carpetas de investigación por maltrato animal; denuncias aumentaron 100%",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeUhZVV9ULWdUel9LbklQMTUyUHBYTWpBODNpTVpyUGk3Rzd5enQ0Qlg4UV91MGM5UmlmRnhicm10QjVoVWtiUndkNmtrMkpLa0JPd0hYbml0UUZWZndQdVZWUWFfR0JJLWs3VlNvTy1XVHdLSkMwcWxjMTdJMzRYSkxQeEkwbjFyMUJBRVdPcExwMG9WZDZ0Q2stbklYN3FFdC1GNEphdFlmM1oxOVpNeG5laDVZVlQwVndKRWF2WnptbTgzUFE?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 02:37:00 GMT",
+      "description": "Tehuacán cierra el año con 30 carpetas de investigación por maltrato animal; denuncias aumentaron 100% Municipios Puebla",
+      "source": "Municipios Puebla",
+      "outlet": "Municipios Puebla (Tehuacán)",
+      "domain": "municipiospuebla.mx",
+      "group": "local"
+    },
+    {
+      "title": "The Santa Run 2026 reúne a más de mil corredores en su primera edición en Puebla",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYW1Ha2g2QnlHT25wUC1nTC15dUQyN0ZDNXMzZ3ZlS2xBaDRneG1NWXVSS2lPSm11NFpQYjlDeTBnQ2Q1X2ZORDJ5OXdlMTR5WWwtaVJvVW9Xby1QV3pKTTBBNXBOaFI4UnF3bkI5eVZzWTJJRUxFbVVQSEV1eWdKcFBxbWhVU2xBa2c1a1VfTmtRUG53QTBFek5oaWNERkt6OWpxRWdCY2R0V3RTYTBLYmtsLVQzT1FLcEJQVkg5NUhQdmMyWHRGUQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 02:36:49 GMT",
+      "description": "The Santa Run 2026 reúne a más de mil corredores en su primera edición en Puebla Periódico Central",
+      "source": "Periódico Central",
+      "outlet": "Periódico Central",
+      "domain": "periodicocentral.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "BUAP abrirá dos nuevas líneas directas a CU2 desde Amalucan y Cholula; costarán cuatro pesos",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMEIxZ1RaT2t6X1JwYUZNTllCaTlzTUpneFppU3ZyYXpRY0hITTdDQy1iMjZhQjNFT05rX2cxZ0JlNmpWaFZyVS1xVVR2OEhIZDVGZmRtLUI5bmNDNU1pd2dZTUszRVFUMDNKZnhHNDRzb2JnZkxiVU10NFFoc0JuazJNRjBCUFBmaDZWTFhhS0dwZmZuUzF0NC0yeElEZnhaMk84MFZ4LXhYQmM5ZXlSY0NtTVFhQzl2R1hZSHZTSFc3NzZ1WllDejVFSktSU25BRk1hbC1kcw?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 01:54:49 GMT",
+      "description": "BUAP abrirá dos nuevas líneas directas a CU2 desde Amalucan y Cholula; costarán cuatro pesos Periódico Central",
+      "source": "Periódico Central",
+      "outlet": "Periódico Central",
+      "domain": "periodicocentral.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Ana Lluvia García Vilchis se cuelga de la crisis del agua para promocionarse en Puebla",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV2pTNXlrLWJJcFFYVFZCaDVZZnBkQjM0b2F5dG9sXzkzeEZ2c1VVTXZsdEtyNk1NaS1aaEVYX1RlNFJVZ0lXeHFJNi1ucFB4alF2Nk1nc1ZGX240QlZ0dmNkVE54TF82ak5YX2pvMWhmN1o1UGtMVUlmU1I0VmlLV2FsR2ZKUHY2RXhtMnI4YlNLSFdXYkxQVUlKbnd6d1c4V1dMUFc4WVhZS1FRYjJEUzZFZDNQc0N6MkYySEZNR1NuOVlyVHd6aFNncElSd0xO?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 01:30:57 GMT",
+      "description": "Ana Lluvia García Vilchis se cuelga de la crisis del agua para promocionarse en Puebla Periódico Central",
+      "source": "Periódico Central",
+      "outlet": "Periódico Central",
+      "domain": "periodicocentral.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Paseo Bravo de Puebla ya tiene feria; ¿hasta cuándo estará disponible?",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYTJBYzJoMDJ1X2tiOFdTd3p6a2xlcUF5am84cHZwQUpQaklmZE1zR3VtdmVsMk9OX3phdXFxb1ZNRUl6cmNpVFNzSF91emd6Mkw5XzlTUDF5dkxodjRBRl9GYWtyS1gtSlh0SGR0M3BkSGFqaG5jaHJKcW5uZXpWVEZaUE5tOVdzaElXNG1CNDQwSXBrYWVTM0tOZHZjMU52WEVlekY3WmtVQ09fMEozaUhKampNTldaeDBOSzkxS2FRaDk2YTg2WXN5SQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 00:46:30 GMT",
+      "description": "Paseo Bravo de Puebla ya tiene feria; ¿hasta cuándo estará disponible? Periódico Central",
+      "source": "Periódico Central",
+      "outlet": "Periódico Central",
+      "domain": "periodicocentral.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Establece BUAP líneas directas a CU2 desde Cholula y Amalucan",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY1JGZjl6TFEycTdZYkg3MTJka1ZlaTZrdHFob3ZkWTlQOUVMQnVTOTI4b3RodER3emNfdTRiY2loWDRrV1JKM0ZueS1MQk0tR3VyOHEwYW1sZXBkMDMtV05BZWhjX0Y2RjB6NnlXRk4yQ2RuejUzRDl4a1poLUFESGl1bDZCblFIdGhtTVlzNF81aWpFNjc4bkpubnhwNzQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 00:17:29 GMT",
+      "description": "Establece BUAP líneas directas a CU2 desde Cholula y Amalucan e-consulta.com",
+      "source": "e-consulta.com",
+      "outlet": "E-consulta",
+      "domain": "e-consulta.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Patrulla de Tehuacán se ve involucrada en percance vial con motocicleta",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2Eyd09sWk5Kc0xMc05hZjBlUk9TNWpVQUlscXFaVDQyTnh4QUVnMWcyaUNNYWJFTGE1WExTWXNySUZja3dmdUdaajBLT0Q0WGpKS1dTRFN2WUlpYnljV0l1XzVocGh6clNGSDcwOS0wdld4TVJUM3QzQS1QY2FMZzRSeUZ1RTdhamMzNVM4X2JzM0VwcDVfQ2tIcDJfMl9NdUdwVEhhY2Q3ZUxjWW1tWGZSVQ?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 21:20:00 GMT",
+      "description": "Patrulla de Tehuacán se ve involucrada en percance vial con motocicleta Municipios Puebla",
+      "source": "Municipios Puebla",
+      "outlet": "Municipios Puebla (Tehuacán)",
+      "domain": "municipiospuebla.mx",
+      "group": "local"
+    },
+    {
+      "title": "Incendio en el restaurante Hudson desata evacuación en Plaza Solesta (VIDEO)",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOEtlWTRhRHdOLWtEMWlmU3I4Yjd0V2RYYW5NYUFyUGpvaFN0LWNjOHNnaVhqbkZFOHpMNzV2NFJBTzJfWnRtMHpqZ0pHZDh1SmFnSDRxQXRnZFJHUWRKTngydjNDMWhaVktnbDVoVUNxaU5GRzQzY2ZDdmlwSGVjR3lkcTZIQjMycWNyeUZGMzRqQjljVTBGTHhxcVZmTjM2OGxSeU9oTk96VXpNbktHUVlwVEJKMjJ6clFhSnhpdw?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 20:28:40 GMT",
+      "description": "Incendio en el restaurante Hudson desata evacuación en Plaza Solesta (VIDEO) Diario Cambio",
+      "source": "Diario Cambio",
+      "outlet": "Diario Cambio",
+      "domain": "diariocambio.com.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Hombre resulta lesionado al explotarle pirotecnia en la mano en Tehuacán",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONi1JNVZvUUdkdmpnZ18zLWI1dzBMOF9UeEI2WGU3S1FHQmFIWjFiU09IWXJMU0oxajNoWmFvdzlFbXZDbkprN3FJSmdNcy1WVXVSX2luN3RzS2pRbkVoUkRQQVQ3Y1lhaUV0RXNGcGFIdFI5VC1PaFZWSkFJTGFjendXeGVUT0hNVERwb2FlRGdNblBubHR1SEcxek1NaXBNc1hHV2VlejR2RXJIcDVxTWMzUUI?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 19:46:00 GMT",
+      "description": "Hombre resulta lesionado al explotarle pirotecnia en la mano en Tehuacán Municipios Puebla",
+      "source": "Municipios Puebla",
+      "outlet": "Municipios Puebla (Tehuacán)",
+      "domain": "municipiospuebla.mx",
+      "group": "local"
+    },
+    {
+      "title": "Pavimenta gobierno estatal 69 vías de comunicación en seis municipios",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ00zckdWNFVrNXJYLUo2aUhKazVXNVpVX1p4VVk1LXpQZ3FSYzNDRWZlT1pqOEtfNzJGSnhodGx5bThlTUNwYXdsa2FUdDE0eU83Q2ctcEZ2bFRVTExoTGlYVGVFckZFeTI0V1ppakRDS25HOVNPZlVadDNzOFhHUkdBN25MdE5jODVCRzVpYTQ0UlBZS2cyckxtMnBuY0ZsU1V5ZTcyZkJ5a2pGWGc?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 19:15:00 GMT",
+      "description": "Pavimenta gobierno estatal 69 vías de comunicación en seis municipios Municipios Puebla",
+      "source": "Municipios Puebla",
+      "outlet": "Municipios Puebla (Tehuacán)",
+      "domain": "municipiospuebla.mx",
+      "group": "local"
+    },
+    {
+      "title": "Exceso de velocidad provoca dos percances de motocicleta en Chietla e Izúcar",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3M0RGhUZG5nR014bG9EQmFNcEM1S0FNVi0zd0hKY2VNaDY3aGFPNFBTUnVtSG5FV1YweFF1Mk5MZjFQZEhqSlY2V05NNVY2N3I2SlI0TnppRHJJNVRDb2d3VmZ0ZnVZcDBvSUotbXVfbkRCVUV0T2JBOHJMdnZSazd4RTFnYjlVSm5rb1NweXNwSmxlNEtiSUJxN0xCc3k4Z01nNDZ6ZTRmYkYyRTUtenk5eXI?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 18:30:12 GMT",
+      "description": "Exceso de velocidad provoca dos percances de motocicleta en Chietla e Izúcar e-consulta.com",
+      "source": "e-consulta.com",
+      "outlet": "E-consulta",
+      "domain": "e-consulta.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Robo en San Pedro Cholula: vacían tienda con camioneta a orillas de la México-Puebla (VIDEO)",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLW14Yi1YczlrYk50RzhUVGVUY0dHc3VPMFlvb3BTS3llWndjX1BReHhZNkFhck5KRi1YZ0gzdWhnQUx6Z0FVdTlzZk9ubUphVlE5aC1oMVBpRXJiZ1ROZFhjbHB4dkNMLUx6OGxpZTZDeWtIVVBmakpJT29ETWNnbXkzcHVNWnNvd2N2WWVIUzNkNVBTcXliWkhTNVdlWG01VjNnNW5nWVBVS0xmY0NnTXZJblRGZEFDX0NIY1RmSWdxWFdSbV9uU1JRWEU4TVFhekZn?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 16:47:05 GMT",
+      "description": "Robo en San Pedro Cholula: vacían tienda con camioneta a orillas de la México-Puebla (VIDEO) Diario Cambio",
+      "source": "Diario Cambio",
+      "outlet": "Diario Cambio",
+      "domain": "diariocambio.com.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Hallan cinco cuerpos dentro de una camioneta en Tehuitzingo",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0RNaFNfZ1NRWFFBOHQ4eDdXNmlFN29DdDNxRmhzSUZ0SnRsUGhTTTYwcmdycVhxdGQ1VGhvRmltbks5NTcxd2tMcjlhM3hyRjBob0F0VllGYUU2UDZrel9sRzNlTGVaRlFzMF9lclUxSGhrWk9SMzU1bDRjQUJoSGFvcnEzLVgwbWpUYllVbTJSYnBMWHJ1UHpQYw?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 15:48:18 GMT",
+      "description": "Hallan cinco cuerpos dentro de una camioneta en Tehuitzingo La Jornada de Oriente",
+      "source": "La Jornada de Oriente",
+      "outlet": "La Jornada de Oriente",
+      "domain": "lajornadadeoriente.com.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Hallan cadáver de un hombre con presuntas huellas de violencia en Tehuacán",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdTZLOVFNM1IxMV9lS3NFaVRScFdwa0ZEeFVPYjUzZ0hELThIcVdSaHdKX1Z3ZUJFU1BzUHVMbHVCNFUyUXp3U3FwOXlYWFQxV2V4aWtBT2pscnhObUw2QWpWMmMxOFY3d2UzVmJkQmM1OXJQYjMyaGUzWEhuMTd6dHVLQ2R3Vm5CN0h3Q01LMWE4Yi1uOHo3Z3dDWHB2WUEtSFdYeXN4SVcyQ3BlMTJQN1N0X3FiNTA?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 13:59:00 GMT",
+      "description": "Hallan cadáver de un hombre con presuntas huellas de violencia en Tehuacán Municipios Puebla",
+      "source": "Municipios Puebla",
+      "outlet": "Municipios Puebla (Tehuacán)",
+      "domain": "municipiospuebla.mx",
+      "group": "local"
+    },
+    {
+      "title": "Hallan camioneta con hasta cinco hombres sin vida en carretera de la Mixteca en Puebla",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVFVUMFNVc0h5TDRUWWVsT3pXR0wyZ0lkSEV1Vml3eFdHMVFCU0FJMkpGQUlQQXVFY0dKQ3U3UDBnZmhfNWVjbkx0Qy1NV2hPc3Jjd19oOENEQWJScVNFRTFoNnVHbks4VHNQSFgwaU1kWHBWdTM2RDFqc2lncEJzQ2trNV8wYldzamJmeFVPZVRuU1U4dlNUQjZaUnV0anVVTDQ4QlNOV1o2Q0I1VThMT2FPNXpEVTM0RzVBdlZvLVBoMlMwVXMwVVc0eU4zdnM?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 07:27:04 GMT",
+      "description": "Hallan camioneta con hasta cinco hombres sin vida en carretera de la Mixteca en Puebla El Sol de México",
+      "source": "El Sol de México",
+      "outlet": "El Sol de Puebla",
+      "domain": "oem.com.mx/elsoldepuebla",
+      "group": "estatal"
+    },
+    {
+      "title": "Transmito a mis estudiantes el amor por la lectura: Salud Ochoa",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUVoTHJjVXFaalFrU0dyQzlWemM0bWluc0dFY3k3NWZ6TkNMQWdfbjB2RlhTaGxYaDd5T3VpaXk4N1BhalU5YXE5WkR1MGRza1NjanhTc29uSVV0MHFaM25YeURydDZBbEdkX0dObkRzNjN0V29PNjI5LWhZTjlNa0VVVlIxX2lnLTFmQzlQdzU0cmFwckFjallsTEJqMlJ6?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 01:00:04 GMT",
+      "description": "Transmito a mis estudiantes el amor por la lectura: Salud Ochoa e-consulta.com",
+      "source": "e-consulta.com",
+      "outlet": "E-consulta",
+      "domain": "e-consulta.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Pobladores de Nealtican y Acuexcomac acuerdan levantar bloqueo en Paso del Águila; seguirán luchando por el agua",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSXExUmpvRGFSYlJhem5hdlEwVVNOTVZCckowdFRFUUpXbjJLRklDU1Bod1NGRWdheExrakcteWQxWFpFVllkUk4yVzNlRi0wZDJmamRKLWpOamk3WGJWZzFkaFpJbXFsVkZucEdiUC1WeEdIemhnNlpzQV9rSGtqVHRPN1JYQ2tyNzEyZzg2V25vY1k0X2g5RTRMOFVOQXd3NEZjRDNwbWNVNTVfeFJLTUhybXVWcGlfZmRzcUNHTVhMUU83RFJrczFOdlB2cHB0RHJ4U2hvRTJQc1pVenptZ2xVNzlEdW9Xbzl3X1lvMG5BUQ?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 21:58:10 GMT",
+      "description": "Pobladores de Nealtican y Acuexcomac acuerdan levantar bloqueo en Paso del Águila; seguirán luchando por el agua Diario Cambio",
+      "source": "Diario Cambio",
+      "outlet": "Diario Cambio",
+      "domain": "diariocambio.com.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Encuentran cinco hombres muertos dentro de una camioneta en la carretera de Tehuitzingo, Puebla",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUF82Zi1tdHNKajR3aVVXNGFORGtxS0VCczFyb3FqMXZpRGJpSVVLSW5Bc052ZWxrWXEwS1BiVm1nanhBeUtJNDhrT2VCT0kwLWlGNE12MVh0WFliZWVydUN3VkRWakJUR3FxY0szYUtMbm9HTG9LNlBBU3o2dEJGOEdxdVRqZHNxaDdrbWt2NXNjN1dzdzVRTnpLYVRFSmtmTWw3MjJ1a0gwS19mc0JYY1piRmVsUXdIbk9PS1QwRF95WDhHLU1DWjBhQ1JBdlVDNHZ5dw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 20:50:20 GMT",
+      "description": "Encuentran cinco hombres muertos dentro de una camioneta en la carretera de Tehuitzingo, Puebla Ambas Manos",
+      "source": "Ambas Manos",
+      "outlet": "Ambas Manos",
+      "domain": "ambasmanos.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Comando armado despoja de vestimenta táctica a guardias de seguridad privada en Palmar de Bravo",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTGo5OWpJMzljQVNmdmt4elpMNFFEa0trYldJeEFoYXdtckFoVklqemVjaTRyS2F6TWNtSG5UN2lEV2pLQzQ3ekVtVXBBMHNaWkRtVFl2eXpIZzhOVzNiX3FBbGEtcUpKbDN4M2ltMlNGdkhiUHpRdllTc1JFd2Y5N3JaOUhyZDhCNFdvNG50YlZGekNsZUJyamhmYmZ4aHlMMjV0OEM1RUU4dVFhM0hlQzFrTHJ4ZXIxbkhvRm16ZTNjcXJJbmFFXzJwVjRaUQ?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 20:02:51 GMT",
+      "description": "Comando armado despoja de vestimenta táctica a guardias de seguridad privada en Palmar de Bravo e-consulta.com",
+      "source": "e-consulta.com",
+      "outlet": "E-consulta",
+      "domain": "e-consulta.com",
+      "group": "estatal"
+    },
+    {
+      "title": "BALEAN A PASAJERA TRAS ASALTO A AUTOBÚS DE LA LÍNEA VALLES EN AMOZOC",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFJtazlqNUZUSmQtZV80NnI4S0JqRWk2R2xQSnJ6U2xmbGtrWDUxNmhfeEktUHkzMWJ4M2pYWmVfZ2JEVi1LUzlTWmZTU1F4M2ppLWFXaHltTW55Wnp0T2l5MGQ0Zi1fRVRVSjQtZHNKMlc5MElqY1pQU0lfblZseHU3QW9fQl8zTWwySVJUN3ZzNHBjLWtNM0w0MFZkOWRVVTZpVHY0YXhodw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 19:52:03 GMT",
+      "description": "BALEAN A PASAJERA TRAS ASALTO A AUTOBÚS DE LA LÍNEA VALLES EN AMOZOC e-consulta.com",
+      "source": "e-consulta.com",
+      "outlet": "E-consulta",
+      "domain": "e-consulta.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Pobladores de Nealtican amagan con movilizaciones si Gobierno estatal no atiende conflicto del agua (VIDEO)",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRDRxS1dfUGp3X3dnbGJ1M3BkazlPVzVWNHhqRGtqQU9JMS1uZzNLSU9BLV9WTEpsc1NoMGw4clMxR1k4Y0lEY0lrTmd6VGVLU3lMcEg1VllYdDk1NS0tWnZVSUpvNXZKVDFwTEZiakkzTlpGdmU0LWtDcDZIbzhFSV9kaHdyXzNPMlRKb3czWm5CV0tjcnJyTWtaSy00S25jUW5vYVE1TDMyeXBXZkpMVlpSb0dXcjg2ckxUbDNPaDhqRmxMUmZDUURwUUNPcXFTdU5sRk9VeGF4OEtKeXlYb2pFbFFaOWNxc1E?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 19:24:12 GMT",
+      "description": "Pobladores de Nealtican amagan con movilizaciones si Gobierno estatal no atiende conflicto del agua (VIDEO) Diario Cambio",
+      "source": "Diario Cambio",
+      "outlet": "Diario Cambio",
+      "domain": "diariocambio.com.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Buscan convertir violencia vicaria en delito autónomo en Puebla durante 2027",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVGg3cmZsWXdDRGNrYk9HZURldFhZdG1xeE1mZlg2bFNyMnRlalVfbjQwa25tekduWUg1THFtVXdDUU5Xc2ZvYWJ1MkxrVVlXVnNWcnFFX3dWcHAxd2Q4SVdCcURRSXNUdmRQbmVmMWIzaHVHZGdBc05od3lFYkI5T1FnSy1FcE42a2NJNUNENk9IallOTVM5N2pSSDV2WjM3WDltcXg5ZFMtZ081Xy1J?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 18:28:23 GMT",
+      "description": "Buscan convertir violencia vicaria en delito autónomo en Puebla durante 2027 e-consulta.com",
+      "source": "e-consulta.com",
+      "outlet": "E-consulta",
+      "domain": "e-consulta.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Condenan a cinco años a Adolfo Karam por tortura contra Lydia Cacho; Artículo 19 apelará sentencia",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRGl4Nm44eV9vZ2M1cDNjd1dWTlpXLWIwTjZIU29ITlhEc0ZOdjU0a0FxVGVpYTRYY3Vub0pDTkNUY2lzS1lmeXBTM054aC13OWFmdGxlVmJnQjdEdnlzSEZTSXVGUzh3RDZxeFpIWHRaclpNaG1FRmUxdzFBaHYyQzJPVlpIVVpVVWNqM0FsM2p3cy1PY1F2YnJ4V3dmeGIwVVgya3ZiV3F3ekhjdXBfSHF3bUIzMzgzWUhvRnItZG96a1hsSkVGdU9Ha2xvcHpzRjZzS1VEMHJaWXpaZXc?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 05:39:06 GMT",
+      "description": "Condenan a cinco años a Adolfo Karam por tortura contra Lydia Cacho; Artículo 19 apelará sentencia El Sol de México",
+      "source": "El Sol de México",
+      "outlet": "El Sol de Puebla",
+      "domain": "oem.com.mx/elsoldepuebla",
+      "group": "estatal"
+    },
+    {
+      "title": "Trevor Bauer ventaneó a México (Pericos de Puebla incluido) y ahora lo pone como ejemplo tras su expulsión en Dominicana",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUktoTHhxZFBzQnU2Sm1hOGNBbmItWkV0Snp1WWU3VUtHMW1GS2NTa1BVT2xWMkQtanJlUGdtLVRTSGdVNGZWSC00LUVNRGZiZHpYR0NvWGdWcHk2elNHcUZJdHNPVjMyT0pkTHlTV0hmOHFTLWVxSHN6bWNYVVRqak9xSlVLSUVQYzUtSTBUM1NWbjlDa1hVTTNVNkVJLUdSeU9MaEdXMF9RdF9qSGVueTBUczN3TVVXSkhOa2sxZlpFNUZPQVg1Q2RmSmowSHBRS0FKR1owcGhfOE0tX003aGxlVzAyeUM4d01BV2dLa19pOXpNQUxvb3pQTUdfdw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 04:47:56 GMT",
+      "description": "Trevor Bauer ventaneó a México (Pericos de Puebla incluido) y ahora lo pone como ejemplo tras su expulsión en Dominicana El Sol de México",
+      "source": "El Sol de México",
+      "outlet": "El Sol de Puebla",
+      "domain": "oem.com.mx/elsoldepuebla",
+      "group": "estatal"
+    },
+    {
+      "title": "Anuncia Morena coalición con el PRD para la gubernatura de Michoacán",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQW40T0o0SnltYXJnMnIweGRWdEJFR2dhQTBXajVGelVsS3ZLZ1N1MHdUMXN0Qnd5WFgySGhBU3lxWXUtanZDSUhvYmNiY2lVTTlXUm9CS3doUkRkTGVTaml3bV9pU0Rxb05pc3FMbWc5eWVXSHB6SEk3VUVaaDRwd0xCS05QWm5xZkxWWFpXa2FmcDdhQ2R0NGlFWkE5LTRqUGlHUmNtQ2k4T0NnZm42TXdMWUdLNXNxQ09uMjFSYXNtQjZXaWxqNldUTVJSWDJmM2M5MFNKYWo?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 02:49:54 GMT",
+      "description": "Anuncia Morena coalición con el PRD para la gubernatura de Michoacán Intolerancia Diario",
+      "source": "Intolerancia Diario",
+      "outlet": "Intolerancia Diario",
+      "domain": "intoleranciadiario.com",
+      "group": "estatal"
+    },
+    {
+      "title": "UIF bloqueó mil 800 mdp en cuentas de Samuel García por presunto uso irregular de recursos públicos",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcmpZcGNxRkEycmdEQjlGMnhUSnlPNjhPZGxEcjBkM1dvN3R2M2w0VUN1RU1lSmlNUkNfNWh1Y1JBY2tfZDdxTGZaTUlvOEtoc2FlTHplYlFXTFYyekdWN2Z2dmVLbUpiY2hUMjVVeGJKaTlQNDF1ZG9QalhUdGU0c3B4RDVGcndhWTJfNTBZaGZhdUxhU1E?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 19:17:28 GMT",
+      "description": "UIF bloqueó mil 800 mdp en cuentas de Samuel García por presunto uso irregular de recursos públicos La Jornada de Oriente",
+      "source": "La Jornada de Oriente",
+      "outlet": "La Jornada de Oriente",
+      "domain": "lajornadadeoriente.com.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Busca DIF Puebla equipamiento e insumos para la Célula de Bienestar Animal",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZlhZWFdaSkJKUVY1R3drWkFmYWhxVnBSWTdUN1FnODN6b29XSDlLU0dUZGw3ODFOdUQxblZ1dDE3V3FrbWFGRVQtR29feXp6U2p5MkZRamppMVNJcE1aVGVnMkhtckd1R0ZaUzlWSzdxMFF6WTZob2VDNkY5NWtuamRCMjJqVHZ6R2V1MFFLcnVNNkJoZHVxTW5Fb1llZlRCZ1ExWlc3WTllaC03TFEydm5Kand1U0N0LXVwN1N5V0hXeHRqcTM0YTlhS1JDbTN2V2lsVEJKa2ZxM0Z4bFFyRFNwaVhvR0hsUkYxaFlzMA?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 18:53:56 GMT",
+      "description": "Busca DIF Puebla equipamiento e insumos para la Célula de Bienestar Animal Intolerancia Diario",
+      "source": "Intolerancia Diario",
+      "outlet": "Intolerancia Diario",
+      "domain": "intoleranciadiario.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Realizan con éxito la Macroposada Atlixco",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLU81WHFVdk8yTmRWT20yYTNDbGM5Zjc3Nl9RZ1NaWGMyYUhHNEhkaGZ2ZlRVNUFERV9wQWpUWDhUMVM0WFotazJlTkZmdzZTUWdiRGxHNUlZVU1MQy1WUnQtS25paExKdVpQNmxsZWNlaXVVSUxJc2hnc3V0YVpGYmI2LUR6WS1zT20zanduTWphZi1GMWtzU3dYeFdpVlB5OW9JMk11LUh2VVhRVGJ6VURDVjFrV2s?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 15:55:46 GMT",
+      "description": "Realizan con éxito la Macroposada Atlixco Intolerancia Diario",
+      "source": "Intolerancia Diario",
+      "outlet": "Intolerancia Diario",
+      "domain": "intoleranciadiario.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Gobierno recupera pozo de agua y desata enfrentamientos entre policías y pobladores en Acuexcomac y Nealtican",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUDNMeFVmVVhxRVROVlZ5dGZvSHdtZjZMWFZhSHRzSEw3OHNSWDdQSHJGalUwWnRqeTQ3T1djUFBBelQ0OEFqM1pSZnlwR0E0QmFOTVJ5SnpZamd3bDhDUzJoMUs2cC12VHlnVUxFWG5POFBNQzZ4NW5oTExJNm9mbm9WaF9qRHNkRktMVnpuVUhJOEx4OHpOTHNTRzRiSEZ6enlKNkI4RWFHOTBZTmhMdlFlZ1JWMENxZFRPamF5cWh2OHRhZXBJT3RKaFo2dTdSZklTY05xNmN2UHg5aXRDcHowZEw3SWpXcERycXVR?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 06:47:10 GMT",
+      "description": "Gobierno recupera pozo de agua y desata enfrentamientos entre policías y pobladores en Acuexcomac y Nealtican El Sol de México",
+      "source": "El Sol de México",
+      "outlet": "El Sol de Puebla",
+      "domain": "oem.com.mx/elsoldepuebla",
+      "group": "estatal"
+    },
+    {
+      "title": "Al menos hasta enero, cerrados los pozos de Nealtican y Acuexcomac",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOblBqdEtndl9HYVlQdkN6ZEduQTFfaUkzMWMwdnhmMndSRHJUUG5VQnBNUTVDVmFUc21RZlZ1NGxra3Nib09FN1p5Q2NnTFVRcDBnS20tMHEtZ2lQWXpBU2Z1eFNFTTBVcEFHRmlDMDc3Z1pQVjhGdXg3WmdreE5zQmpoVFBuaTlnVWFjNk1YWGkzTHQxYkJiZ2FUaFozdw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 06:10:56 GMT",
+      "description": "Al menos hasta enero, cerrados los pozos de Nealtican y Acuexcomac La Jornada de Oriente",
+      "source": "La Jornada de Oriente",
+      "outlet": "La Jornada de Oriente",
+      "domain": "lajornadadeoriente.com.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Activan SOAPAP y Agua de Puebla plan de redistribución del suministro para garantizar el abasto en la capital",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVlN3QXBpU2NBbG1qZmlzVmpDWF96dmlQYlViZE12TWtVZjZvZ28yYnhXb0lHQ1NKcXdWT0NVNTU4UmxjUml0bnBiVzczN0JlS0MyLTNISWxKQWJXSmZYU2R2RmFzYkVwaTFoUVZ5Uk9LaEJTQUVkSFp4Q3k4UzIwejVEWGhWOEFDNlpHNWRfYkRSU1ZJczhlalByWQ?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 06:07:53 GMT",
+      "description": "Activan SOAPAP y Agua de Puebla plan de redistribución del suministro para garantizar el abasto en la capital La Jornada de Oriente",
+      "source": "La Jornada de Oriente",
+      "outlet": "La Jornada de Oriente",
+      "domain": "lajornadadeoriente.com.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Precio elevado del jitomate se mantendrá hasta finales de enero en Puebla: Sader",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcktGMFkwcXhkandscDBIMXRNQnhfSkVGdEE5bGo2cGtPUGI1VDVnRkIwQkVUTmhaRGdzT25RSkhIZmFWWmZ5UlV3RGpWN2NOcTIxNGdVMWxFRUFZLWJXb3NaQlZSLS1DbTdIT3Q3YmJOYkNBc1dNTk5HempFZERsUV9kOWVsQXgzd0ZXTUxIbGJXZDBfaFl6aDI3TGdScDY2VGV4U3hKRFNpZm1HaGNxMHNkbEVSX0pkcWxZVEZzSnU3RDFwVlE?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 05:11:57 GMT",
+      "description": "Precio elevado del jitomate se mantendrá hasta finales de enero en Puebla: Sader El Sol de México",
+      "source": "El Sol de México",
+      "outlet": "El Sol de Puebla",
+      "domain": "oem.com.mx/elsoldepuebla",
+      "group": "estatal"
+    },
+    {
+      "title": "Dos días en Miami",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTldlOXdtVS1oRzdFNENhZDNpeUhqYUN3TkZlM2lwVXVRX2NRLU1yNzFBak9NM3JKcE1aQW43TXp6b1lGZGVpMHdmanc0TV9pS09TWmJjZ2ZUSDBZaFI0OGhvX2lRSS1NVTRFeGdJOHpwVVNoNjNVMXo2V0I5UUZ1WmM1cw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 04:54:20 GMT",
+      "description": "Dos días en Miami Intolerancia Diario",
+      "source": "Intolerancia Diario",
+      "outlet": "Intolerancia Diario",
+      "domain": "intoleranciadiario.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Plantea diputada Fedrha Suriano armonización del régimen de adopción plena e irrevocable",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWHl4c0Q0Tm5OZjAtbDhUSnpKV3BuN0theFE3aVY1bmZoS0dwenZYSVJGTWEtWGd0X1htWDVzOUF6TEtsLWFGNFZsczVFVXZzSUpZdTVLcjdVRm9HTlBPMDY3QWJoYnFEMnBZUDlxLWpOQW8tWFhjaV9SbGNxYUR3SjMzR2l2S1dleEFoMXE4VzlMZXZPMW9GajhJSnE4S0V0VlBCSGFIbU8wVDhQZE5qXzRxaGxvcWxtczYydVR5N1BqbWxOMmhMQmw5OA?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 00:59:43 GMT",
+      "description": "Plantea diputada Fedrha Suriano armonización del régimen de adopción plena e irrevocable Ambas Manos",
+      "source": "Ambas Manos",
+      "outlet": "Ambas Manos",
+      "domain": "ambasmanos.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Hay dos amparos que anulan prórroga de la concesión al SOAPAP si no se consulta a habitantes: comité de Nealtican",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUnlEdTE2TTFKbjdIUm1yc3lmMUZUSC0tczJ0M1VqR0p5Z0E3ZEJzUnRVU2t6cjVPR0RwZ3NPZmVRdUxTVXlWNmVROFIyMEExLTc5UEhEckRVVXFRX0wwUExjRDhFOVdjMlBDa25lS251WmlHMkc4ZUFvMjlSQzdzY09fZmpoZ0tTSnBwblVvcDNGaEZUZkIyRUNfY2FiTklEaFRTVjUtQmZhR2JrdklBRE53?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 16:58:36 GMT",
+      "description": "Hay dos amparos que anulan prórroga de la concesión al SOAPAP si no se consulta a habitantes: comité de Nealtican La Jornada de Oriente",
+      "source": "La Jornada de Oriente",
+      "outlet": "La Jornada de Oriente",
+      "domain": "lajornadadeoriente.com.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Emiten recomendaciones por temporada invernal en Tecali",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVmxqN2RuRTRvelZmc01aRjl4NGZaNzRDN3NmRm5lVXVWZnozR1ppcDdJZmItWnlBNEM0ekdUSzRUQjRRMFpqOGRUTzBibFdORGxuVkxINnVaM0FWck90M1BKbWNTS2dEVlBhTFFFZ2Jub2RtUk5ycmhmSGZmMU55WUhlMlJfeHQyUnUzeUg2dzVTdlJwOHF0MFNzQmlqRjlQLS12SnNoN0xOX28zZS1LaXh1czhsYkNCVFotZ2RqTFNtQnJHX0Q4U1Bn?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 16:15:41 GMT",
+      "description": "Emiten recomendaciones por temporada invernal en Tecali Intolerancia Diario",
+      "source": "Intolerancia Diario",
+      "outlet": "Intolerancia Diario",
+      "domain": "intoleranciadiario.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Avala Comisión del Congreso armonización en materia de violencia digital y mediática",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ2MzZnJHMmZTTEhvMVdPcGl4dUQ2UmJRakxaMHBxMjJwa0FudGRqa01VbWFjQ0R5ZnVJZDN3dlc3TDRTZUtkdTVSSGpfRUVTeDFFNXpDTmhxaGxxUDJaZldhTVZ4cUpjdFVQRHUtZ3d5NTBkQ3dMWDVkM2N3WTloR0VNY3JQa1BNOU1pQkp6d0M5cmdpR2FWR2M5SUNBemU4ZnhZcjl2TWUtZFlPc3ZxcGdGNnMwYjJ5RndHcklGbW5fRDMxeGc?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 01:06:53 GMT",
+      "description": "Avala Comisión del Congreso armonización en materia de violencia digital y mediática Ambas Manos",
+      "source": "Ambas Manos",
+      "outlet": "Ambas Manos",
+      "domain": "ambasmanos.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Agua de Puebla advierte escasez en 268 colonias al sur de Puebla; arranca plan de contingencia",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV0RGY1BhVkFQbGI4Q3JlcGFDci1KTDNqT2lvZm1UdnRsc2JCdFFCOWthQXJtR213MF9DNUJZSXJEN2JJZWpqenAySVdSUmM5QVpMekoxdmsxZzMzemR3V2p5V0dSUW1zUHFEOVQ5Q0VPWjhQUWJydkhwQVlZU0oyYU8yWFVnWnU3QXNsOE14QzhUYlNrSHhad0dCOHZieG4tNXZIcjFTLVZDWTlIMjYxZFhhTTYzeDdTbVNIU1loRDh2cXhFaGlndTRNOEVQcTg?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 01:05:48 GMT",
+      "description": "Agua de Puebla advierte escasez en 268 colonias al sur de Puebla; arranca plan de contingencia Ambas Manos",
+      "source": "Ambas Manos",
+      "outlet": "Ambas Manos",
+      "domain": "ambasmanos.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Etiqueta: diputaciones locales",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0UGFLXzl1R0NtNmRjLWJSS2VlYWxES2I4MU9tZ0dTRlplY2pUSFpUSzFTUFB4eGV0Y0FESVBPTkM0dkpnSklMcDViRl9QdUZjQzBkejZPOXYzZ1U1Vm1sT0poWE8?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 23:58:34 GMT",
+      "description": "Etiqueta: diputaciones locales noticiastehuacan.com",
+      "source": "noticiastehuacan.com",
+      "outlet": "Noticias Tehuacán",
+      "domain": "noticiastehuacan.com",
+      "group": "local"
+    },
+    {
+      "title": "Meseros denuncian falta de pago por trabajar en eventos de fin de año en el Centro Expositor",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQjFtcERwdVF2dUFvemotWmxpdmtjOHB4Ui1KdWZVZFR2Zi1tSWg5RXBjYXY0TVk2TU9hNEJ4dWlqUFp0MVB3OGo1MkQtbzZpYjdhXzVxUkVTNTUtVklBVXdUOG1ELUZDOUV5NWdqZFB4aFlGWUZsRmNyVWsyVjQ2ejZvTk4xTzM4WEdyaDUxcHdEVHQzeEdNdHdnczJNNkNVa0c3azlReVp3QzE3OU5jdVJSaEhQQmVicldyRU11aldEYklOWHF0U180bVUxTDlOZFc2dzNycXhpbHJ6MWc?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 19:47:41 GMT",
+      "description": "Meseros denuncian falta de pago por trabajar en eventos de fin de año en el Centro Expositor El Sol de México",
+      "source": "El Sol de México",
+      "outlet": "El Sol de Puebla",
+      "domain": "oem.com.mx/elsoldepuebla",
+      "group": "estatal"
+    },
+    {
+      "title": "Muere operador de tractocamión tras ataque armado en la carretera Matehuala-San Luis Potosí",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkxlcm0wa2RWVXhyR2dQcGpFM3dzc21jRzhjeXFJRmF5XzVXUE1nQ3d6X3paWkotNVQ3UnVzT0lTRm54ODdsQ1JXRjVwOGhEVHBMb2VNYzk3VGcxQ0ZzYjNiNGgwVU9HdnAzTVlJdDNZQ2NqUWVrMkVNZ3VyWExxRE9Fc2VZUWdrOXpySmZzRmtsSUtZZFJxVUhWend3X045b2J5MDJ3RGp6Q3hWblhYb0ktd1BLSW5zNnhnTkhB0gHDAUFVX3lxTFBCUnVDUnNQdUJ3eDBmWjh0TW52MFlrUFVNUkRucWZySlZzampGTl9ZLVRtSG95b3ZJU0F1c3poZXAwa0NqaGRDMkN3Vy15Yzc1d01sRHQ4bkR1VVA2OVN5N0IxMUt5X2Zrdl9URG5idFlMOGY2ZU9GQkFvUWlKZzRYSVExVy1EdmdZMjVCNkN2TGFpVEVmVGEtaFZwTzM4Z2RPOHZOOHl0S3pnbllNU0RSazRMaVRUUmRQNkdtbTFxUVpXSQ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 22:16:18 GMT",
+      "description": "Muere operador de tractocamión tras ataque armado en la carretera Matehuala-San Luis Potosí Noticias Tehuacan",
+      "source": "Noticias Tehuacan",
+      "outlet": "Noticias Tehuacán",
+      "domain": "noticiastehuacan.com",
+      "group": "local"
+    },
+    {
+      "title": "Avanza Puebla hacia un transporte público moderno, eficiente y sustentable",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWHM1WHJqSE9EUVpIaDZkdUZ2OFo5OWxvNDJIYkJSX2tKNHZXX1YwaVpfdXliU3k2di0xY2hMZHZQMzUxeTBWMTh3VXRjZ3BKaEFNckVPNmNVU1J1UW1xblhtSE1BMl9GYU5LUFVDQk16VHg4VUdlaGpmNVJ6dTdEZ0ozalRSWlZheGtyMlUwcHhIY2FaV1lGX1lXXzViQ1E5MDgwSkRfSmc3LUEyM2l3bnlhRDVXNmdEWGcyNEpXTl9NSU5lYUN4OXRUTzlWNUxFUjJ1akRxOHkySXM2Z0RV?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 15:13:22 GMT",
+      "description": "Avanza Puebla hacia un transporte público moderno, eficiente y sustentable Intolerancia Diario",
+      "source": "Intolerancia Diario",
+      "outlet": "Intolerancia Diario",
+      "domain": "intoleranciadiario.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Rezago social alto o muy alto en 43 municipios de Puebla: Inegi",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUVhRamxOblNuR3lmWWZpMkVKd1BuXzRjcUZQakczcjBPRHZFcnFrWDdxMUdSdGNXNzJaODFWRkdOc0YteGxveTNGcWpHd1pGSG5GUmw4Nkw3eDh2b1VYaEdWUlUtYlpESTkzY3Ztc3JWcDZJV1lBUHVvY1hrYjlOMGR0OXEtNmI3YkxBT2ZfbmxmUQ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 06:09:10 GMT",
+      "description": "Rezago social alto o muy alto en 43 municipios de Puebla: Inegi La Jornada de Oriente",
+      "source": "La Jornada de Oriente",
+      "outlet": "La Jornada de Oriente",
+      "domain": "lajornadadeoriente.com.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Vinculan a proceso a ginecólogo del Hospital Ángeles por violencia obstétrica",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONVRWLVZWQU1qOW5LQzlrdzVuVVJhRXJvWEFlNVNRdlcwNlozVV9pTkh0SnJzWnZlLXE4ZXhTbmFDYWxQYUtTc2xvM3kzSDRBVUFNUDhpLXVCWkNfRW5Gend0bEI0dENWTFhBTVJDMkNHSTZxR1pSdnJOYmVfUGtCVlprRU5Mdy1sRkxfNnJwSWNEUTBoMl96UUpTeTFCc1UxZ1NmdVNEaFJVMGw1ZDVTTTYzQnI4dng1M0haTklR?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 01:34:05 GMT",
+      "description": "Vinculan a proceso a ginecólogo del Hospital Ángeles por violencia obstétrica Ambas Manos",
+      "source": "Ambas Manos",
+      "outlet": "Ambas Manos",
+      "domain": "ambasmanos.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Identifican a Carlos Mario Zárate, joven desaparecido, entre restos humanos hallados en San Andrés Cholula",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWFNZYm1fTTJCWW1DcjdsNW1HeXZmWWEwamNXcDBScnhlenB3LS1yWkdyOFd6dndpbEZ1WXF0dlJHS3N5elZGNzNkQXlDU2hBdTltTkJIZVRQOEtHS3VvVDUwWkE0U1EwRzdicWlPXy05am5PYmZzOXZiUGRjSVJpV3p4R0JBZmtSRGJBMXJ6bUNnM3drdEtpSmZ0MUgzT0ZuZmdxVFd6dUlYaWx6SXhabjB5Y1R0NFY3Xzl5c1BSVU1pWUMzQk1RLXVjQUY0c2vSAdQBQVVfeXFMT1dtalhjWERmRVdOV1NaYnFObnFTS2dBeVA0NC1MbW5vdDBDc1dpTGZKdFc1eTZHNDY0UFpUTl9fQ0NCMm9ldU5IVkhMeV9XYllZNk1JWXltbDZsRk9qNGtoU0ZvV2hydlZkeS1WMEU1amprUGFqbkpjOHU5aEkyMnBIT0gtcUQ1dzFwbTdTNHpHN2VIdGRqRFNCLV9DZ01PZGlTMTNSdE15bTIydWhVZ291T2JSRUlzaklFTGtrLWxvNDZ1TUJtaU9XLUJLV0RGcmVrYno?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 22:50:40 GMT",
+      "description": "Identifican a Carlos Mario Zárate, joven desaparecido, entre restos humanos hallados en San Andrés Cholula Noticias Tehuacan",
+      "source": "Noticias Tehuacan",
+      "outlet": "Noticias Tehuacán",
+      "domain": "noticiastehuacan.com",
+      "group": "local"
+    },
+    {
+      "title": "Delfina Pozos pide al IEE reglas claras y anticipadas para la asignación de diputaciones plurinominales",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3lQeERWNHNhQlNDYlFobTdIRGg5MXFMYlg0Y1YxbGZYU0hXY21pdHVUZlZMcDluYWVRdFBLT3RpMkRsOUNoSU5NQU9oTGdzT1gzdzZYbkd6ZHNERDk0MU9EZHFHYzl5MDUxOXExSDNGZ1lLTzBMSHdxQmdsc3JNbkZFSHVjRkxiM0tKODAzbTBiY2VuMFZOaUQxTlN3UnFwc2RKSFRzS0F4eW9OT3NRcDRPYUljYXAzZmZLamZld0J2ZmtraG9nNEcxSC1pTzRpNkpYT3d3elZndGdRTjZn?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 04:54:20 GMT",
+      "description": "Delfina Pozos pide al IEE reglas claras y anticipadas para la asignación de diputaciones plurinominales Ambas Manos",
+      "source": "Ambas Manos",
+      "outlet": "Ambas Manos",
+      "domain": "ambasmanos.mx",
+      "group": "estatal"
+    },
+    {
+      "title": "Alerta Conanp por lotificaciones ilegales en la Reserva de la Biosfera Tehuacán-Cuicatlán; advierten sobre fr@udes y d€litos penales",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jdDE2R1FpUGU5VDVCbGlYM3FJcGdSdkg1MFFCMHJNODBJQ1g3R0NVMURrUmF4WElsU3lWd3NURjVTc1Q0TG1VdXgxTkd3NXJ3MDBJYTJ1OTE?oc=5",
+      "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT",
+      "description": "Alerta Conanp por lotificaciones ilegales en la Reserva de la Biosfera Tehuacán-Cuicatlán; advierten sobre fr@udes y d€litos penales https://www.primeralinea.com.mx/",
+      "source": "https://www.primeralinea.com.mx/",
+      "outlet": "Primera Línea",
+      "domain": "primeralinea.com.mx",
+      "group": "local"
+    },
+    {
+      "title": "Etiqueta: exboxeador mexicano",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WUmhfcFhmckNkRllJQlQ5VnVhZlMyV3dVVzREZUZwNGlkQ2ZlTkZGSmJKNDhwdUVTNy1neUdLRVo1UklOclFsS3V5ZmdjTnNFT2NGMG1MbFNSQ0Q5d2VUaS1SYw?oc=5",
+      "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "description": "Etiqueta: exboxeador mexicano noticiastehuacan.com",
+      "source": "noticiastehuacan.com",
+      "outlet": "Noticias Tehuacán",
+      "domain": "noticiastehuacan.com",
+      "group": "local"
+    },
+    {
+      "title": "Tres nuevos vuelos despegarán desde Huejotzingo",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMUYtVVJQNG1fZURmRTc2MHd6RWJqYXhzX2FMVGJuUTFhWl95aXhXQmptbzE5REdOTkYtVlNoem4wWFZIWVliUW04ZENJSUV6YlJfbUlkMWVnV0RFOVA5a2dNaG5aeXl3clFHZ0w2UUw3WThITU1CcjFqRXVQeGhzSUl4YmtyNlE0bmc?oc=5",
+      "pubDate": "Tue, 18 Aug 2026 07:00:00 GMT",
+      "description": "Tres nuevos vuelos despegarán desde Huejotzingo 24horaspuebla.com",
+      "source": "24horaspuebla.com",
+      "outlet": "24 Horas Puebla",
+      "domain": "24horaspuebla.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Ley Salvatori podría ser inconstitucional: Pável Gaspar",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1ROXzZ3V19zNnZTMVBRUGdTemctdkpwSjFLWEJVaXJ0ZG9sa0p6cW1aeXZWc3I2bGR6VjlocFBnQXA5U3FjUDdOb19KYUFESDRyTjBiN1dWd0U2NktSOUhqaUZja0tkdElObU16TEcydmJvbDYyMi14aWFDTm94SURJWjZrd3JPZ1Nyc2ZncnVTWTQ?oc=5",
+      "pubDate": "Tue, 18 Aug 2026 07:00:00 GMT",
+      "description": "Ley Salvatori podría ser inconstitucional: Pável Gaspar 24horaspuebla.com",
+      "source": "24horaspuebla.com",
+      "outlet": "24 Horas Puebla",
+      "domain": "24horaspuebla.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Chignahuapan registra más de 20 mil servicios durante las Ferias de Paz",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFg5UGYydUhIQVREN1laU0kzQ1BJTWx5UE5PdXh4TzBTemFMaFFDM3BER2hkazhtTFNpUnJGQmIybkJhS2daTzFINFd0V1hUVlBWcVJqSWhPSmhsejQwVjBHb1VGSjhpaFJMcVZwMWwybmJHWXl1UndSMEdoTlFLMjZIaDZla1d5UklFNF91c295OG4wUzJvTHJ3Q3ZPWkZqZXRHYWxzbDNHQQ?oc=5",
+      "pubDate": "Tue, 18 Aug 2026 07:00:00 GMT",
+      "description": "Chignahuapan registra más de 20 mil servicios durante las Ferias de Paz 24horaspuebla.com",
+      "source": "24horaspuebla.com",
+      "outlet": "24 Horas Puebla",
+      "domain": "24horaspuebla.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Atlixco cambia de mando en Seguridad tras detención de exsecretario",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQlFiM1JhR3pkTXlBeFBBOGZ1Y25OaU1IQXZjV2NGTzBCQm5mN1lORFpoV3d6ckdPcndzOEtIQzRjc2pDWm9yM011ZGVhNkNZdmh0bkpQSllCVXdzWEhkbk1faHl6S3AtUXVBdy1WMTY3OVQ4SGwtRDhhbWdQbUxqaUNsYThPSkJ5bTFJYzRUMTNfaWZLd0tPczRLYlNRSTYzLUN2cw?oc=5",
+      "pubDate": "Mon, 17 Aug 2026 07:00:00 GMT",
+      "description": "Atlixco cambia de mando en Seguridad tras detención de exsecretario 24 Horas El Diario Sin Límites Puebla",
+      "source": "24 Horas El Diario Sin Límites Puebla",
+      "outlet": "24 Horas Puebla",
+      "domain": "24horaspuebla.com",
+      "group": "estatal"
+    },
+    {
+      "title": "¿Qué es la canícula? Cuándo inicia y cómo protegerse",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYnlwNEI4MEM4VmttcjZyTGVYQWdEVlFDeGV6eHM3dUJSRlRtOEJTUlRZYi1qQW9QbXRxb0w3a0ltWHZCa0JjSUxVYXExU012dU83T2ItaWY0eHZIcWZFWUI4UVgzcmpmcms0b3BGMmpxbDBIV0h1Z1dmRWItTDZOb1dyU0ZLSi02dkxYa2dR?oc=5",
+      "pubDate": "Sun, 12 Jul 2026 07:00:00 GMT",
+      "description": "¿Qué es la canícula? Cuándo inicia y cómo protegerse 24horaspuebla.com",
+      "source": "24horaspuebla.com",
+      "outlet": "24 Horas Puebla",
+      "domain": "24horaspuebla.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Estudiantes del CBTIS 229 conquistan España con proyecto de inclusión tecnológica",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1seG1XWExPRk9kQXJJZGxDTnl5d3l3UkVFNUNpYk1vNnJLWjZmbTFza2pjLUR2N3Rubkc4VExGYWVJQ3pNcEVjb1JZdVRhaXZNNjk5Y01hQ3o?oc=5",
+      "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "description": "Estudiantes del CBTIS 229 conquistan España con proyecto de inclusión tecnológica primeralinea.com.mx",
+      "source": "primeralinea.com.mx",
+      "outlet": "Primera Línea",
+      "domain": "primeralinea.com.mx",
+      "group": "local"
+    },
+    {
+      "title": "Escuelas de Tehuacán y la región permanecen bajo supervisión mientras continúan las lluvias",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KazRDWG9vZTNOS3F4VDl4MjNpOGczSW1XTzE5MHY0WmY4RElVLVdpYTJWanJiVTg3dTd4bG1mbXpUZW5ZbVlva0hTLVhMWEFkSmptQUoxQTA?oc=5",
+      "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
+      "description": "Escuelas de Tehuacán y la región permanecen bajo supervisión mientras continúan las lluvias primeralinea.com.mx",
+      "source": "primeralinea.com.mx",
+      "outlet": "Primera Línea",
+      "domain": "primeralinea.com.mx",
+      "group": "local"
+    },
+    {
+      "title": "Sistema por Cable, solución integral que disminuye costos, emisiones y tiempos de traslado -",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ0JkSjF2dHNIbVBrZklwdHJRd1ZuMkYtRWpQd0NMOHB4NFQxWVNvRHdrSk1tYVZtTy1BWGE2Z3VteGVXVjBHc2NlMkl0RE9aM1ZMRGVWOTNkRUJfZzF3QzVJZ25nNHdNNEpqUFRjQWZ5cERUNjZoN1FmUW84cVFOamFtNjlPWlYyQ0FYSFB1YmVHNmY0OGxsSFVMVEVydlpTYk1ydzY4cHFXSUJrYVRSQl84TlhqdElRY2tlT1pfMWRrT2M4SmRXa21HaXVkUXM?oc=5",
+      "pubDate": "Mon, 13 Apr 2026 07:00:00 GMT",
+      "description": "Sistema por Cable, solución integral que disminuye costos, emisiones y tiempos de traslado - diarioelunodetehuacan.com",
+      "source": "diarioelunodetehuacan.com",
+      "outlet": "El Uno",
+      "domain": "diarioelunodetehuacan.com",
+      "group": "local"
+    },
+    {
+      "title": "Participa USEP en las Jornadas de Investigación en Salud -",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2UydE53NllMMTlxbG1kTzBfazNaM1VIeERWRWtUTzFNWFl1aFo4eXdFWXg0aXUyLXJ0MTBxWkIxc245R2ZVcVdxZ2lyVkFnOGtxOWNxNXN5bDM1VWdzbmx0WllmaThUY2pPVGtWYmdyTEplOG5ERVhreENWaUNMYl9kdmpfTkNHRVlPT3pKTnRNa2p6WkV0cFZiSzU1aG95cVFxNk9kV0hUUQ?oc=5",
+      "pubDate": "Tue, 05 Nov 2024 08:00:00 GMT",
+      "description": "Participa USEP en las Jornadas de Investigación en Salud - diarioelunodetehuacan.com",
+      "source": "diarioelunodetehuacan.com",
+      "outlet": "El Uno",
+      "domain": "diarioelunodetehuacan.com",
+      "group": "local"
+    },
+    {
+      "title": "La bandera Siera y su significado -",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeTRxem1YUm1wNm50TW5mVU94UUZ5bEg1NXRRWC1EYW5oT3ZsOHdnY2pWWDZRTlRrYmFhYkg5alp5Znp4ZkFIRTFrc2dvcFpUbGlnRGJuWXFXa05tb05TSUptNFJpVHdPOU16WWotVkFwNFptYXZiVXF6UFVNdU16eTQ1Yzk2UQ?oc=5",
+      "pubDate": "Sun, 15 Sep 2024 07:00:00 GMT",
+      "description": "La bandera Siera y su significado - diarioelunodetehuacan.com",
+      "source": "diarioelunodetehuacan.com",
+      "outlet": "El Uno",
+      "domain": "diarioelunodetehuacan.com",
+      "group": "local"
+    },
+    {
+      "title": "Fortalecen gobierno estatal y Engie red de gas natural en Huejotzingo -",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmlYWXpZdTNlVnNIZzVCS1BlSUZKLVI1LW1FYnRvQXZ1LXc3MXdWVHJvcFpxN0dNQ0ZYeWk5NEpjTTRESWlnUHFJRjAwNWc4Sjk3aXhBdFVNTk5FNGxkZHlobFFqbWlvRzRuSkN1dlo1MFJVeTgxVjBIZXVSclZTekhuUk92dWZlZnFCdmdtTnIxalRfSjJNOGNJT2lfX1czdlJ5UUx4aDlMNU5OcEp5dXg4bFpXQl82b0Fr?oc=5",
+      "pubDate": "Tue, 27 Aug 2024 07:00:00 GMT",
+      "description": "Fortalecen gobierno estatal y Engie red de gas natural en Huejotzingo - diarioelunodetehuacan.com",
+      "source": "diarioelunodetehuacan.com",
+      "outlet": "El Uno",
+      "domain": "diarioelunodetehuacan.com",
+      "group": "local"
+    },
+    {
+      "title": "Contacto",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kRGpCdEpjSlFHeHFlenFMNkhBdTNKa0R6Q0NsRF9lUzgxZWxtRjNxRkhUbzdCZFdnSUdubDA1aUZwcFFjQmNTa2ttVQ?oc=5",
+      "pubDate": "Thu, 04 Jan 2024 08:21:06 GMT",
+      "description": "Contacto 24horaspuebla.com",
+      "source": "24horaspuebla.com",
+      "outlet": "24 Horas Puebla",
+      "domain": "24horaspuebla.com",
+      "group": "estatal"
+    },
+    {
+      "title": "Asumirá presidencia de San José Miahuatlán, Rafael Ramos -",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVmljbGloNEk2bk8xNjd3MzVJZ1B5VkNTZXpvWm5mdklFem1Vd0VzZWd6QmZBMDJEZVhaaktpWmlzUElCMmJ2aVZvNXJTYWp1ODBYOENaQk5kM0ltLUI4cHl4UjhLOURjYUFYXy1taEVFRmNKblZoRXpmMG56bks2WktRc3V0U1BXYUpfN3hzNXU2U2ZwdDNxV1JXbU93THVjM2tad0ZYS0M?oc=5",
+      "pubDate": "Thu, 14 Oct 2021 07:00:00 GMT",
+      "description": "Asumirá presidencia de San José Miahuatlán, Rafael Ramos - diarioelunodetehuacan.com",
+      "source": "diarioelunodetehuacan.com",
+      "outlet": "El Uno",
+      "domain": "diarioelunodetehuacan.com",
+      "group": "local"
+    },
+    {
+      "title": "Primera Línea | Enterate de todo lo que pasa en Tehuacán y su región",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9RRHB5ak9XSmZWS3dVSzlrdTZZMDhPSG5LOFNZLVh5aHBZYnFzTkpyekZ2M0VONy1fZWJKTXZLbEgwZw?oc=5",
+      "pubDate": "Mon, 26 Apr 2021 09:33:35 GMT",
+      "description": "Primera Línea | Enterate de todo lo que pasa en Tehuacán y su región primeralinea.com.mx",
+      "source": "primeralinea.com.mx",
+      "outlet": "Primera Línea",
+      "domain": "primeralinea.com.mx",
+      "group": "local"
+    },
+    {
+      "title": "Primera Línea | Enterate de todo lo que pasa en Tehuacán y su región",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54cnVCY1JfVW05NVl6QWVhcTFmVnh5T2hkQzhRU2d2R3lLOFNWXzBVMFJYeGpZS0NPWFQ1UXd0cmQzdGhQTkI4?oc=5",
+      "pubDate": "Mon, 26 Apr 2021 09:33:35 GMT",
+      "description": "Primera Línea | Enterate de todo lo que pasa en Tehuacán y su región primeralinea.com.mx",
+      "source": "primeralinea.com.mx",
+      "outlet": "Primera Línea",
+      "domain": "primeralinea.com.mx",
+      "group": "local"
+    },
+    {
+      "title": "La importancia de llevar una vida saludable",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56R3p1VFkweHZ6MkJRclZmdlI0MlF0cnVBN2lvWHc5UlkzRzJPNUkwSXVLMW90c2RLazNMNG5OdlExdjZIR2JmZHZWbWEzcVJnS2VKcWxRVQ?oc=5",
+      "pubDate": "Sun, 03 Nov 2019 07:00:00 GMT",
+      "description": "La importancia de llevar una vida saludable primeralinea.com.mx",
+      "source": "primeralinea.com.mx",
+      "outlet": "Primera Línea",
+      "domain": "primeralinea.com.mx",
+      "group": "local"
+    },
+    {
+      "title": "Cinturón de Fuego, zona de sismos y volcanes -",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTF6VG5hWTJGMUVvX0QzMTlCQlVnYnFmNkdvZG5yZjNvbFJPanlQTDFKYWVad0N1QnZCS0NabDNTZUZldnNMeGhVR19MR3NCVW5VSzEtS2xUZUNCbnkxLUZxSzloZXN6VVpyMVJVYTh1NENaRzJ2OTBmZy16bjZXTmdnWTA5bDBvcURYZkJuVjhlSmVQQ2c?oc=5",
+      "pubDate": "Thu, 11 Apr 2019 07:00:00 GMT",
+      "description": "Cinturón de Fuego, zona de sismos y volcanes - diarioelunodetehuacan.com",
+      "source": "diarioelunodetehuacan.com",
+      "outlet": "El Uno",
+      "domain": "diarioelunodetehuacan.com",
+      "group": "local"
+    },
+    {
+      "title": "Autor: Redacción",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ldFRiWG9mZXFpTVFZOEdkLUdWT3k2eWhKN0lrYXcxbEZmeW1QcUJYOFBzWXk0YnpZS1JLV3pMZ1lkdkt4cUE3WVk5a3RuNnE2LTlKYzZTekNONmYx?oc=5",
+      "pubDate": "Mon, 31 Oct 2016 18:20:45 GMT",
+      "description": "Autor: Redacción noticiastehuacan.com",
+      "source": "noticiastehuacan.com",
+      "outlet": "Noticias Tehuacán",
+      "domain": "noticiastehuacan.com",
+      "group": "local"
+    },
+    {
+      "title": "Ayuntamiento de Tehuacán reduce deuda con Conagua y amplía cobertura de agua potable",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE0yZEphaU41dlNzaDVKamZETjJqOTRWTV9MQ3FLcmZoQTEwNHBPM3hJZWtGMVN6SlBBcm5LTUYtbFotRm8?oc=5",
+      "pubDate": "Thu, 27 Oct 2016 14:15:24 GMT",
+      "description": "Ayuntamiento de Tehuacán reduce deuda con Conagua y amplía cobertura de agua potable noticiastehuacan.com",
+      "source": "noticiastehuacan.com",
+      "outlet": "Noticias Tehuacán",
+      "domain": "noticiastehuacan.com",
+      "group": "local"
+    }
+  ]
 }
