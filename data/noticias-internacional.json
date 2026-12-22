@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:17:02.523Z",
+  "updatedAt": "2026-12-22T04:36:09.969Z",
   "sources": [
     {
       "name": "BBC Mundo",
@@ -22,8 +22,9 @@
     {
       "name": "Associated Press",
       "domain": "apnews.com",
-      "status": "ok",
-      "count": 6
+      "status": "error",
+      "error": "HTTP 429",
+      "count": 0
     },
     {
       "name": "The New York Times",
@@ -52,8 +53,9 @@
     {
       "name": "France 24",
       "domain": "france24.com/es",
-      "status": "ok",
-      "count": 6
+      "status": "error",
+      "error": "HTTP 429",
+      "count": 0
     },
     {
       "name": "Deutsche Welle",
@@ -63,6 +65,60 @@
     }
   ],
   "items": [
+    {
+      "title": "Irán ataca base militar en Kuwait para destruir sistemas antimisiles de EE.UU.",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ29WOUxVY1otU3Y4ZDJGOXlwbGM3YWs0Wm01OG9FTmNXOTBsN2M4NGJMNWNQakJNWFU1YjJ0Zzk2UHVYMjFqSUNmdTRzMmJBU094dWdwMkxKblpUVHppUEJUY1FrbWNBczczUDhhSXprSFZaOUpFcFYtc1lKZ3dtQUY1N3k4bmNTZDl4TmJjQWowcmdHZXRlanFULVVBN3o4b1JqVlBRVWfSAagBQVVfeXFMTkp6ZGxISGVBQ3JIT2NjUVBPZGxBYVdTMmhDQUQwNTRpNUJuMmh3b3VBNDVXN2F1bW1FeDdTU3dnbHZyQl9MTnZYdjBBem5rWHNVbDVrSHlYdUdmVnI4R3VEYVpLWW9CZlJtaEM2bnhaZkVhbDdfZ3pNeWlmUUowd29SMG9pbXJXQk8xR25qNlFWQkVNcjk3bHN0SUVicTNLYWZsaWdVWVNV?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 01:27:04 GMT",
+      "description": "Irán ataca base militar en Kuwait para destruir sistemas antimisiles de EE.UU. DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
+    },
+    {
+      "title": "Mapocho verde: la empresa Anglo American contamina con manganeso y otros metales el principal río de Santiago y genera una crisis ambiental (y política)",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wRXRLcWNDYzZMMWpsQ0xycV9STjJNT2JpZV9hb0h2RXNfdzI0NEp4Vm9vQlNOM1ZjaTd1WWlqbXM0bVMwN1JMTEQwOGRNNzlWUHFTVDJRcExDTDB50gFiQVVfeXFMT3oyaFJCTDVKNS0zVFcxc3NjbzdLRDVKSXJGVDM4VURHVmd5bl9pVnF4ZHo5SnFxQ3F3VmtlWUhDU0p5ck1qbnZWNlFIcmQzQUJrZ1ljc3ZDbDJWQWF0QmlaVGc?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 01:23:58 GMT",
+      "description": "Mapocho verde: la empresa Anglo American contamina con manganeso y otros metales el principal río de Santiago y genera una crisis ambiental (y política) BBC",
+      "source": "BBC",
+      "outlet": "BBC Mundo",
+      "domain": "bbc.com/mundo"
+    },
+    {
+      "title": "El excepcional mosaico milenario hallado en la escuela en la que Aristóteles enseñó a Alejandro Magno",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Zc2ZYUHVHVTJDY0tTM3ROMGNzNjVGaGdzQW5HMEFfX3VHdnJWU1ppeHhJa3YzWGdxSFBVS2RVT3RlUngtRFc4R0Q3aE9fUmxMSmVRVFpfNUxfeHpO0gFiQVVfeXFMTVBVemttcDBhMGMxaHFyVll0RWtnYW9Uak9HdWZUSzU4TS1Rb1RZdUo5Nkl1RGQ2ZGdLaTNqSV83ZzZIMUFSVzVPa3pDUlJJekpVTHQxdk1ZSGpydnFIZzdzcVE?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 20:51:27 GMT",
+      "description": "El excepcional mosaico milenario hallado en la escuela en la que Aristóteles enseñó a Alejandro Magno BBC",
+      "source": "BBC",
+      "outlet": "BBC Mundo",
+      "domain": "bbc.com/mundo"
+    },
+    {
+      "title": "Anglo American halts discharges from Los Bronces mine into Chile's San Francisco estuary",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQWNSaWlTNU1SZl9PeVdnME5JRExDYkpqSnhZWmhTNV9mb3VqZWdHUzJ0d3E5SVljZlN2QzJJRjh3RllHMXZYN1o0c3hjTm82QUc3OWx2NVlwV00tVzNXbkR6NEFFMDhkMEt0YU5RNE9WYURfam5Ba1FUVVcyT2x3U0xmbjNtSE5uLW81bllqLXpLalFDU2hMLU9tbWFsbktpbjJWVEk0THFlWUFtV2JQdmFFTmhTYzhJUVpuVlNfQWUtcDB3NktMOXBQQQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 19:56:13 GMT",
+      "description": "Anglo American halts discharges from Los Bronces mine into Chile's San Francisco estuary Reuters",
+      "source": "Reuters",
+      "outlet": "Reuters",
+      "domain": "reuters.com"
+    },
+    {
+      "title": "Colombia aprueba la polémica ley tributaria impulsada por Abelardo de la Espriella",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzB1ZVBsT0I4ano2VDh1UXFVMVZKZTRhNGQ4T3BmYjFQODZzWXpXOWlUeEpwUWJIM05fZGQwNk5yb0dHbVk2V2NQa1Jzb2pGNFdPNEJrdDB6ZTk1dmRZUWNLOEItVU9GQWZiM2UxNXZBS2gyZFVuaVdOUE1OS3VQOGFZZ1pXZlpnUDc1T29QcjlnclRzQXptQ0NTRFJ4RTg0Z0dkbWJCUFp5d9IBqgFBVV95cUxQN1B6SW92STFsZUpkMUJXUEFfM3lfUkRxcTRxTzlPSGdseGlOQTdxTG1UYzhZeldGVE1JcVE1M19xNmVBWlptNndjQkFPamN0WDZBTEtmOWVvUnBKRnR6Z3VWdk95b3Y1QnJaaDRmM202RXM1elBOMG1feUoxejA1TmNsQ0tMeExmU3ZLNjdudHdyUmNVelhVeC1zLUlxSU1rX2s4dUUwbDVFUQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 19:13:41 GMT",
+      "description": "Colombia aprueba la polémica ley tributaria impulsada por Abelardo de la Espriella DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
+    },
+    {
+      "title": "Lance Henriksen, conocido por sus papeles en ‘Alien 2’ y ‘Millennium’, muere a los 86 años",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0FWMm1CSTRocW82MFFtcWNpWktaNURHemhsbG1pc0Foa2xnakttZzZkazVkUGtxUDgwUHlxWFhEcDVFc3BfMm1fOWFOY1dsTV9mRlRNRkFNOHpZWWM4MTFrM0cwWndYY2NzWWhydVN4d25TNU1LWUU3eWo4S1BVU2ZFdE1ZT05CWldHbmRDSQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 18:23:48 GMT",
+      "description": "Lance Henriksen, conocido por sus papeles en ‘Alien 2’ y ‘Millennium’, muere a los 86 años The New York Times",
+      "source": "The New York Times",
+      "outlet": "The New York Times",
+      "domain": "nytimes.com"
+    },
     {
       "title": "Condenan a cadena perpetua al hombre que drogó a su esposa para que él y otros hombres abusaran sexualmente de ella en Reino Unido",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RVEtFYXJ1eFdubWJiVTdqMENFSWdlRDJuekpiVUNMbXF6NGVabktjV3YwLXZJcFhLOUJQWGhBYy1FT2kyeUpwV19fWmxHM1gzQlU3VHQ4cHNBMjN60gFiQVVfeXFMTkgzcEpvQzZjdXAtYmpXSGFzdFZYLXZpLVVHdnJhYXp3UWhLSEJieTJHWEFPdjVoNDVnX253V3RzaktsQXM5SkdnZjNjV3NPRHh0TTZCWmM5LV9kcnRsT2Q3YWc?oc=5",
@@ -91,6 +147,24 @@
       "domain": "cnnespanol.cnn.com"
     },
     {
+      "title": "La administración Trump enfrenta una demanda por cambiar el nombre del lago Ontario",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmpLdHFoT202cXlMSVlYa3FkUnFmek8tZTdIdENpMW1zRmJCdV9YakEyc2ZGZFBoSXhLN2xWd3lwSkRCM1oxbXhOT2sxUlgyb3JtWHBVVXRIZWJLWktHdEhuTXlnMW1LTVpnNEhtNWptX3pNUlpkbDE0M3lzcEU?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 17:41:00 GMT",
+      "description": "La administración Trump enfrenta una demanda por cambiar el nombre del lago Ontario CNN en Español",
+      "source": "CNN en Español",
+      "outlet": "CNN en Español",
+      "domain": "cnnespanol.cnn.com"
+    },
+    {
+      "title": "La apuesta de Donald Trump por el petróleo en Venezuela enfrenta dudas legales y políticas",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFVZMmJrWFYtZGdJSUF2SkRtaVdwN1BXbmhmRzg4RHZYUEdZUWg5cVZQNTBpY0oxN1hSSTBXLW1LWVBaUmR6SGFQaFp4bldJNWVlbTUtVkxOZUVNTVZlZVhSVko3M0thQ19fYkZJMXRZV2otUmtpVnA3Yks0TWlZaFRES0E3alpxdDVfMXRUbDBJZmI1S3Rr?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 17:19:00 GMT",
+      "description": "La apuesta de Donald Trump por el petróleo en Venezuela enfrenta dudas legales y políticas The New York Times",
+      "source": "The New York Times",
+      "outlet": "The New York Times",
+      "domain": "nytimes.com"
+    },
+    {
       "title": "Hospital de Nueva York despide a un médico que recetó medicamentos a decenas de pacientes embarazadas sin su consentimiento",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXRkdHB1cWdsbmZadUNaMWhzQTc1XzQxdTZtc3VsOEZYZ2ltQk9kcVpEUHhCdnVxa2ozNS1RUTgzZ1NZbU1QaXZ3T3M3elZLcUJkLXRxakxLc1dVRlZXQndteDNfZTVXYW9xT0xTUXZFZ05hYjNmWlJJU0lxOWZmZDNOSW9IRWJlSlVpOUUyd1lRM29jTVFJ?oc=5",
       "pubDate": "Mon, 21 Dec 2026 16:59:00 GMT",
@@ -109,31 +183,31 @@
       "domain": "bbc.com/mundo"
     },
     {
-      "title": "¿Recuerdas la película de \"Dune\" que fracasó en taquilla?",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTFltQzRNUTFwQ3pCdGdKMTg3bm8yeF9IYTRsQ3lJcXhmWjVpZEFLRlpxM1ZEY2o0NW5SS2xvaktHYjFTbXVZaEFvMVJCRnJZektYUnFiYkVWWDdlUXA2RnlTNXVaYmdXNVZOYVVxeGpoa2FqWmFZZ0RRdzIzY1RKbE5rZTFUZTN0b2V3T0ljWFRDNkk?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 15:33:00 GMT",
-      "description": "¿Recuerdas la película de \"Dune\" que fracasó en taquilla? CNN en Español",
+      "title": "Serbia pide ayuda internacional para investigar una explosión mortal ante sospechas de sabotaje ruso",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWZfYUFEMFB0LTQwYW1Fc3EtWmFMMVVmVVVfX1pHWXVlRzg0di1VVG5nVEhSRm5jY1NibUhmdmhuRXpBNm51TDBNWWI4RDRWLWRCVlB1bVpwWUV1RjZnaGNHRHJodlAxZVk1Rl9uNXJCQi01ZmN1QzhBeGl5bnJqWVVEd1lja1p5bGFqVDdnOTJkRWdTN0pBdmlDSmV1RFNSMHRlNUFRamZtd9IBqgFBVV95cUxQbTQtY2ZBT3U5T0c2aXpvMzZPNk9PNlFoVXNhUGRMWFJwWlB0Tk5CeVlFUTRhTXRIVHRTY2hjUHlNckRqYnpieTdoRGhTSlc1MElNazlCaWFOcHc0SFhvOGpGSEU3MXBxUGU5amdES0lWQkhaYXdrbDU5TVFqZHlmS2daQ3IyNW56MzZtNGNKWmdZNWRITXNFMEJPSEF2a25GRkhIUkg3THVzQQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 16:34:17 GMT",
+      "description": "Serbia pide ayuda internacional para investigar una explosión mortal ante sospechas de sabotaje ruso DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
+    },
+    {
+      "title": "Sheinbaum pide \"que no haya intervención militar en Cuba\" en medio de la creciente presión de EE.UU.",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSnZiREZ5ajBlNGxma3VwNzhlUENLY1V5SGJpM3pDU21XLWJzdlNtSkJMV1EzV2JmeDBIbjBQUFAtZVBtZE44d09mMm1qYVlLY2RjMmQ4emlYUXVGRDE2M1B6ZXdaWU1rTFVRSlpsYTVvMFZJeFk0OEZPMHVvbmV3TFdXak1ZVXJGWDlHUHF3?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 16:16:00 GMT",
+      "description": "Sheinbaum pide \"que no haya intervención militar en Cuba\" en medio de la creciente presión de EE.UU. CNN en Español",
       "source": "CNN en Español",
       "outlet": "CNN en Español",
       "domain": "cnnespanol.cnn.com"
     },
     {
-      "title": "Ocho jóvenes de entre 18 y 23 años mueren en un ataque armado en una aldea de Risaralda, Colombia",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSG1IbHJ0NklxNnhtQms1MlNnUW1vTmFkdk43VzJGWGs5Y3IwSldKYXBtMmhXRmV1YVRsSElkMHpOSEhWNHpQTXY1Ty1JMjRhOTREVDV4dGhJSmxiZnRoTHVySWtpNy1CZkFnY2JWYTZKZTh3Rmc3MnFnTHVWVWlSQ1RvNFJ5X1FEcXVRWWUzTF9iblVHX2fSAZYBQVVfeXFMTkVxRDBOa21VNmJCdHoyay1XMXdXVTFfN05RTHdvalFxZkNYeE9pcUZ5S0N4VXlwWGd2X0RSVDl0U2dkX0ttN2gyNGt5M3UtS3plYm5CcTBiakN0eHpLOGJSMzRZUXlhNWNDNDBUWlh0RkZqMHlXaVQ2VXdHYXYzZ0RaNzhpNjAyNTZpMTUxNl9VcFVGZFRR?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 14:36:07 GMT",
-      "description": "Ocho jóvenes de entre 18 y 23 años mueren en un ataque armado en una aldea de Risaralda, Colombia DW.com",
-      "source": "DW.com",
-      "outlet": "Deutsche Welle",
-      "domain": "dw.com/es"
-    },
-    {
-      "title": "Serbia pide ayuda internacional para investigar una explosión mortal ante sospechas de sabotaje ruso",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWZfYUFEMFB0LTQwYW1Fc3EtWmFMMVVmVVVfX1pHWXVlRzg0di1VVG5nVEhSRm5jY1NibUhmdmhuRXpBNm51TDBNWWI4RDRWLWRCVlB1bVpwWUV1RjZnaGNHRHJodlAxZVk1Rl9uNXJCQi01ZmN1QzhBeGl5bnJqWVVEd1lja1p5bGFqVDdnOTJkRWdTN0pBdmlDSmV1RFNSMHRlNUFRamZtd9IBqgFBVV95cUxQbTQtY2ZBT3U5T0c2aXpvMzZPNk9PNlFoVXNhUGRMWFJwWlB0Tk5CeVlFUTRhTXRIVHRTY2hjUHlNckRqYnpieTdoRGhTSlc1MElNazlCaWFOcHc0SFhvOGpGSEU3MXBxUGU5amdES0lWQkhaYXdrbDU5TVFqZHlmS2daQ3IyNW56MzZtNGNKWmdZNWRITXNFMEJPSEF2a25GRkhIUkg3THVzQQ?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 14:33:34 GMT",
-      "description": "Serbia pide ayuda internacional para investigar una explosión mortal ante sospechas de sabotaje ruso DW.com",
-      "source": "DW.com",
-      "outlet": "Deutsche Welle",
-      "domain": "dw.com/es"
+      "title": "Así son las felicitaciones de Navidad de las realezas: del primer ‘christmas’ de los duques de Sussex tras su regreso a Inglaterra al de los burros de doña Sofía",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOcUdPNWRnRkRSdEhOSFhtVFRid0FMam1oeGdONFZIZmdZWG9WbU1HbWRKNjhsNjZldW9ySHFsUkJ2NmFKQnh4VWF2Wk9CT0ZGdkZHSk56MjVaa3dLSjlSUmg2MlBXMGFneDdxN1hiUG13b3E5M1lfbVRjTnlNWVpvZ0xMWjdZTDRKU0d2YTRQLW15OWJmVzZFSGdEMGU2VHNsQkdsZmpQMW9VaFJmTjdoX0xyUHptbFpEWGR1dTZqQmFSVmxfQ1kyYnpzS0ZCQ0x3eXJHOHlyMHRnR3l0dTh3dFY4SGtUa3A0NlRUOUxvX2dPYmZ0WjFpcGlNcUVwdWNpSnY2S3FSSVNWS3k1Y1lyVHg5NTNROWhlcDRHTUUzcVNZRE5EZlE?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 15:10:34 GMT",
+      "description": "Así son las felicitaciones de Navidad de las realezas: del primer ‘christmas’ de los duques de Sussex tras su regreso a Inglaterra al de los burros de doña Sofía EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
     },
     {
       "title": "Los bancos \"corren contra reloj\" para proteger tu dinero de los ciberataques impulsados por la inteligencia artificial",
@@ -145,15 +219,6 @@
       "domain": "cnnespanol.cnn.com"
     },
     {
-      "title": "En directo: Macron celebra su última Navidad como presidente con las tropas francesas en el Líbano",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMS1GcllUME1vZDhIRWtOTjRoaTlueG5VMGZ5ekpNMnVRN2d1N293UFhrdVYxYjBCVVRieUNXd1AtWmVGdGJKOTVWZjFna0xTQmE5NTN3dkNiUWFtejAtNGpsajVxekM0ajZ1Wnd0NUFSbEVXMXVIZmtHc1ZvZHR3MTU1ZEs3T0xKc1hPVEs1OTBOLTMtVm1GSE9IWktJRWItXzZURkdYS1NSaHEzbXQ5RGtxMUhfV2JHTHNpbnJLQXVhNWZMTFdDS3ZkM1ItdzhmQzh6UzVJS3luaEtuZE9TMDlmM2Ztb3AzMzl0NWwxWFZyZHc3WndV?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 13:53:21 GMT",
-      "description": "En directo: Macron celebra su última Navidad como presidente con las tropas francesas en el Líbano France 24",
-      "source": "France 24",
-      "outlet": "France 24",
-      "domain": "france24.com/es"
-    },
-    {
       "title": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
       "pubDate": "Mon, 21 Dec 2026 13:31:53 GMT",
@@ -161,15 +226,6 @@
       "source": "Reuters",
       "outlet": "Reuters",
       "domain": "reuters.com"
-    },
-    {
-      "title": "Construyeron un imperio de fianzas para migrantes valorado en US$200 millones y ahora enfrentan graves acusaciones de abuso sexual",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaMExCYTdMbHZOanBMRXFHbzJzVmpmZ09UakJYUUhTUHAtekdiZ1pmSTAwck1kbTg3VGxsZktWalJPNEx5a01Ra2g1S2x5ckVjdDMxY2ZOZ3Z3UlZh0gFiQVVfeXFMUEVlZWpocWhZeFl6MVZLTEI4T0VHM0JZVzFrV0I5ZnBYUHFMVG1DQkR5MHdSUEdSeW9qSEZVRUMxcS0wN09UdEtaaDlrUld1eF80WlVrSDlzNndPaDhsaXhpNGc?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 13:11:22 GMT",
-      "description": "Construyeron un imperio de fianzas para migrantes valorado en US$200 millones y ahora enfrentan graves acusaciones de abuso sexual BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
     },
     {
       "title": "14 de las mejores imágenes de 2026",
@@ -190,22 +246,13 @@
       "domain": "cnnespanol.cnn.com"
     },
     {
-      "title": "Afrikáneres sudafricanos refugiados en Estados Unidos: entre la esperanza y el arrepentimiento",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDNnbHZQYV9NZ3M2NGpkaHhHSTA0RWY1c1hMTTZ0VjlOMy1SVHVQc01QTXdHdWpmSzIwNEZhSzdtY1l6M19maEZ4ZWFpWmJaa0xfN0dscV9XODd0SHh4czV6UE9xRWJiYUFlblBTZm9lazFEMFMtbkhZQzVsWDNIcDNjUkxTODRNd2VKMXJveWJmdEw3YmIw0gGXAUFVX3lxTE5EM3I5N1dkNm9YSHRpdnpCVWRmb09waXUzdG5DcU45UHFJSHlFVDFLOS1rU3lhdWVFdTNiX1dIOFV3TmM2eUliOGtZX0lsdVdKcU5xRUdhRWIyRDNYS2RFRm9zM0dTMlk1eTdENU5QRlNCSmJwb2NfUWo5SmtlMnR5bk1xVmh5S01iampqVzYwVEd4QmM1ZHc?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 11:48:25 GMT",
-      "description": "Afrikáneres sudafricanos refugiados en Estados Unidos: entre la esperanza y el arrepentimiento DW.com",
-      "source": "DW.com",
-      "outlet": "Deutsche Welle",
-      "domain": "dw.com/es"
-    },
-    {
-      "title": "La familia que usa el mismo árbol Navidad desde hace 116 años",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtcjQzMkZzQ2h1M09BREpQZGo1aktSQTNYMkJGenBmM2c2ZE9hSWhYSldiYVpDUkd2VHFHdHVfNGtBMzg4eW96cmxIeGZYRjE4WGc5d3ZSMkRVYTZV0gFiQVVfeXFMUF9hZ3FoVFo5MmlmQWdaZ3FJZmVINWx6cFFIQjNmRVp5VFUyRDRjckZ2LUtiY2hINV9MTUdZWnBMY2hwVWp6dlNNY05YM3dKdjdJVWlXOTJSYzVXdUF4Z0FvTmc?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 11:26:21 GMT",
-      "description": "La familia que usa el mismo árbol Navidad desde hace 116 años BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
+      "title": "Anglo American wins appeal ruling in Zambia lead poisoning lawsuit",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFh0S3dGR2hTaW93dS16ZWFzQ2ZFSmJnMVRJMjRPRUEwSHVKWXFJZ0NRMUx6eHdEYkJ6bEdsdVZhZXliMFlHdF9vWXJySDQzbDNwSDlsc2J3ckY0SDNtLXhwbXk3V1JVWWFYY0sycWFRcUpIdWZJN205Zmh2VFpiZWV1Rk5oZmNVOTBTSHlEYklaZjllYkZOUkJwc3ZON2trUVlVZnl0TnhIOGlwRkNhRUlB?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 12:25:09 GMT",
+      "description": "Anglo American wins appeal ruling in Zambia lead poisoning lawsuit Reuters",
+      "source": "Reuters",
+      "outlet": "Reuters",
+      "domain": "reuters.com"
     },
     {
       "title": "Oil producers in Venezuela face mammoth 2027 task of repairing infrastructure to boost output",
@@ -217,19 +264,10 @@
       "domain": "reuters.com"
     },
     {
-      "title": "El FBI se apura a tachar información de un gran volumen de documentos antes de enviarlos al Congreso",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSFJVMTM4ZmdDWFo1bHhwMXJUQ1FJUUt1dFFVUGRHODFfMUJZVTlET1RtT0hiN1J1cktQa2VXQVlPVm9zOGdfbFFPZVNKanlTUTVkakxfTF9hUmVHOHlLNGVRdklqQTVqdTNfZUUyZlN2NXhIUWVHM0RacWNKZHhxdnZVSzJ2clN6cjFJ?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 11:02:00 GMT",
-      "description": "El FBI se apura a tachar información de un gran volumen de documentos antes de enviarlos al Congreso CNN en Español",
-      "source": "CNN en Español",
-      "outlet": "CNN en Español",
-      "domain": "cnnespanol.cnn.com"
-    },
-    {
-      "title": "Muere a los 86 años el actor Lance Henriksen, Bishop en la saga ‘Alien’",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRkpZeTNVMjd5T2lzcHJfY2trR3FGRV9XaGJFRVdZbEh5c1FHM2lNdHJuRTRwMVJCcWVfN0hiTDR1alotU2ZmcEFMR2dERFVneXFoSUxwaGYzWkRaS0psc085OEpmT2R1UWNMY2lpSzJvU011X1lLSUZWajNSTFMwNmZva1hoWm9yYW5RSUNTNnRtMFFuOVFHUEdPOUtzSWVQWEMzTmQyQ3FmRlhzU3Jj0gHDAUFVX3lxTFA2NGM5Vm1JTFNXTmVBT1lDeHl1dEs4dmtZVUpfMF9ZM3hSMTNaMF9kRlZ3Vkg2OGxMUWhIeThrZVNKVjVFNVQya2NYdElSTjBzVldWUFh4QWowT0RKX3pzZTRQaUxBYTVvVjlTQ1ItTDRlMUFUWDBXR09tLUxxek9fdzNmSklyYTZnUU9WQzNZY1dIZGJjemFBYXJNZUpwdW8yNXlWaVVIeV9vdTJnOWJZTFdENUdZYUFRcFM0NVFCYXRhWQ?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 09:15:37 GMT",
-      "description": "Muere a los 86 años el actor Lance Henriksen, Bishop en la saga ‘Alien’ EL PAÍS",
+      "title": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRVlsR3RadWpudG5FamNSeWoyYk1TVXVCaXhpSlE4dUxBSGdoN1pieEdHT0dLZThmWnBnTndJalk4cnhsYnpTcXpueTNGWHhmQ3NvT3huZHdzanl0Q0EtTVJTTUdud1hOTFZsbDAycGQycTB2TThwRkVSUGdrS1ptdk95WUtwVllvcEdIWU5saWtRN2xFS1liSWNTRG5MSHFNWVVhNnhtbldZb05USnBkVG8xU3E1d3htejI4OWc4V0JuUXA4UzQzdWw5U2tEUU1COVBuMlBGTTRnS0YwSVJqekFqaGYyUF9BT2g4Ny0tZGlFQjA4WlBNNVVwSGhoM2lmcVVKSEd1a1FMTE03NHfSAaICQVVfeXFMT2hzNXkwcF9COVRkdVg2YkhtdTNWdUhFY3RVdUNGRWVQcGNNZ0NOYllTMWxTSWJIT1l2a0gxb1ZkM2xPQXlLOG5GWDB1cWxxQ0RORm1iWnJVWmRBSmd5S3BPZjA3alQ2ZmhCSjlYdjZlb0V1cUtGemNQWDR6ampKaUtoaktpZXFGNXZsUXluei1DaW9pZ21QbjJOckdVR0k0aTlSTF8ydVZ5dXN5QzNidmVKY0FnVjJyb1Q0OUFoQm9TYkoyWXhTdnhWV3dsaXI1YWg5akw2b29NejM2R2xjQmE0R3NJVzNYMC13MW1EWDE3aFd0MHhOdWdJS01FcHFIODFfd1lZcng4cjZ3QmJVQVJ0ZlZkc1VHSktpSFByV0lESWc?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 10:47:30 GMT",
+      "description": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía EL PAÍS",
       "source": "EL PAÍS",
       "outlet": "El País",
       "domain": "elpais.com"
@@ -246,7 +284,7 @@
     {
       "title": "OpenAI suspende experimento después de que agentes intentaran simular boda virtual",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0ZVb3IwY3dSNThiSnk1dkJRR010WXdJWlZiR3RVZ1lONkpwN3RNUERpdzR2d2VhZHYwUXR2dWFXWTNfTjVZOFVVYTdIUFJZVFBVU2huVGZLMVRJbzdwUjhjbFlIeWNHVThSZm9TZ3kwM2RmVmttVzZOTzYwWU9LcHdDemxuQUJwRjd1VnVCcm96am9Gd095X0lpSFBMdWpOMWfSAaIBQVVfeXFMTWtVYVJuR1lLWjVVeEVhei0wR2YxYXlUYzktNW12QWZDa0xGYkhxNk91S0YtbEFGX2tncUo4Mk5SbnF3WHVZU1QyZVJyRWhDaFpzckh5NzM5bjE1YUxLUGlNbVNYWGdFVC14eTlEMzJwNnpZazRPcFh3MHFONWtyY1dQeVY2dzNiemtiV3d5X1RDeDhYY3lNaTBJeEtUa2N3Zk1R?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 05:46:41 GMT",
+      "pubDate": "Mon, 21 Dec 2026 06:20:05 GMT",
       "description": "OpenAI suspende experimento después de que agentes intentaran simular boda virtual DW.com",
       "source": "DW.com",
       "outlet": "Deutsche Welle",
@@ -260,24 +298,6 @@
       "source": "EL PAÍS",
       "outlet": "El País",
       "domain": "elpais.com"
-    },
-    {
-      "title": "Se eleva a 85 la cifra de víctimas de las lluvias e inundaciones causadas por El Niño en Ecuador",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNWFOMzdsQ09RM0pueFBaMXBTOXhxdC1jcWV0c2NrMzhVWml4TGRVVnlGbFRSUGdaVnRiMFB5ZWZrOWM2ZXBWMXBOV3NtWi1IblpVdVpFTGZnU3RMd290SjRDbjdoZVd2Wklfa3VyVVZiM28yNVJpaTRrV3hER21JN3dlbEFVbXVYaXAtdXFDWXRwYkJGcXhpNERfYzNmTnJrbW9UcjJfdXLSAagBQVVfeXFMTnhOdmpoTlRiQWFoNFNoeDRaVjM2X0txRHFXa3VjTWJlTnNIcUJ0aUdoajA4VlZ2RmJjUXAtYVhtdktKdnUyLTRoN1RqMjd5cUNPZkxrZ2VWZjFDUzVaUkdfTXNzUE8tRGxGYk82MWpSZlZ0U2V1S0g3RUNsdld2dDFzVGlETEp5eEJRQm9VY1AwSFROZjhwbWwtaXlQYl93dGVQR0F6VmRV?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 02:47:03 GMT",
-      "description": "Se eleva a 85 la cifra de víctimas de las lluvias e inundaciones causadas por El Niño en Ecuador DW.com",
-      "source": "DW.com",
-      "outlet": "Deutsche Welle",
-      "domain": "dw.com/es"
-    },
-    {
-      "title": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU.",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTm5aVXFPMFJDMDBqSW1jeFV4RW1kck9qRDBlb2twRU5ZWlZtOVNNcVpTTHdhOXpJVXZJMk56VGFoUDQ1X2I2Vjh4TzNwR2hqQkt4UWhKQWNhRndXdlFDUktKc2JOR0tuR3pvQWtnVE16c3dFVloydmlUVmdxQ0UwcGtsNFdSRHlrc2piMjcxYnkya2dIZTV1Mk5pOG1Ya2V6cXZwekJVblF3MVpOM0RGczVUUDVvZU1jUUZoMGZvVFFZeldBcjFzNDhvU0I4MTE5SF8yWlZGZFNmWi1KQm8zQ2l0ZUF5b19kaXBnVUx0LWoyNnR4X3BCbnk2bXQ?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 22:56:19 GMT",
-      "description": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU. France 24",
-      "source": "France 24",
-      "outlet": "France 24",
-      "domain": "france24.com/es"
     },
     {
       "title": "Muere Juan Molina Sebastián, periodista en prácticas de EL PAÍS, a los 27 años en un accidente de montaña",
@@ -298,13 +318,13 @@
       "domain": "elpais.com"
     },
     {
-      "title": "La apuesta de Donald Trump por el petróleo en Venezuela enfrenta dudas legales y políticas",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFVZMmJrWFYtZGdJSUF2SkRtaVdwN1BXbmhmRzg4RHZYUEdZUWg5cVZQNTBpY0oxN1hSSTBXLW1LWVBaUmR6SGFQaFp4bldJNWVlbTUtVkxOZUVNTVZlZVhSVko3M0thQ19fYkZJMXRZV2otUmtpVnA3Yks0TWlZaFRES0E3alpxdDVfMXRUbDBJZmI1S3Rr?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 15:18:09 GMT",
-      "description": "La apuesta de Donald Trump por el petróleo en Venezuela enfrenta dudas legales y políticas The New York Times",
-      "source": "The New York Times",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com"
+      "title": "Afrikáneres sudafricanos refugiados en Estados Unidos: entre la esperanza y el arrepentimiento",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDNnbHZQYV9NZ3M2NGpkaHhHSTA0RWY1c1hMTTZ0VjlOMy1SVHVQc01QTXdHdWpmSzIwNEZhSzdtY1l6M19maEZ4ZWFpWmJaa0xfN0dscV9XODd0SHh4czV6UE9xRWJiYUFlblBTZm9lazFEMFMtbkhZQzVsWDNIcDNjUkxTODRNd2VKMXJveWJmdEw3YmIw0gGXAUFVX3lxTE5EM3I5N1dkNm9YSHRpdnpCVWRmb09waXUzdG5DcU45UHFJSHlFVDFLOS1rU3lhdWVFdTNiX1dIOFV3TmM2eUliOGtZX0lsdVdKcU5xRUdhRWIyRDNYS2RFRm9zM0dTMlk1eTdENU5QRlNCSmJwb2NfUWo5SmtlMnR5bk1xVmh5S01iampqVzYwVEd4QmM1ZHc?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 15:55:19 GMT",
+      "description": "Afrikáneres sudafricanos refugiados en Estados Unidos: entre la esperanza y el arrepentimiento DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
     },
     {
       "title": "Esta chica ganó 120 millones de dólares en OnlyFans. ¿La IA le quitará su trabajo?",
@@ -325,15 +345,6 @@
       "domain": "elpais.com"
     },
     {
-      "title": "Anatomía del gran agobio: el ‘no me da la vida’ que nos consume día a día",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLUlWR1JmWUpYNGpYX1pUOHIwd28tcHNuMEYxYmtKVGZUdmEtYkk4bzNtek1Vemg2SzZvekJEekI1R2s1UUFEa2Y2MzRZeloyc2pfS2hWNWxaU3U4NXQ0aV9lbXBWN2o3VWxZVWthZzZ6eVhlODdBZnBqTm5Bc0N4eGtQS1VfQzhTbU9HRHVheElZd0prWi1lNFNJNFZkVGpEVWQzcUxKRHpJMDJIY0NISzdoMzdoaERtY0Noczl3OHA?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 04:30:01 GMT",
-      "description": "Anatomía del gran agobio: el ‘no me da la vida’ que nos consume día a día EL PAÍS",
-      "source": "EL PAÍS",
-      "outlet": "El País",
-      "domain": "elpais.com"
-    },
-    {
       "title": "Presidente de Cuba promete \"el infierno en la tierra\" ante eventual agresión de EE.UU.",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSnNWOXZhSFFHdDZMS3VUN29VMVZSUWE0T0wwZkRURnluRTRqODNvNWxQenhNUVZReWxZTkxoNXRfb0ZweG5xWVZCdGdRTVB3THljUzhGOHBjUjUybF9tdnNBSTM2a29wV2RPQzhKQ2VCR1lyM01neHpjYjctVHB3eTRfVjlwUjAzeVZ2ckdzaGhDV2EyelBCRGFmRDFvTUxxd3FCbTlGYzdka0RyeWfSAa4BQVVfeXFMTVp4TC01OVZUOUE0TzNKalhJNjRtU2lMSjA0bW55MkUtS2dyUG02S1NUb05qY3VuUG5pX3NZeUJQMkd6NHdoMmY3NThBOWozOV9MRVZ1dV96RHF1aWFXa2lDWFc5U3cxVFNkNFRJMWxhNDNjbHZQLWdhbElVS2pMNkNiTjdVd3hUVHBtSGptUUV5LTl1cV9BencxNlhQekZZQXh3QXlHb0dlZUpHbkNR?oc=5",
       "pubDate": "Sun, 20 Dec 2026 03:40:27 GMT",
@@ -341,78 +352,6 @@
       "source": "DW.com",
       "outlet": "Deutsche Welle",
       "domain": "dw.com/es"
-    },
-    {
-      "title": "El Niño deja casi un centenar de muertos y miles de damnificados en Ecuador y Paraguay",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbGR5cjlyNDVKLVFQLUVtZEJGLXl2R0JIT0Z3WnUxNGE2d1M4Q3QtU1M5b0VWblRmY0RZX2Z1ODBUM1JhaUphZkN3R3dHOWNBNEhxX1RtMC1GZlFhV2QxWExtU3VmUjBpdDZQLTFfcTlfbnhtRGd5bFJubkd5eF9NanRia3k1VWVlRVctVzJhUkhhaWZ1QzFWaEFzaEx1TWlicVZCSFEtWXdWYWYwNml5TFRRZHhGdnYwZ0szYjVaZnZDZE9xbngwODFHd2xId296ZjRoZWo5QVdQYjMyU3dBOUln?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 23:02:00 GMT",
-      "description": "El Niño deja casi un centenar de muertos y miles de damnificados en Ecuador y Paraguay France 24",
-      "source": "France 24",
-      "outlet": "France 24",
-      "domain": "france24.com/es"
-    },
-    {
-      "title": "Lluvias por El Niño dejan 74 muertos en Ecuador; en Perú rescatistas buscan a desaparecidos por alud",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTGN2b2I4M2Z1U1ltaUotc04zeWFHNTBNaUxZQmNRdXJWNmhuSnBhcWVncFV4dVNfZEF2aXQtMDJkMk1hMXlNRUpGT3FSLXM5ZlE2UV80aU9GOEEyMVRXT3ZwRXJHTGJjVE5ZZkRINFVZTGs4R3VrY3F0MXRBbjNzRGFIel92UDJiYll5aXY5TTFJdXFYVnRleXlfVmROLURtUlE?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 20:40:00 GMT",
-      "description": "Lluvias por El Niño dejan 74 muertos en Ecuador; en Perú rescatistas buscan a desaparecidos por alud AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
-    },
-    {
-      "title": "Francia afronta una nueva jornada de protestas, entre temores por los desmanes del 17 de octubre",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNGxQbnN5cEdXMnl5eWhNQndWNkpfZ21pelBnMUxKRXJTSEs2R1R1bm8yRTdoVWdfX25LWkZEY2dWZVg4RGRSSUJXZ1NncmlwaDZjVEI1NHBpSkNrRW92eWVqa2VVZUdQOVhjalN5dUMwUmVJSnh4V1NUYzYxVlJXc1hQWGpFZDNXWDUtcmk2S0hZdFRRcy1CWV9YWVJ2Wkp6dkhPZXhSWURxX3hZY3ByVTYwb0VLTERiUWNMel9QMkFaN0dXRUdXVUw4cWtUZ01ZNGREVlU1VQ?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 15:59:47 GMT",
-      "description": "Francia afronta una nueva jornada de protestas, entre temores por los desmanes del 17 de octubre France 24",
-      "source": "France 24",
-      "outlet": "France 24",
-      "domain": "france24.com/es"
-    },
-    {
-      "title": "De qué sirve quejarse cuando tienes un problema",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQXzJWWTE3a0wwM29zOUU4aFZPOTM5aldCZmxmLWlVZDZlRjdWb0liOE5qMkJyempRajNrOFdBQjZjQlBfdWhWcHgzVUVqNFViRzNFV3JnT202Z19sU0FJTWJXSXFaTHNuWUtvWXE3TG9NaUNGVEotaEpyWFdqcnVQUTBodDg1QVIzR2pvdzhxeFZxSW5Y?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 10:02:00 GMT",
-      "description": "De qué sirve quejarse cuando tienes un problema The New York Times",
-      "source": "The New York Times",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com"
-    },
-    {
-      "title": "Trump dice que se reunirá con Kim en 2027 y amenaza con retirar soldados de EEUU de Corea del Sur",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdG83bzZOdzNHc3kwN0VDUzlENFhqMXJTdzAyNW1rcXduLUd5Rjg2cXFreGFrRWtjQTBFaEVVRlpzY2ZRZzlTNl8wZGNGSERpeFBpMVhKZXhKTmhsbm9CZng5NVVnbXJfeDBCTGFTUGM0LWFyaThiSld0cDFzMEhkVk9Gdl8zT21tN2Vj?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 03:48:00 GMT",
-      "description": "Trump dice que se reunirá con Kim en 2027 y amenaza con retirar soldados de EEUU de Corea del Sur AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
-    },
-    {
-      "title": "El caso Mangione: un asesinato que sacudió a EE. UU. y destapó la ira contra las aseguradoras de salud",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQ1h2a1pWam9QamFtZ0tqSUtySFpyS0hNQUJXa2t2MVJmSmtVMElkS2lOemdvanFoWDZ2WmRwNzNJaE8tVENJM3V0STZyRDYtbnFUSms5UDk5VGNXVHNPa1hBLXNrM04wSDhWUm5uMll4MVc3ZUpjaFlDOFMwUFBHTVdZMk0yZlN3TnQ2MjREdVhzMGttYlh6MWh6WHJJT0t2S1Z5UlB2cnQ5MUtFS3ZaU0h6VVRmQ1ZLNlZoWkJTWXI1bVJfQjdkR3N4UjNzc3lGRGI1R1FjYnRTUjBJUDlCWG9odTd0RVQtNDhPWGViX2JtQk1KNUI1M0tR?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 00:45:54 GMT",
-      "description": "El caso Mangione: un asesinato que sacudió a EE. UU. y destapó la ira contra las aseguradoras de salud France 24",
-      "source": "France 24",
-      "outlet": "France 24",
-      "domain": "france24.com/es"
-    },
-    {
-      "title": "La ONU sin sucesor: ¿qué pasará tras la inminente salida de Guterres?",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWjVfeS1zT01LblNmVEFVRE5aWGVRMFlPZGs3Q1FNcDJZRExkbHRNazVtVVFkX0dVeGhfakhTSkpad0FKQkJYQWVVY3B0T0JicFBRTmQ5endacGFVSFdRT2ZWS1Y3TzZkTXpMeWlRaVA3WFhmSUlqRXA4UGNndUlRWGlFSWNhQmFmeHBCeVZpaEdyVWZfeVhpVFdZX0ktLVpWT2d6cGtYdjh5dTBwZmJyVVdvQ3lNRXJiNm5IU2w1bm1teG5FemJSNXNHUU9qQQ?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 23:07:00 GMT",
-      "description": "La ONU sin sucesor: ¿qué pasará tras la inminente salida de Guterres? France 24",
-      "source": "France 24",
-      "outlet": "France 24",
-      "domain": "france24.com/es"
-    },
-    {
-      "title": "Ucrania vuelve a atacar el puente de Kerch en Crimea; Zelenskyy insta a un alto el fuego prolongado",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMlp4b3lxQ2FLZE9YYzZWakhfaWxPSG83Y0UzWDBSZUh2dUdndFVRcjhsMVpKZF8tRTBiR19FVmtZcF9idHl6SWE4dTM3c1lySm9NV2pZTmx6UXdLR0FPclczaWxOX1Roa3hqb3dxb2FYcUJsSVpGX2VvYmxDU003M1VCN1p6Y2IwalFxemM4dnNjMzZjbERROWdSelh1amhHN0E?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 19:15:00 GMT",
-      "description": "Ucrania vuelve a atacar el puente de Kerch en Crimea; Zelenskyy insta a un alto el fuego prolongado AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
     },
     {
       "title": "Spanish judge drops Betancourt investigation for now over missing US testimony",
@@ -424,15 +363,6 @@
       "domain": "reuters.com"
     },
     {
-      "title": "Minoristas de EEUU retiran juguetes con IA tras pruebas que revelaron conversaciones comprometidas",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdF9UOFEtWVdBQUhpeWZkLUVtWER3bm5XeE1IZ1dFTWx6cXFfZGtfQW14TzJWRjVoQ2h5cEtYQlUxNlNpRnktTDkzdWJqSUd2SHFibHVHek1xWE5XYmpEYXA3UnhBMWlqOFhsQTRoUDBZX1ZyMmdGcFhjdmNqOUlHY01kOWVBbWFNY2dfa1NVa0steXkxWmVObElMMGt4dWhadGV2TWtnRmgzQUlhYTBfRzhLVE5SWjQ?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 07:40:00 GMT",
-      "description": "Minoristas de EEUU retiran juguetes con IA tras pruebas que revelaron conversaciones comprometidas AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
-    },
-    {
       "title": "Funcionarios del régimen de Maduro son acusados de crímenes de lesa humanidad",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTk8zZFdteV9BTjBHSzVjcnNMM0FSbnllbUNHaVdibzJ4eEhOY3hFcHpKbVVWWDZhZ0tneHV2dGJQZHlnbjBGMy1FakZnaEZSSU9tN1p1OHUwX3paVXN2TmFQbUpSNVpDZm16dTdONHpfalFYb2p2STFzRnNLOUdmQmVwSUhuYnN0b1J3aXFqTlppMzB0bTJsaWFGZ3c?oc=5",
       "pubDate": "Thu, 17 Dec 2026 19:42:59 GMT",
@@ -440,24 +370,6 @@
       "source": "The New York Times",
       "outlet": "The New York Times",
       "domain": "nytimes.com"
-    },
-    {
-      "title": "Ecuador suspende las clases en 15 provincias por fuertes lluvias provocadas por El Niño",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmhuRlgtYXBKcmpQcVRWamM1RnFBUnRYSzdVN0wzWTZRdERCSi1ySFFkakM3LTEtT3VjX1J5RGNaQ3ViUktaSzJ5ZXo0LUJ3VUxtRzhWU1NuNUsyc21iTEo5am82VGktdWZmc1h2N0JYaTdLa2JOclZSVzV1ZmRjZ1ZlMWVYdHJtOVIwaHlqN2tLVE4yWThqQ2Y1NDFSaFFCS3g0clN3?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 16:08:00 GMT",
-      "description": "Ecuador suspende las clases en 15 provincias por fuertes lluvias provocadas por El Niño AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
-    },
-    {
-      "title": "Trump veta el proyecto de ley sobre archivos de Epstein y desafía al Congreso a anular el veto",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVFOWktGdlYxZTRyOVZPZ3RyanMwNjV6VFJRbzR2dWRVbHI3bEJtQU1KNklIZjZZTnU1S1VSMXk0MUZkQ3h4UnNBczJsV1FYeWdMT2pkUHVhNmFMeWhZRUZKclFtR0s1TThNb2VlZEM1YlNpY0x2Z1pkSWdKaDFMbGNselkyTnNBM1YzU0J6bXFSaU1oUUhnOHRScHJGU25UdzE0?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 06:19:00 GMT",
-      "description": "Trump veta el proyecto de ley sobre archivos de Epstein y desafía al Congreso a anular el veto AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
     },
     {
       "title": "EE. UU. ya comenzó a tomar el control de la economía de Cuba",
@@ -476,24 +388,6 @@
       "source": "The New York Times",
       "outlet": "The New York Times",
       "domain": "nytimes.com"
-    },
-    {
-      "title": "Amber Energy asks US court to deny Gold Reserve's request to reopen Citgo auction",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRE5rZU1VSENPd09mWlFkOVZWWkYyWUhZYjBqN0JyVWk1ZVlaZHc2MF9CV2hsMlFXSDU3YU9Fem8wMWRiVFJtbHdkMFlPdVQtNTJfcTFYTEc0RWM2emlmZkczVjVEYkNFZWJfNDVnNlVDWkFPRl85UzFRaFRreXlGYzJib1VQSlBPMVVaV05mMEMtLU0ybVg0aTd4Q2l6YTRlRVJqRV9PcEpsb1lZanRFZ09DVGZWNnMxLVEtckszRU41U1E1dGc?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 22:20:54 GMT",
-      "description": "Amber Energy asks US court to deny Gold Reserve's request to reopen Citgo auction Reuters",
-      "source": "Reuters",
-      "outlet": "Reuters",
-      "domain": "reuters.com"
-    },
-    {
-      "title": "US, Mexico will not sign trade pact at G20, Sheinbaum says",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdUFXcldOZVhadGN5N0V4bzg1QV9FVDhtNFRGUXlHTUxQRk9US3hYTm9VdUZVUXJ5UmNUOHlRS1NHd3hTRlNWenJzMGtadkt5MGdTVEVtYU42OXNPYzJVRmtsMXdPb0JvUm16R0tiZjQ4ZFZub0F1T3VlX3ctZ0dFdEd3R2RZRGFNWjYzbkZRV09ySW9yZ2lNTWNtOUZnZk5sOVVhSi1hcEozUG0zVE8tQmFfeEtiRmZqYnZV?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 20:26:18 GMT",
-      "description": "US, Mexico will not sign trade pact at G20, Sheinbaum says Reuters",
-      "source": "Reuters",
-      "outlet": "Reuters",
-      "domain": "reuters.com"
     },
     {
       "title": "Tanker carrying Russian diesel, redirected from US, to discharge in Brazil, port data shows",
