@@ -1,35 +1,377 @@
 {
-  "updatedAt": "2026-12-28T00:22:58.062Z",
+  "updatedAt": "2026-12-28T10:30:26.800Z",
   "perfiles": {
     "claudia-sheinbaum": {
-      "updatedAt": "2026-12-28T00:22:51.035Z",
-      "status": "error",
-      "items": []
+      "updatedAt": "2026-12-28T10:30:26.398Z",
+      "status": "ok",
+      "items": [
+        {
+          "title": "Sheinbaum refrenda la defensa de la autodeterminación de Cuba",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWxPNTB2ZUxWdGdPeTE0UkRORlBsbkVxVWFhNlRWbkQ1NXdtVHdVYVhvNk80cmplUmxMbXgwZ3FCRHl4RmNTVmJPckRaeDFGQ3FFVUY3Skp2LUFROWFlZE1pSzNNejdzT0J1VW1WNXdFTF9DeV9BZWJuSG1vYkNoTi1IcF9VazBHR1NHU19PZzFGWVdqdjkyQkRGa0hQelFteGF3TkEzSXk1bGVFN2doUkdFWdIBuAFBVV95cUxNWDZNb2o0Q1pzWWJIdXM1ampZZFlVMTlOZVhlR3c0WlZmZ3JaTjBXMDhTWHZKZWh4eVJXMnJ6UlhXOWpxTEgtVFBIdGlVczY1R3I0a0ZfZUx1aXk4bHVPM2tJa3BVNGtySXM0dFY4T1ZGZW5nTDRHZERCVDR1RkdXRElnRkZHZGNSeXRHa3dXMkNuT3dvclpLT01YVmZqamMwazVzanplVV9vZ2pybFM0VFVHSzMxT19m?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 02:39:53 GMT",
+          "description": "Sheinbaum refrenda la defensa de la autodeterminación de Cuba El Informador Rechaza Sheinbaum posible intervención de EU en Cuba López-Dóriga Digital AMLO pide a Trump no invadir Cuba, mientras Sheinbaum reitera el rechazo de México al uso de la fuerza Expansión Política",
+          "source": "El Informador"
+        },
+        {
+          "title": "Temas de la mañanera de Claudia Sheinbaum, 22 de diciembre de 2026",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWllyNWNpVjNQMDlUZFE2UjlTbGI5c0lLbDdtaWhTWEloN1BmS0JhRkpaWWlMTzlrWXd5Tk5DS3U1RmlMNzZLb1hLc3hmYXh6WWZ6dnpnaXhoVmJERUlERlctLWFxSGVTaXNiOVpNcnZPX3IxRTF2TkJXT21TNlZCUFRWYzUzZm1VRWZHT3BXNHdHZw?oc=5",
+          "pubDate": "Tue, 22 Dec 2026 15:33:21 GMT",
+          "description": "Temas de la mañanera de Claudia Sheinbaum, 22 de diciembre de 2026 UnoTV",
+          "source": "UnoTV"
+        },
+        {
+          "title": "Sheinbaum sale a correr al ritmo de \"Oye Mi Amor\" de Maná; \"nunca hay que dejar de avanzar\", dice",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY3FiQUxfUEIwRFp5bnpnWEdMTm84enVCTEx6VGNTSEx6cWp4T2pEcHZFc2lReW9OVEVIVEthdWNFSGIxZTBIMG5zUF94LWszQXppX042UWhMcUVnOWxEX2hnNkc2cU5Fcy11Zi1Od3dRRlNmdFlfRDNWb25STy15Q2E0anppaGZaeFliSU9WaG9Zd0YzeXV2VnJaRkYtb0w3N25XTVN3Z3BjNkp4a3NHem9wR2JNYXBvdlhNOU14Y3V0YW9oT3ZHSHJB0gHeAUFVX3lxTE1pWll4OS1JNDFXaEVNUWY4TmxveG5GNWNSdjFfdXdZVnFIcllEUVFIS2dIVnVIelJkazhrVWJmbHdqTUREUlJGaVNjVUJHejZCNGVidF85VDBpdXV3NWgtMzRhQU9BN0VYbWtnM0tBTjhxV2g1ZURYa3BYUlI0djU4a2ZJWHZONmpZWFhGOHZIVUd1ZW1abGVYZTlpVUZQNEZTM0poUUJjMHVDZEZjeU81U19HR2NvdVZkdXlnalJFQmllMC03b0J0TFluVUVVZnY0R05sdF9tUnJDaEtJUQ?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 22:40:00 GMT",
+          "description": "Sheinbaum sale a correr al ritmo de \"Oye Mi Amor\" de Maná; \"nunca hay que dejar de avanzar\", dice El Universal",
+          "source": "El Universal"
+        },
+        {
+          "title": "Maná manda mensaje a Claudia Sheinbaum tras compartir video con la canción ‘Oye, mi amor’: ‘Sí sabes’",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQVRqdV9XNm43SFZ5bzRMRGt4YklHQ1hFRkEtN3BuWFVWdWlKZG5CbnpMcmtmNHJWSDFfWG55ZjVOZG1wTWJnajNSV3RMOHZpWThCQWhEaHNfMXg2NkdqWmxlc0VjeDY1MHVYT0ZoOUFsbEJybkpwSmpuazhoUzF5X0E5bHZvbTV3OFlhUWdMa2tCLWd6MDRiUF9kWHItdG1OSW1PX1VpYzNiMWZzZnlQR2s0cTdFbmVsUlVfSS0xVURYdlNGNng4dkROTHJZNVlDNzAxakdZZW4?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 01:20:00 GMT",
+          "description": "Maná manda mensaje a Claudia Sheinbaum tras compartir video con la canción ‘Oye, mi amor’: ‘Sí sabes’ El Financiero",
+          "source": "El Financiero"
+        },
+        {
+          "title": "Fher Olvera reacciona al post de Claudia Sheinbaum haciendo ejercicio al ritmo de Maná | VIDEO",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObFRkdHBjSmtTNE1hTVBWdkE4Q1NsUGswU3lvRnBydDRsVjJINEdDSVdfTDE4bG9qdGxrRGpnRDJibXlVMDdENXNySmV1VXhIR2d1VHJpWXhVZnR3NzUwVFI0Q3dCZDhMcThtUUh2UDdjd0RzN2NDZXVYZVFIblhicXdCTno2Q0hQZ0pPU25MMjFtdkt1OG41NXdzX0ZCS3cwX1FnX01vYXDSAagBQVVfeXFMTmxUZHRwY0prUzRNYU1QVnZBOENTbFBrMFN5b0ZwcnQ0bFYySDRHQ0lXX0wxOGxvanRsa0RqZ0QyYm15VTA3RDVzckpldVV4SEdndVRyaVl4VWZ0dzc1MFRSNEN3QmQ4THE4bVFIdlA3Y3dEczdjQ2V1WGVRSG5YYnF3Qk56NkNIUGdKT1NuTDIxbXZLdThuNTV3c19GQkt3MF9RZ19Nb2Fw?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 03:34:00 GMT",
+          "description": "Fher Olvera reacciona al post de Claudia Sheinbaum haciendo ejercicio al ritmo de Maná | VIDEO Milenio",
+          "source": "Milenio"
+        },
+        {
+          "title": "Máynez respalda a Mariana Imaz, hija de Sheinbaum, de críticas: “Nuestras familias no merecen vivir el odio de la disputa política”",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVmplcy1WTGNkZmNvTnN1RkFQQTIwYlg0RUl0VVZnbkZmWk90c0NzRWpLWHhmNnZUZzBnenZLSFVWTEZleEViVkFEaG1TS3NjRUlwZ2ZUV01TbUgyOU1xX202V2xOUDdPYVIyc0JHVllHYUpJYWFTY3l3Q2VOVzhjLTZiNVdGTWFWd3FhVTYyV05rX3pBOGl3cHlkSzJWY1cyZlNkb25QR1pDa1RDb2ZFbFc1eGZnZ2NRb0lIYXJZT3FsYXduQndXcWhQeWFXdlI1ZHdzZGtSQjRaU21zeFVhNGJ0alN4eTZBcUxuQ2NyOE9GbDAyLWNNZkhENlVMd9IBmAJBVV95cUxQVjRVai1hQklfeG16dTZZS1R2RDJsRVBDOThTX2RCeDY4UjhTdEFBRmRWY2Z5RGJuZGVEWVpmWlZ3X0VBT3NqaXNBbV8wNUs2Z3pBdTc4WG1CSU0za0tFSTVEVTBLS3dUTml3SXNydmxhQW55V2syNFZtX2JNNWhnVHJxME1FeFFSYVNZWlRZVEJRZG5ER0h3WktZODNsTXNRT3U1UlZ3d0FFbHNyT2xqQWs4VXVoSUZzNEdlZGNiYnBadmRGOEVrTU9xVU93eEU4MHd6VlpETEdyREtHUWU3anlxMUZmYTNDU0xRRE81Y05qaHpfQlR5REQzVEhOaFJhRV8wNVE2OHBXRUFGZ3dfVGRMVkE2SVo5?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 19:18:00 GMT",
+          "description": "Máynez respalda a Mariana Imaz, hija de Sheinbaum, de críticas: “Nuestras familias no merecen vivir el odio de la disputa política” Infobae",
+          "source": "Infobae"
+        },
+        {
+          "title": "Sheinbaum y su patrón",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXc2Sld2eGN5WXJWWUNyNnEzMWhJVW1RSHQ4YTZnV2VOVF95MHZQSHB4WW1qeERteUp0ZUozVW9yR1Z5QVNFd2g2eW1pcjB2cmZWVE85b0dMdEd4Q0JFMnI4Si1tSllwb3BJTG9fWkEzOWhiU2FFZl9NZGwzbXl0WlZ0SGzSAYQBQVVfeXFMT2Q4ZHBPSzJlQlJJUzRKYjZadzNjcVR0aDAxM3NRVXRla3g2OEtXTmU5cF83YjI0cnpZU0hKWjFnNzZaTzhOQm0zNFJCc0RGRVg2bFdQSWZkdnBoNHRzSnJtZkk1dHpXb3Ficl9fTDZqU043NWJBZk1DQzJJa1hZRF93dWsy?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 06:27:42 GMT",
+          "description": "Sheinbaum y su patrón Milenio",
+          "source": "Milenio"
+        },
+        {
+          "title": "Claudia Sheinbaum reinicia registro del Bienestar para hombres y mujeres de 30 a 64 años en todo México del 28 al 31 de diciembre 2026: requisitos y módulos disponibles",
+          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNM1ZaVzR1UzJIZ0puUnR3S0E2QWlHVnBBdC1UTzNIMGRKSGZlTXllN28tWENDV2xxTmNlY1NtTDlKZUtSNm5JcVlicGRsMkM5b2pMY3JMMHpCbHNGQ3pRMlA0R1dKV3dyeGtxczY2WDlRVjZRNUFEVDk2NGVvVTZENUJBOEpJT1B6a2dETzNLMFVWMklTa3YtckRla29SWl9qbDFDeDZ4bXFkUm5XeWdQNjhNRGtjX2ZMV1FiRTFLNzdwUS1DcllMbjlJZVNBbmU2MU1pa3RGUlBIa0dma0VfLWhpOHpaSXo1b1BJT3NXLUZzX25vNVRjLUZBd21kYUJJNEFubUhaNDNCWlhKSW1vQWxUZW5melZrellmZUt6dmFGem1PWjV3UHVLVXdQXzRtMFJJTtIBugJBVV95cUxPWUdDZ3NPTUZNQjFqeE1XQjNrQVpEWkw4ZlFFZnFPN05HVTJZRTViOFVQMG43aFM2Sk9wdExzRE5oS2liWjFyQ1ZiamJRaE82M0pQWmpqTVA5Mkp6N1RzWnRRV0FfYWlZZVdSMW1Qa1JRM0pScXpwdllYQ3BaZ0tYOHFpMzVVMUd0WmlfdjNHcEw1bjVwT1EzZVBHdERKRENBUnBBYmJOTnRITE5XSkdEa00wNlhiVDR4bVQ2R083SE1VdjhJTlZwSldYOVZaQkdJMkpFRGdDS1oxaGctRkdMeXVva1U3Tko4VzBEM2d2bEtmbFlZc1AyZUpPdU8zUDhjc0ZuMm9obTl1TUROZTYzUEdXSGkxUElDdUhRZ1FjelBscUl5Y0ZycVJNelhUdHVsOGdwaFdHVEhaQQ?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 22:00:00 GMT",
+          "description": "Claudia Sheinbaum reinicia registro del Bienestar para hombres y mujeres de 30 a 64 años en todo México del 28 al 31 de diciembre 2026: requisitos y módulos disponibles Ambito",
+          "source": "Ambito"
+        }
+      ]
     },
     "omar-garcia-harfuch": {
-      "updatedAt": "2026-12-28T00:22:52.541Z",
-      "status": "error",
-      "items": []
+      "updatedAt": "2026-12-28T10:30:26.393Z",
+      "status": "ok",
+      "items": [
+        {
+          "title": "Yolanda Andrade pide a García Harfuch investigar a una actriz y un narco por casa con túneles en Bosques de las Lomas",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQM0JYa0J0TWc4QXFtRXV5bmtiVmEtckVqdVRtdHhpX3lWUHFMX0NQQ0VGQVNKS3VfVkhEM1g3Y2NaVFJFMHFOT244blFwcVBpT0pkMWJETldpLWN6b2NzUWVVQTg5ZTNoeEFOSUk4MzB3OFJUVUx3Q3VIdEQ0eUJiczVuTjV6ZmdRblphazYzajFfVTExSDFaUW53TzJ2eTlrSWd5OFdkYlNYa3c4cWoweENfelB6clh4NWJFaXNoMlk4dkpIUW5kb2p5azliNlFZMC03NXlybG1UVXl6VU9KSmZCaTJfdnBNd2hOazdFRTg1UdIBjAJBVV95cUxQdExzb1VlUHJjLW41V2xyUzFPVWw1VXlmQzRTdE03WmhyUnJ2Ymdqdjg5Qmwzbm1sWEZhcVJlMWtLc1g1d2kybmRUa25sMXVnbE5ZMnJ6dUZJTDdXbXh3YTQzU29wZm83ZW5FSlJ6TkdGRG9RVmZueHlZdmFIcHJLWC1QNGFBWFlWNVh4NWhvVW1qajdsUTJtclhuV21GcFczdUg1cE8tdnhlakh3LXlvY3NrTzFQb0hyaVkxYmZhbzlPaV9GeUZ0bU5EUFZlR2RjcEprRmRrUUR6NzVDWDhlSmNXXzc3X0RPZENMNkotZ0dNN0N6cVlJVTNtc05OS1JhOFpIWVVrVi16QkVj?oc=5",
+          "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
+          "description": "Yolanda Andrade pide a García Harfuch investigar a una actriz y un narco por casa con túneles en Bosques de las Lomas Infobae",
+          "source": "Infobae"
+        },
+        {
+          "title": "Diputada del Partido Verde pide intervención de Omar García Harfuch en Puerto Vallarta",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYjBwdXFaejY1cW80N3hROFVLb0hoMnU3UlhwalNwbUlRSjBMX0xFRDhIcUI0dlB4NEVFTXUwRUZIdDNRVXkzcEFaM0hmQ2FFZm5IRHdwdVdqNS1KcDVmZl9icldvdkZlRFUtSWsydy1WUENjdWRZT3JvUEVlNlhXWE1ZNllZU0hMS1FXR0dGYTHSAZABQVVfeXFMTUFoYTAwbGtYaUpwNkFmLXphZENqWHBvR1JSTUs2cUNuLUp0Z1IyRU5pOUxaTHh3OE5EUjJHMzAzbUlDM3JHVjZsS0tDTXdWMEM0QU1mb0R2MDZjOXNjUVlUTUJzTEFKX1U0anNwRWZPRmRQOWJzbUZWWUYxVVFBYWM2enVJT3hnSmtOSkNNcGVN?oc=5",
+          "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
+          "description": "Diputada del Partido Verde pide intervención de Omar García Harfuch en Puerto Vallarta MILENIO",
+          "source": "MILENIO"
+        },
+        {
+          "title": "🚨 Omar García Harfuch aseguró que los operativos recientes en Guerrero forman parte de una investigación de al menos un año contra la Nueva Familia Michoacana y que la presencia de autoridades continuará en la zona para prevenir delitos.\n\n📺 #MILENIO22h con Alejandro Domínguez",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeGxzbElqdFhrckZNSnV0eU1vN3poLU5tSjk0cGp3emdGdEJCa2diRm1zWk4wVW1EN3NfQ0lCNXVHTlhKNzQ4NnFsS3M4ZkUwbXVWNXlxaTA4WUNOdF80YnNlX3ZDQmt3V1VsQzNBNTBrODRzbnpxRlRPNEJuTHlKbmpnUmZnSzZZQ3l2NDQ4S0tpQ0lXbnRoNFVodHl2WVJEZHVoRnBUUkQySGppR2FmSEUzbUk2cWJ4Vmc1Q1dsaXBhVjFqN0taQjFwOVNpb3dVanp4THpvaDl1VHZudDdSQ0dWbWItclVhRHc?oc=5",
+          "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "description": "🚨 Omar García Harfuch aseguró que los operativos recientes en Guerrero forman parte de una investigación de al menos un año contra la Nueva Familia Michoacana y que la presencia de autoridades continuará en la zona para prevenir delitos. 📺 #MILENIO22h con Alejandro Domínguez Facebook",
+          "source": "Facebook"
+        },
+        {
+          "title": "SSPC fortalece sus capacidades operativas con la graduación de 121 elementos del Servicio de Protección Federal.",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYktySUJjSGh4MnB5dXF1S2hXZGk5RGFOQTIybFpjMHpkeXZWdDJnZG1xMWhWTVRHUk9IWlAwWVZvTV94dWdmMG4wdTl5ZnlUTE91UDNzdDhhQWhBMHdQTjZCeTNyWkVZNkhqb2dIVlIyNnduNWRoNUdBTVd2QmJSY3hmdG1mNXVENDJDZGJRRFFzNC1pSzZLUF9kbFhYc191X04tcngwUzJjWXFLWTczU09WYXRHWFdpLVd0alJZQzhDUDVaemlrMEhIWVhvRGgydUU0NGhvWTNMcHV1UjdBWTRmNkNoR2l6N3Roc2FuTUtpYXlhVmg0SFo0UFo?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 02:01:46 GMT",
+          "description": "SSPC fortalece sus capacidades operativas con la graduación de 121 elementos del Servicio de Protección Federal. Gob MX",
+          "source": "Gob MX"
+        },
+        {
+          "title": "Este es el grado de estudios de Omar García Harfuch",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTN2RENjbzN2b2U3cUpHU1J6NFhVc18tOTNXWGZpU05QYmJGNGJpd1BKc203RDlnS09PeEZFX25wZFdzdDF1bEpTMWNnVnNVNHlESlY5OFhONklZNEdFXzBONUN4QkdxZExuUkpScnNnSVRNbF9oak1QZi1yRGI2dlRlVzJuRXBiOC02NzJQREJ3dFQyTGd5cXROZnAxWFFQekZKSGdR0gGrAUFVX3lxTE45THZwdVVaMTNNdlUwYjdlTnlOb0wzWmZuUGhOc1dVQll1eXp3R1lfaV9BWjRtc1RFUDFhb2ZQRTBTNk55MFcxLWRjM3A2bHd0c1p5OWFURnNWUDlWY2NyTWxrdy1JY3MtZW16dkZsb3hlUzcwZXdvNHRhbmkzbERBNlRMQmF1VFMxSE5yME9JMFVWYkJ5UUZOQl9KdEh4b1ZHcWNOWk9GM3Y0Yw?oc=5",
+          "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
+          "description": "Este es el grado de estudios de Omar García Harfuch El Informador",
+          "source": "El Informador"
+        },
+        {
+          "title": "ANA PATY PERALTA SUMA ESFUERZOS CON OMAR GARCÍA HARFUCH EN LA ESTRATEGIA NACIONAL DE SEGURIDAD | Municipio de Benito Juárez",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PQmVMZXVBaE9HMkN3bkZIMEpHYmQyVFVidVQ5VWxzRXBpLW5DTVB2SEh4TjNkSWRRNUpJSkE0RG9PVXB3ZS1GTlNKOFdoNl80cDl6NkxPeUZNZmc?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 21:22:57 GMT",
+          "description": "ANA PATY PERALTA SUMA ESFUERZOS CON OMAR GARCÍA HARFUCH EN LA ESTRATEGIA NACIONAL DE SEGURIDAD | Municipio de Benito Juárez Municipio de Benito Juárez",
+          "source": "Municipio de Benito Juárez"
+        },
+        {
+          "title": "García Harfuch: habrá más arrestos de funcionarios por operativo 'Enjambre'",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVlF5anRURVVhTk9WSzVlZ0doeHdaUW1pUnQ4ZURqMVYtUHpvX3I3emJNZTVFMG9oTENqTl9XR3pVWEJiVzNVelNqOGxDcnp3TWdzdkZ4NkFjUlV6dThwNGxIcHRmZEt1bzd3eGZ5aF9jY1MwVHg1VmQzUjJDSjZZWXhJYlFVSFdSR1NqcUV5NVF0RlFEVUJsVzFxT0Y1aWFsUWpST2hsTU5jelJUM043ZDlmdEdReEp0NHRrZUVsYVVPQnFTX1JWZWtnRXdCamstbnltbTJlQ01FYVVXWFpRTUZLMGk?oc=5",
+          "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "description": "García Harfuch: habrá más arrestos de funcionarios por operativo 'Enjambre' La Jornada",
+          "source": "La Jornada"
+        },
+        {
+          "title": "EE. UU. va por cárteles mexicanos: Harfuch, Ken Salazar y más | Esta Semana, episodio 43",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPd2pQRm9vcFotOUd0NFNCYnc1RmpVbXN2UEtaUmc4R0pWZ05iNHpNSzN4WVVDb0lIMmlMc2FWM0JVZEtkeWpVdVZDcG0wS2tCMUlvSEtmRXI2N0VkMkdJN2RBUFRabkVpN0VNWjlFT0RPNFZYNXYyTXFNS29zQ0syTnVIamJXLVlMNFRZRTNlSy10UTFkbVhJby1UVFFqZWNDODByc0o5RWJ0YzV6NFphdmZLTXQtdUpTYnRSMFhIM3poeFpwaGo3aUY0ZzVYQ3NYYXN4VktPM0tNVUd0Um5Vd0pPRQ?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 12:30:00 GMT",
+          "description": "EE. UU. va por cárteles mexicanos: Harfuch, Ken Salazar y más | Esta Semana, episodio 43 Univision",
+          "source": "Univision"
+        }
+      ]
     },
     "ricardo-salinas-pliego": {
-      "updatedAt": "2026-12-28T00:22:49.869Z",
-      "status": "error",
-      "items": []
+      "updatedAt": "2026-12-28T10:30:26.333Z",
+      "status": "ok",
+      "items": [
+        {
+          "title": "Ricardo Salinas Pliego envía mensaje de Año Nuevo: “Nos merecemos un mejor país\"",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMTN2YS1xYVQzMHA3YTFobkU4NGtCRHdWSGVlQlBHbG1BV2NTcGF1dVpjUzFSSmJWVnA1SjY2SXlsb2s1LS1CX3hEQk9lbEp2SFVjUURJZU96bGIwVVFTVEdFLVBpUzN4aHE5Z05BMWFPVzRfdkZ2SGNpTTBVUkRQTElOYVFwVzdpNkVJMGx5T1gteGlZa1F1MDc2TnBvNDVLSEUzUElsSnF5aFNIX3hNUnhsY3RmUUR1VVBvOVk2WEVWb0ZNUkduYW1B?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 02:27:09 GMT",
+          "description": "Ricardo Salinas Pliego envía mensaje de Año Nuevo: “Nos merecemos un mejor país\" TV Azteca",
+          "source": "TV Azteca"
+        },
+        {
+          "title": "Ricardo Salinas Pliego arremete contra AMLO por defender a Cuba: \"Eres un corrupto\"",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTjhDd0N4TEN2bl9UMmJ3bmt0MXB2b3RnMEVhYXFBTnFyazRaSWVZT25PXzhyVW55Y29mbUJfdWdtcDBmRF9DazZQN1Q5elZlbzdXUTVBT3Z6WVV3MERWTVd1QnhGZFh5WFgyUDN1WFJ5RHViN1o0R2daOEl1TnQ5TW5DckJxaThuSUJ3VV9zaVRVZ25DaUcweUFZQ0trLUk2ak9sVVN0a3NmZURsWTJDaE5nX0NvZkx0Y2tlNF9RVQ?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 06:32:32 GMT",
+          "description": "Ricardo Salinas Pliego arremete contra AMLO por defender a Cuba: \"Eres un corrupto\" Proyecto Puente",
+          "source": "Proyecto Puente"
+        },
+        {
+          "title": "Ricardo Salinas Pliego pierde demanda laboral: Trabajó más de 15 años en Elektra y provocó el embargo de una sucursal",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTlF0YmxpZ2w2UGU2d0JCWE4wdmZvZ0pXQi11M044aXIzN0FYQjdUVlhYaXhHeGtnZ0d0b2JhanQzT3NydEtSYTdTWFZGbmEwOTlHLWVsUERwYmtTNkRBU0d4eDU3d3pSMHdwNFFaYWU4akJ2T0NXVXZveDJOSFR3emxORXM2SjQxUXFvWWJaZDdVbnUtOGV6MlVwRW4xbmdRTklPWXdvdnpxbmdiei1YMll4ZDFyUGpIM1NTUUVOalNLSkNHX3YxZ3dtZmpwenVJY1JRWVF0QXpyOTRhYjY5SE0zZFZjMTV50gHoAUFVX3lxTFBSZTNrSHJLelBFTm9DRjdDbTZpODVna0xfNzFzUTJfME9zTkRZSENWREJLdDFURzI2cmZ6aUttaXF3bVdZRXVfd3FsZ29zQUpPRTd5MlZHM0hlRFViRDRCRnpoWE05QkRPc2VFWEl5Q3c4cTZRWUVTWHlhcFNmcVktWElQQzVvQlJRNmFDU05rd1VhdjZtYUNQMGdDdkVfRXBES0pvak5LZk1nUlBseWlGWEI1Sl8yQjFuX1JvZUVQYXVTb196ajFrMTZwd2tqUE13YTlHUW5qOTRLbUU0QlQ4S2tEMDNqZ2c?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+          "description": "Ricardo Salinas Pliego pierde demanda laboral: Trabajó más de 15 años en Elektra y provocó el embargo de una sucursal MARCA",
+          "source": "MARCA"
+        },
+        {
+          "title": "Ricardo Salinas Pliego: cárcel a todos los políticos corruptos y sus familiares",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZGhGYkJRTERXdmVzVlFVdDRwUmZvQUl2b2tMeFZyeERlYlAyeG9DNkVUTUl3T2N1SF9YU0dYTGwzczBqdjYyTjNxVm9SRnJmaHpvSG91YVBnS3o0aXRmbUVqWmt1bFN6M2hvalduMTdpbDh1RU5TT0RuQzI5RzY1Q0VCVmN4U2JYcTBPMWplNEN5UDcyTE9LZXMyVjhZeFU2ZXFhMXJfYV9FTzZlOUtDTWJlYndnUVFuem1vOEJPMk1lTDlpMDc1c3ZndzlRSzg?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 00:12:29 GMT",
+          "description": "Ricardo Salinas Pliego: cárcel a todos los políticos corruptos y sus familiares Proceso",
+          "source": "Proceso"
+        },
+        {
+          "title": "Salinas Pliego propone cárcel para políticos corruptos y sus familiares: plantea inhabilitarlos de por vida",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZjV3cHEwcmszaldzRzNVUHJiY0s4dE4xTUFUN2NVMkV6Vk9ScjJ1Z0hRYTBSNlJzTjZ6eElYd1ByWFdzRkJVbE04YVFra000cG4ydGNQR2xSSE1mSkQ3QWlwdjZPOFdJR0dRRC1rTllUY1RlUDQ0MDBwSGpVSzB5eUptbWEzZDNMYzRKVlFIamNLVUt2eDRWbDRic0tIYVNZa2EzaTdOdU4wNi0zaWtRR3Raa0pPN09ZNlZUTm5Hc2VBWWxMcV9fdzM3VGF6RWpLZWtlNDJWVHlTN25JWnQtbFpZONIB_gFBVV95cUxObkNNbkxXOVNhNHRGdUdzOXhMXzlRLU1oZXczb24wcDhjU0tkdGJoZUpPLXNfVXVTbVEyb0lSSlJMWlFBZ3dBUk9UVmpkQU44WGxtaXBuRDlSQzNPcUk2bmQ2b3ZXU0FGM0FhTmlEVE1JNzlyNXBLWjh5WlM3eWswUFpqSTNhdEhFc1ktcmprRnNVT3VBUTlGOGlEWUpvRjFfQXpBenMyLXl2MVBBejlUVXdNQkxCUHh6dGZsTFc2UlVBd2VxQVRCNjlXOHRKQ1dtMUJ1Q2VBRHRGV2Y3bFJZUUFxcjBFNTZ5NFpDb1V1aV96amdUSlkwakU0eDJmQQ?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 03:12:00 GMT",
+          "description": "Salinas Pliego propone cárcel para políticos corruptos y sus familiares: plantea inhabilitarlos de por vida Infobae",
+          "source": "Infobae"
+        },
+        {
+          "title": "Ricardo Salinas Pliego, dueño de Banco Azteca, confiesa qué sucede cuando depositas dinero en la banca: \"Ya no es tuyo\"",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOa1J0ZFNFc1V3TzdxWFVVTHpXZlkxX1FJZE1WMGRRVUJNZ2RZZjdoRlhtSC1nRnhCRlE1d2hyM3FNMm9zOGNKZE9jTEZuZUUxaWlHd2tYenFyQWhDRFBsd2FKNlhUTElPV3k1ZEZEWHB1d0l5LXNJTUVicGlnTklIalo5Z2NMbmowUmhTQ25lWUlmaVU2S0xTdl80TkhBOFRaS0N0dWNVblU0aExyZ2VHeTdvbmZUUWs3TWhCSVdlR21rNUNmNDZUeWRtT2Q1MTVNdFRzZ3lla3d2dEZsTUc5Z0pYdURlZlFtTjUxV9IB8gFBVV95cUxONWtjcF8tZk9BMzc2dDJCek1iTmdxbEdmUkVxbnBhaGREeHowdVRuVVJfSTY4YllKd0VZOGdqb1k3MFR2dm42UDBrOUVFcUx0d2RaZmFzV0Z5bklPeG1nWGRiUVQ5QUNvWmpIZ2pRU0pZaEhZZVZ6ZHFQRUo5emtjVTlEWHQ1cFBwWjY3ZjBTRjBYUzhyUU1EbU03b05IU3lOVzZ4by1zWkh3VzVFY1U2YXBITU5fam15dVJBVThTYjE0ZmxpZVBLV2pPSW1sRDQxMDJhbm15YzRQcnNhQWYxYmJLZ3d1THpZdUJ0bzVrN3Jidw?oc=5",
+          "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "description": "Ricardo Salinas Pliego, dueño de Banco Azteca, confiesa qué sucede cuando depositas dinero en la banca: \"Ya no es tuyo\" Ambito",
+          "source": "Ambito"
+        },
+        {
+          "title": "Salinas Pliego sufrió embargo de una de sus tiendas Elektra tras perder una demanda por despido injustificado",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTjJuS0c2SFNseVZWSzBZSmFXak01LUxMWDJ1RlJaV2JBSDhoUnFlZDg2VW8xQ2pxT1RjRF9zbG9ZMjMzRWxIeFljWmtpVHI4WE5nVHA4bmdxRm9RQW90ek9IT2szMjVYeURuV1M3dXgxSlZ2T0hHZDc0Vld0aUFLbEIyNXFtMUgzUnhmbVBIWmJtN1hVVkVySFpnaXpjUzZybzlsYWpVOE1YV0RXR0dXNWJLUENRVC03N0Q0X0NrVU5ueGdFOWFUZnZsWnYwbnJKZzlLUUdMNmM1cWo5Rk1jXzU5Sl9aZE1QMjM4X9IBhwJBVV95cUxQZmdxSTcta1UxVFU5MWFUSEh0eWtxN0poQ3Y1MEhwcm03dWplWmFBYV9ENjB6ZFI4dkRVcmZScU9ibGtjajIyWkwyQUZCUUNscnZILUlBWTdQVWZCUm1QVUZPcTROUWFlbGctS2hkaUlrVlRzWWdjbFZub05xaU5VTnVMMkptblVXRFdNWmxFTVBJUWhkUGdQLVVvRzVQZDBzUFJKd2RUNG1oTmp4VnRseGRacEpLUkszM1A4V0RVXzBvZ0o3Mnhyekk3QVotOS1TeGNaVGZyZFJFaE9uN3hjd01YQS1EQ01oRmdCZGlaaFhhbEtuaWpMdjd2WDd5UjVhM241VXhyaw?oc=5",
+          "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT",
+          "description": "Salinas Pliego sufrió embargo de una de sus tiendas Elektra tras perder una demanda por despido injustificado El Imparcial",
+          "source": "El Imparcial"
+        },
+        {
+          "title": "Salinas Pliego plantea castigos para políticos corruptos y sus familiares",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQblBwRm5pTkw2WF9WZFNPUkkwNGNpNnNiUkJQR1BUTVBtcnA1NGxKR1JlWGhxaGs1eVItOVk0UVYxTFJHTmhmeHpUWkt2MWZFZUc1UE02SXNEMGdFYTRMTlJ0dnQ2RzZSZExSYzFvaklMM2tFZVcyUGpUNEZ0MDk3ckdxRXFjM19zMEh4anAzU0haRlpYQjlkOEVISUpCQ3N1UGV4NmU1YjZoZFVS?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 04:33:46 GMT",
+          "description": "Salinas Pliego plantea castigos para políticos corruptos y sus familiares Baja News",
+          "source": "Baja News"
+        }
+      ]
     },
     "hugo-eric-flores": {
-      "updatedAt": "2026-12-28T00:22:50.941Z",
-      "status": "error",
-      "items": []
+      "updatedAt": "2026-12-28T10:30:26.329Z",
+      "status": "ok",
+      "items": [
+        {
+          "title": "Hugo Eric Flores a favor de la Paz en Chiapas",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVXVqRkoxZ3lnYi1qODFCQldwMEkzZUVrLVIxZ2g5TkU0UWNGaW5mU05GZmExVjVQS2Q0OXNaN0NWb0JlaEpJanhXSXRrc3dIRW1RcnlYRVhFMWo4b281WGc3QjhnUnE4cUhheWIwRFdpZjFxQkFHb1U4WEt0VU1fSnl1Zw?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 05:20:19 GMT",
+          "description": "Hugo Eric Flores a favor de la Paz en Chiapas Dossier de Prensa MX",
+          "source": "Dossier de Prensa MX"
+        },
+        {
+          "title": "Hugo Eric Flores niega haber encubierto a Cuauhtémoc Blanco; culpa a la Fiscalía de Morelos",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeVBYOFROQXlpd3VRNW52TFlscGhKYTBnOTBRLThxRW5ZY18xczFtMnNCQVJBVHhpZ0xaTms1N2QzcHBKTXFERWgyM1pJS2lyOGZvYXhZSXBOZ0xzUzg3VDlUUzNzUi1OdGF5eTVNdmVpN3ljX25qMFAyQkZ4Nmg0dmNFRzM5QW5OY3dINWF4ZmllZXE5ZGJYb19SZ19uVTN0WG51aXdGUFVIRWx2a0I1Y1N1bkJhX1VJcHhoWlROTE11dHpCRGNORjhR?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "description": "Hugo Eric Flores niega haber encubierto a Cuauhtémoc Blanco; culpa a la Fiscalía de Morelos TV Azteca Sinaloa",
+          "source": "TV Azteca Sinaloa"
+        },
+        {
+          "title": "Hugo Eric Flores ofrece disculpas a la población de Morelos por haber postulado a Cuauhtémoc Blanco en 2018",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbUVhY21xelJXRHk5ZUl4V0F3Wi1KR21XSzU3TWlNc2l5eHVoak9fQWxVb0hDU3BOSXhYZ0N4Z1dGMkZFc1VuLTcteXJOV094dTdnTXZfYVJEWDRQdk5aU0dQS0FXQlRnajJsVTR3N0ttN09mQkg4NzhSOXlpakJDOVQzejhBTU5wb1lvLXc4bElLR01qQmJPcGtpMUVkdmNDZVd6cXh3cXJieENxZUFBc2FKTDJFMjBXQkVydi1vbmZkVE8zYkhaRHNIWDNvOE9OeXZSOUwyX25RWk1mTXh1eC1tSDLSAf8BQVVfeXFMTlpFb0g3MVJtdEZJbU9IVHJlN244b04yMjlNcHVDMHd6M0ZlWnlkX3NOWWo0OHZnSWl0WmhQeE1rRGdlZ0VmSXZPZ042b2w3T0x5SkVHR3pOay1SYVVMcHVBUThaSTBwemxGdGVuQThlR1kyMHhPbGhEbkJ3Qm03TlU1MUI1TEQ3T1NhX3FZSDkxaHZ3LURpMHY5b21tRmZkOXpLT01qUVhRYWxSWHNYREtEQkxMdVNkMFdYUDdobUtMMFZRaW1uNmgzRHhxbTNNbUpQaEItNVFLT0pHN1NhYmtHSGp1SzNRaG83ei0zVFZxMDcyVGNPWndKX0xRbjJn?oc=5",
+          "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
+          "description": "Hugo Eric Flores ofrece disculpas a la población de Morelos por haber postulado a Cuauhtémoc Blanco en 2018 Infobae",
+          "source": "Infobae"
+        },
+        {
+          "title": "Hugo Eric Flores, el ilusionista",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTZIdC1WTVNMSEpaVjBZUjlheHU1S3JzVnVreFVRSWhPUmFlcXd6amh3UXdJS0dyT1BpZ0tpVG81RFJVeEM2N2lmUEhFS0F5TnViaHlkcVhJY21BYUVrNkc0ZDBHdUt6Wkc0d0pSSTNyYnd3Q3BKSDktWkJIUEVkWFR6NG12UVpVcFJMTmJR?oc=5",
+          "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
+          "description": "Hugo Eric Flores, el ilusionista La Jornada",
+          "source": "La Jornada"
+        },
+        {
+          "title": "Conceden licencia por tiempo indefinido a diputados Sergio Mayer y Hugo Eric Flores",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcWk3Tm5hNnJUMXdGYm80QUdxU1lFcExoWHFnTkN2VFF0RzlNOHA0eTBOUjFqTlNQSUVTRmRwTGFWQ0hFRVJVdEQzVjdCNkd0a0MzcEVvcTV1dFFsOFNOSFZPNmRDNWh1V3E2NnJZS3o1RVIxQkNiTGR4YkREMGxMNHRNZEg3SEJvMVd5bmZvZW1XdGlpN3QyWW4wdFdaZUg1Ni1IbXlLdkRjT3NDSDlWNHRFRi1HUDBWa1IwTmViakhGVmZFNFU4dFE3a0s3UHZHNVdBZVNwMXpfU3F4QWtYU3FnNTdpbTdVNVNCRmpDTWJGeUY5akRmRjlPOA?oc=5",
+          "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT",
+          "description": "Conceden licencia por tiempo indefinido a diputados Sergio Mayer y Hugo Eric Flores Senado de la Republica",
+          "source": "Senado de la Republica"
+        },
+        {
+          "title": "Morena justifica el doble rol de Hugo Eric Flores como dirigente de PAZ",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DZy1qN2xJTWR0MWViUkhsZW5YTHJhXzI5RF9NazZwd3lKOGdUYXlUajVwQkF6NERYX204LWNFZUtLaERrN1AzYWtOSW5DZ3BvOGstNkVFOXNGeHROZGpocXNZRVJab0JoUUJ1WG5kd0xFaU0zVUEwSzFxbmQ?oc=5",
+          "pubDate": "Tue, 14 Jul 2026 07:00:00 GMT",
+          "description": "Morena justifica el doble rol de Hugo Eric Flores como dirigente de PAZ Grupo Animal",
+          "source": "Grupo Animal"
+        },
+        {
+          "title": "Hugo Eric Flores deja la Cámara para dirigir a su nuevo partido PAZ",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUlRWUngtblNkSHRrS0V3SlhZRGNNZjd4UXp0XzJpajRfSS1lbGRwRi1uNVVuWmNCcVB0anN4MVVJY2k2Y2c0UU44cDluQkJwVFN0N3VQMDdkMXJtdldKOUMwM0ZnWlkzQjZGbnZtZUhadnJCRG1MNHQyNEVRQ21tZEtMZHFRbnZ0?oc=5",
+          "pubDate": "Wed, 19 Aug 2026 07:00:00 GMT",
+          "description": "Hugo Eric Flores deja la Cámara para dirigir a su nuevo partido PAZ Yahoo",
+          "source": "Yahoo"
+        },
+        {
+          "title": "“Hice lo que pude\", afirma Hugo Eric Flores tras no lograr ningún desafuero como prometió y al anunciar su solicitud de licencia",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcXdIaTdYM3BhWVdYWjZZSVA0RjNRdU1XMkc3RW5RYjhDallfaHJhQ25qeGVXT25xb09RZnEwSjg0OTZzUFllRk1BRlRtaVhDYXdKSGlKd3Z0V2lycmp1dXZBa05iY0pUSEJ1T0VsQUhGTWcxUmtLUmNQemVnbzBDS3BVeEZjeHRidS1JS1VkMXdXb1hzM2M4bzJYdEFjR0dOT1hmcmNzZ3gwOXlyV2pWeXpDQ256YXFGWFRraDhFOW5GRGp6UkJKSEgtbHh0VTJJLXNReWFsVFFtWUhVbk9UUVp5UDZpWENnc014VG1ZZXoxbGp5b3NuU3NSTTNsd0cx?oc=5",
+          "pubDate": "Wed, 19 Aug 2026 07:00:00 GMT",
+          "description": "“Hice lo que pude\", afirma Hugo Eric Flores tras no lograr ningún desafuero como prometió y al anunciar su solicitud de licencia LatinUS",
+          "source": "LatinUS"
+        }
+      ]
     },
     "donald-trump": {
-      "updatedAt": "2026-12-28T00:22:50.871Z",
-      "status": "error",
-      "items": []
+      "updatedAt": "2026-12-28T10:30:26.366Z",
+      "status": "ok",
+      "items": [
+        {
+          "title": "Ataque de Donald Trump a Cuba deprecia al peso mexicano y ‘tira’ Wall Street: Así reaccionaron los mercados",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNajN0bGJYbXpreTdpdzZ3eXE2SkNuXzRxTGRlb0lXTEl4SGRSVERYaEttNlhtdEJMOHoxSGE1a1VMMFFhQ1NTRVcxbkxOMjI1NndCOU9EalFnczVJeTVtbnZaRkxXWi14Mmt0V3JSbm1WTXRHTllGMm84UG5obXlOWDZSMXpCb3BsSm5YaEpkVEMwUll5aG8weEppZkhORnpzUXdXN2J5LTZ6d3lGWG1Gd2NfaTdMN1lFNDNWMnM0VGNDQ2doZkh5MXpvaw?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 08:21:16 GMT",
+          "description": "Ataque de Donald Trump a Cuba deprecia al peso mexicano y ‘tira’ Wall Street: Así reaccionaron los mercados El Financiero",
+          "source": "El Financiero"
+        },
+        {
+          "title": "AMLO pide a Trump no invadir Cuba, mientras Sheinbaum reitera el rechazo de México al uso de la fuerza",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZEg4U1ZWc3pMVUJrWThxMjBuZ1N1aTFLN1ZaMzhiU2xVMm5uR2FFTV9QRzNmaWpSWmJsb3hMU01jSVNzakV3Z3BESFdLTUpiWk45NGl4Qnlsa1gyNXd3MjZfcm5QcVR4MkRQLWRmczlHRTNqS0YwVDkyRmdPb0k5cHhvVHRpbU1fMHpiRXM3ZFlTcE5BMjdVOEpOZ0toQdIBqwFBVV95cUxNM0ZpdE5DcWtqWUFXb2FsN1FuUHZ0YU9sbVF0Q1VUSG1vcnp4bVJTdlZuOG50Zi1qSEJFa2pwSFhuUWhRNGVzMjNTRlBkZFRodmRsajd2dVFSRV9mUHpmMWxINi1pYlZhYm81czAzTFIyQzhQYnpBQVR5VEZzNXZGVXpqZEJ0OUYyazNYQUVRay1oRzBReHJTclN6WC1qTE00cC10SU5JeHVBems?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 01:23:00 GMT",
+          "description": "AMLO pide a Trump no invadir Cuba, mientras Sheinbaum reitera el rechazo de México al uso de la fuerza Expansión Política",
+          "source": "Expansión Política"
+        },
+        {
+          "title": "AMLO reaparece y pide a Donald Trump no ordenar una invasión a Cuba",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTFJlTUsxRHBMUk5PazRxcFMtLVZWYVc2eXZ5S0o3YnJXYmctNEFXNzh0QURfSFJUcDk4U2pxWHJ1cGg0R2g2WTN2d0RJWXM2MzRMSXdHUnJBTFBCMEw3T2o4bHkyT19LMkg4X3JKcEIyVm1uXzJ0QjR4UlMyOTRqZVRBWHh1LWZFNzMxeHAzSFE5Tl9CdkMzaExrRkR1cTN0cmJ1dl82ZHRFelFYbzhvUnBsSDdxdHN0cWNVVw?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 01:28:44 GMT",
+          "description": "AMLO reaparece y pide a Donald Trump no ordenar una invasión a Cuba vanguardia.com.mx",
+          "source": "vanguardia.com.mx"
+        },
+        {
+          "title": "López Obrador reaparece para advertir a Trump: “No cometa el error de ordenar la invasión a Cuba”",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbW9PV2I3cnRLTnBTR3ZQRlBZNzdfLTZNa0FRN0h3TDVKd1lXUS12bnFnMGY2TlhhVmt4aVdqMWVEWjlyNkdtN3RBT1l0YUY4UzcxUE8wY3hNNUNWajVKLUNkZ0dJSDJBUTFleVN5Q3hmMGItMmxCamJlYkU3dEtDRHRLTGUybGYteFNKalRaSnNqRDRmYnpLaHZrVzVRWTd0R1VPTUhucFVybVhEWTlnbXpkTEFtLUtlR1RsOThGX1hFMEk2NTczT1ZmNlp3a01rYmfSAeYBQVVfeXFMTXB0QmVMSUtxY0xaYlgtTV9vOXlYaGlJSDN5UTlUV1I2MDk5MS1BMHF4am8yQ0lTZW9aSks4aFk5VGlLX1Z5WnlkTlZtYWR2NzVLaHZLMDczajBsd3duOW1GcjB4aFM0RGNWajZ1S2FvUzdrbkh2SzZTWC0zMWNrRENaclVCcnhOM2RXREpDSElDSkdlSDRid3lOZTZrMkFRT0t5ZmtOWnA4RmoyNFUwZlYtSEtTX29QejdCMWhoY0gySXR6MVdvaGl4SkZEbHBNS2I1eUZYczJ3NmM4NGo5OThyMHpvM2c?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 01:37:23 GMT",
+          "description": "López Obrador reaparece para advertir a Trump: “No cometa el error de ordenar la invasión a Cuba” EL PAÍS",
+          "source": "EL PAÍS"
+        },
+        {
+          "title": "AMLO pide a Trump no invadir Cuba y advierte que sería una mancha histórica para su gobierno",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQanhMSHJGczl3UFFRZlBNLVBYZ3VSaGUwVkpldVhJMEpoTmxBcHA0c1ZDMjRwcWg2SVBaaS1HZDk2U01kYTZudndKMkl5b2JtNlY1THdDUnd1aTJtU1RyYlVMbWZPcjlDX054Y1JYV2k5eEhOQkZMN1l3SkhJWm9KOEtRUlN5aWU0Rmd1cEhPX2c0S1RKRGR3eEI0YVAtQ0FGdHhvdUxiTDdGLVg2YnNVMGZhYlZSRTAxeWh4OWFTUFJVZ1Nfd1lUdkRCU1BUSXQt0gHrAUFVX3lxTE9YSjduc2VxSDEwU0l1c0dGMWdkZXFLMlktUWNhdExrRXMxTnlKdTdnMUg0RUxuOEFlYjFRdkxRbUZER2ZyNTF3a0g0Ynl3M2pVNkd2MWJHblBSaEEwcTBFVjg1cUFNRk9rVmQzREhNWEdTYTNEUzR0TUlCWnZHb3hoaWpOQlJEUWg2cmp6QzFUTzdXTHpqamZmYUY2SDhHZG5KMGdMR0puM0JFTGlmQVpGZ3pBLUhsOEw5T3RfbEFoNkkzU2RWY3NEd01aN2taeERJNUN6QjBqaFhuYWlURFBPZnhfR0JDNG1FamM?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 00:58:00 GMT",
+          "description": "AMLO pide a Trump no invadir Cuba y advierte que sería una mancha histórica para su gobierno Infobae",
+          "source": "Infobae"
+        },
+        {
+          "title": "Gobierno de México rechaza “uso de fuerza” en posible intervención de EEUU a Cuba",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOUZqamNLY2kwa0FSUjFiV2lVMXpSVXJnMGRjdUZyVExUb3lTSVY5aTFqQUwtX3VGREkyNmd3azdaNXBjS1NkeGJkRFpWU0djSGs1bnp1R3lwY2I1TWxvZjlQYzh5VktfUU93U1RKc2stQndsMmR5OTl4UTB1QUdTZzQ1Njc1enMyM1NXSHExWWJtQnhzN182bm03aHUxMllQbFR2MUREbER6LUFwd1UydjdfWUhkVUwzZkhQQktfd9IBvwFBVV95cUxPSkpHNnNVY3VkRUFlc0pyWkU2UFRWZ2M2a2Z1TWthSGJfUWdyZXdKNmVidGxRSlRscUU4SVBHMHMtbXVnRTVCdkJiNjlpXzFLOFRRd2FYRWxDMmRzU0VPUHZneXh0dTQ0VmVFbndtY2wzLW1lS3BpYkpKQXBvbmhCa1FMM0Qzc0QwcWItZ2N2VmVGdUV3RVFHZWpPS2JkTTExTEF1SmJPMFlGS0xtNWZKaDZienRibHNlaTRUMFlXNA?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 19:54:53 GMT",
+          "description": "Gobierno de México rechaza “uso de fuerza” en posible intervención de EEUU a Cuba MARCA",
+          "source": "MARCA"
+        },
+        {
+          "title": "AMLO pide a Trump no invadir a Cuba: “no haga caso a resentidos e insensatos”",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdVVUSWcydmxGOXh3UjdodGZtcV9ZOVAzQU1CM1dKQVg1ci1yVllud21iSU1rOU9TNHlDYkRPUmFVZjZvckxYa0tVdHMtMF9UWG1IeTB3MjBqdExHdXAyRjNiamtwMmJESjhzR095RzBrY1dZOUY4UUZEeFY2MmhfVDV3V1IwWFlyeHpLRW1oU1JWQ3djeTM1M3UydFMzbF8xX0lKRG9TUXplNmFQVzVDVWtRekU5ZDI4eGhXTjNkNzA?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 01:07:14 GMT",
+          "description": "AMLO pide a Trump no invadir a Cuba: “no haga caso a resentidos e insensatos” El Sol de México",
+          "source": "El Sol de México"
+        },
+        {
+          "title": "Trump buscará intervenir en las elecciones de México en 2027: Mike Vigil ¬ ENTREVISTA",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeEpFYUI2Q3dZOEhwUUw3VUVNZ1FDUGxVaXBjZ2pyc01ITmx4TzFfb3ZSS3pZOHlROHAwMzBWS1pRRzE2ejR0WXd3dXVpUzQ2dENNQU1TeE8tQ3hqX1VpT3FwYTI0ekxtMWN6VVYyeEp2M0RlM0xSUVVkSEM2bmpUbkVSWmUwMnEwMFAyZ0xNdTd2ektTMHBsT1R2Zjl4TWVWUUxKMkZLRnEtU2UxLVRjaVF5bWtod1pm?oc=5",
+          "pubDate": "Fri, 25 Dec 2026 06:05:45 GMT",
+          "description": "Trump buscará intervenir en las elecciones de México en 2027: Mike Vigil ¬ ENTREVISTA Sin Embargo",
+          "source": "Sin Embargo"
+        }
+      ]
     },
     "marco-rubio": {
-      "updatedAt": "2026-12-28T00:22:58.062Z",
-      "status": "error",
-      "items": []
+      "updatedAt": "2026-12-28T10:30:26.800Z",
+      "status": "ok",
+      "items": [
+        {
+          "title": "Marco Rubio responde preguntas sobre México y Venezuela",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVW8xYjJrbFNSRGt5RzZwZDJzazZ0WGVBY3lPU0F4aHVBOVpsZElPTDZtQnRwdWgtVGZlcXFsZGktNDRJczhZQnlFS2lfWnJrSlhtSmgwQ2tBZWx1TWZwaExlX2REZnFpTEQ1cC0wTmUyU3BjM3JEOGlobHlCbFVyUlBQbEo2M1JHWWZIOGo4LW1IckNZNFdybFpHZTA0cTRRX2lhaGwwX2lVRW9FQTZiOWlKNGVoRThKdUJ1V3lheXFGTjJ4bzBpYw?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 02:41:12 GMT",
+          "description": "Marco Rubio responde preguntas sobre México y Venezuela Telemundo",
+          "source": "Telemundo"
+        },
+        {
+          "title": "Marco Rubio advierte que un cambio en Cuba es inevitable mientras México exige diálogo diplomático ante la ONU",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV3ZJdlB4UnIzNUxOZnlDRFVCN0pvOUNyQ1RoSlR0azhETlY0Vk9Memk3bEp1czZXdE5TSG02dldIemhMRnhlamlwbjJHOG5WLXdtSFQ4VndTaEw0dzNKUlBNcDYxMjc1WUt4blFvdk1ZWFhld1hfbThNMW9qQl9lVVU1TzVDdXIwckwzaVZ6X0NqTTMyUnNkTThMTnlDak53bE9oNmcyWnU?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 20:04:10 GMT",
+          "description": "Marco Rubio advierte que un cambio en Cuba es inevitable mientras México exige diálogo diplomático ante la ONU TV4 Noticias Guanajuato",
+          "source": "TV4 Noticias Guanajuato"
+        },
+        {
+          "title": "Sheinbaum responde a Marco Rubio: “No es cierto que la delincuencia controle territorios”",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa0tUWm1JUHFGN2p5a2o3SExPQzdJWkNTUlUxY3JzQ19MVzdLNEtBcExrSkFfN1pvVUpiOEJMQ0ZiZ0V1WTZDZlJNcEtQNlZLSlBZUXIzTjdFNV9lTVFjR2JIa3ZXQ21pZ0hJaktkcjhkekppSjA5TzNHcWVaNHpYdGVadjByeUFiZ2NKbmR6SE9vQ2RxOEJsdWRwRWlWX21BeWhsNjdYUlljT05vcG44aC1ZbHhXT0FDWlgtMUlQN3hHSUlMcEZn0gHbAUFVX3lxTFB4RDRDMVdlUHpScjFRLWdaaVNYclAyYlNQdU1zSG1SWDBKWEJkb2UtUTY3bjdVX1JGZmY3YUFsckVfQUs0NGhDclFsR0FSOVN5ZjVNVGxOM0F1NW13YWNET3N2aFV4RkduSUlJOGppek93UTFSVG40eWtmd01rN2cyUE1HUnpnbWQyemQ1b0ZLTXhSRE95bWhscHJZR0tWeHJTQUVhQUstRHdIQVlWV3J2b3d4cWZrY2NubTdTd2tGc3M0OG9nVGRkNkJFcFJPSk0yNmFET2Z5TVQ0RQ?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "description": "Sheinbaum responde a Marco Rubio: “No es cierto que la delincuencia controle territorios” EL PAÍS",
+          "source": "EL PAÍS"
+        },
+        {
+          "title": "Marco Rubio: México no hace “lo suficiente” ante cárteles; destaca buena relación Trump-Sheinbaum",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM2t1NU83Z05JU18yQzBkWHFONm1vRWVZaFNTTTk4U002RjdkY0xWaXpyMV9jSFVteUNwb3BTTzV5cVRpSUdIellvdjhER0c5akdueWxnZFlyYjdYeGY4Q00wVXF4ZTNSdWh6RnhGQURTQ3B5WGx1RmRxUF9wWXlhbkJheG1ibXVGVWV5ZjJxT0t4aUI4dVJkYXR4RVpZRDA1alpHLXU3OVdZb3VLSnFUc1BETTRiLVp3Y3FtTDJsbm9hVFFCdXJDblVMRUNJMWczZUhCelR1UHhVQjF1TmhyYg?oc=5",
+          "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "description": "Marco Rubio: México no hace “lo suficiente” ante cárteles; destaca buena relación Trump-Sheinbaum La Jornada",
+          "source": "La Jornada"
+        },
+        {
+          "title": "Marco Rubio insiste en que cárteles tienen control de territorio mexicano",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFBQaVVwUkZtcnNHZTBpcjlLMkhxQkppNGRzbTZCMkpXVWhESTg4NUllUVlmRkJDSjdjazUxWGMxdFo1M0VGcm1Bc3ZfVDNUdy1QeE5BNEdyck5pRU1Ec0p3TkE1TThfMGtTVGtJcXpIV0FJdGtMa09Sd1JmNUV4UW1lM1FsLWlReWpPMXkyMWs2eXVlOC0xaGttU1dHTlFoTnZwVy00RldDR1dVVDlaUTlaYmx5WU1BRWg2SkN0UDZCWEHSAcgBQVVfeXFMTkhYbkQzMnFUZE0wQm1xTkcxaGp4WU9Fbm05RnM4NGVDaEYzQXVvZUFURjRMZEwtMC1VYkl3elFKeTd6Yno0b1J4QW4ySXBMNUV3eXlNQ0VPb1ozcEJ3UzA2NXBocWdZWUIxSW5YQUZwZjA5LVRXcGducEthSWZWVVlWa0Jpb1cwQUl6dEpPRE11MmF0Mk02Z1VJa0dTVHFiT3JaSEdRUkhuS1dWNWhPVGxoeUJjNGZqaFhzV0I1MXJMRFUzaGFyZS0?oc=5",
+          "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "description": "Marco Rubio insiste en que cárteles tienen control de territorio mexicano El Economista",
+          "source": "El Economista"
+        },
+        {
+          "title": "\"El pueblo merece libertad y prosperidad: Marco Rubio reacciona al ataque de EU a Cuba",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOEp0QXRFOVVWM3plNVk1eXJydkhqRFN5OHhnSHJqcVYxQ2E4RnV0MDJLdmZVRzE4d2k1S1BlTUltcFhxLXE0UXNNOHUwMlhHVjg4ejlMYlY0bllvZmZLaG1FN1diRFFuaWFEVUtnRHBOQktUTEZwb1V0RkJ5c1ZJcWV1TVRES3E5Q3g2aUJNSXAteVcxTC0xMmRwR0d5TGZYMG14aHR2OGt6ZWltc1hHM3VhNWViS3VoRDkzZkNQYWh0QmNHeTRZQ0RHd1hTWUdWV05yZTc5NElVRnYyNEE?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 08:19:25 GMT",
+          "description": "\"El pueblo merece libertad y prosperidad: Marco Rubio reacciona al ataque de EU a Cuba El Heraldo de México",
+          "source": "El Heraldo de México"
+        },
+        {
+          "title": "Sheinbaum rechaza versión de Marco Rubio sobre control territorial del narco en México",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWWItYUNjZFdHTHRMcC16Y3JDQUJkV1J1TE5DR3FpQm52SVJpdjlzSGFCaUdNQmdFd1d2ZmZCaUU1V19qUEllR0hrLW9ZQzFDUTdiRkxQS1F1TkgtSTZXVng5VktQcFFlVUdpcTRnN0Z2ZGUwelRhSWV3YnVKYUlkQzZzTGFwWlcwM2owZHZ2Y25RVlJ2bm9CU3VYY1Y3bENiam9NS0pkUE1ua2RsMWxrd3lNS1NFbVFIeEZDZm1TdFhhTFdQOXlmVXQxdW56MWZscXlqYkx3YVBjQdIB9AFBVV95cUxNMEVFTTd0cVBhNkFVSFRWVERpUHRaWTdaRFJkcjg2TFRKQTJyMkU4bm1TNTFnMmpLcHAzdzNEX3RLVWJRclNhbGNDeDloNklYVlZIRUc2OWhaQXZ2VHdUcHRGeEVQZnA1OXpTNUFkVi0yeXJSc1VGU0docUJqN2ttcVZhajJaR2tRWkVGY25ndE1iMEJudU1pS1hkSjd0VVZTa1V4T3R2TGFmNHZTZTZJTGZSXy1TNjNVc0tBVTZHajJXdXJoTFJhMXFWUXlvZVZvWmx4d2ljNnktWVROeXJfY0oxdEw3RUloWkhDXzBBMldhSFpo?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "description": "Sheinbaum rechaza versión de Marco Rubio sobre control territorial del narco en México Infobae",
+          "source": "Infobae"
+        },
+        {
+          "title": "\"Tendrían que reconocerlo\": Marco Rubio insiste en que México está controlado por los cárteles",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd240ZVVHbWVqdWVpVWhvaUpNN3BDOUJjTVRJNGFRLVc4eVByeTRXeUk1VmZYTDhUc0Q4SGdiVlZuRkdUaHdVb0FqdFVEb1p6T3BrendkWTVwZF9la0Qza3AzN2ZWblNTc2JGOUl1VFZLN3A0OXlkbHppalRCRTBPU09aUHlYNS1HUGV2a0k1UGxFSVFzTFRUZGNNOEFiX2FGY3ZTYzRKdi1aaHplYlVpQg?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "description": "\"Tendrían que reconocerlo\": Marco Rubio insiste en que México está controlado por los cárteles López-Dóriga Digital",
+          "source": "López-Dóriga Digital"
+        }
+      ]
     }
   }
 }
