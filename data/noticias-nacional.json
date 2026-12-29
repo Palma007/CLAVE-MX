@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-29T05:04:56.302Z",
+  "updatedAt": "2026-12-29T14:05:42.549Z",
   "sources": [
     {
       "name": "El Universal",
       "domain": "eluniversal.com.mx",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "Milenio",
@@ -59,13 +58,103 @@
   ],
   "items": [
     {
-      "title": "Ven gas e intereses energéticos detrás del ataque de Trump a Cuba",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcEpRdXJWWElYLWNhZEZZTWp5Rk9IcEpKbTA4YXVJbzlOVGpMVUwwYUttZEp6VFo4RmhiUWR4TEdHb3VmbTlzM3NGS1lwTWN6bDJlRWFsSnFGbWxaZVZGWWlMT0xRNzIwMHBRdHJKLWE4VVJSTGRrV2NpS0owc0ZQMVozNWM2Q2FTcmQzWkc4aEpVWVp2TVd3MEo2WVZPdkc2cTJCWkdDZURMdmRSaUJMVFdpaHRsUXVzQngzUG9GcVJaZw?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 04:16:19 GMT",
-      "description": "Ven gas e intereses energéticos detrás del ataque de Trump a Cuba Proceso",
+      "title": "EN VIVO: Conferencia mañanera de Sheinbaum (291226)",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSlZ6YzlNNks4TU1BQ0xqcm1wenB6MDdJeDZlSHh2SlZRV014SWZiQThSOVZveVdMM2NBeGdoXzdnbjRQMUhpLXdpWkZ1YnBkOTZ3VVV3MXpidGE1Vkw0Q2hNZ1RsZ0NsZ0xRTmtpM0E1WUotWTYzY2ZjYVV4WUpLak9hV3lMOXg1WEhobXFXdm9hcXJlZU9kU3pGaU5pcjJrRVJxTVl6cGwxN0U?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 13:29:30 GMT",
+      "description": "EN VIVO: Conferencia mañanera de Sheinbaum (291226) Proceso",
       "source": "Proceso",
       "outlet": "Proceso",
       "domain": "proceso.com.mx"
+    },
+    {
+      "title": "Ataque a Cuba",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDZXVuSDQtVmpBRGVCblpUWlplSGM2UXRlNVdUTTNTNXd6SWRrbzd5NFJLUTY0dUp3cmtkVkRRQTIwRFNTNnk0WkJ5MlR6ZjNvbGFyd2E3bnhCV0Q1R0FIYlJPaV8xSUtN?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 11:09:52 GMT",
+      "description": "Ataque a Cuba Reforma",
+      "source": "Reforma",
+      "outlet": "Reforma",
+      "domain": "reforma.com"
+    },
+    {
+      "title": "Sheinbaum y Cuba: seis años de contratos millonarios por el envío de médicos a México",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVHBYdlJMMHlJOFhwTnBIMDFyb0FqVHhIR19ma2JtMFZhemJLS2h6WVY0ZTMzbG5hOE5GSUZxLXRpa1oxQ09JREN3WF8zUUNPUVJWN01NNEVhV3RfbEk1d0dOdHd3MFBORjRXd3d5YXk4V2VDdWh1T0paTGw0aXpDYmd1LWQxWlMxM283Nkk2NXZmb0RhdVRiTnM0Rmg1QTJqdmEza05tLUtmYUJfVzQw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 11:00:00 GMT",
+      "description": "Sheinbaum y Cuba: seis años de contratos millonarios por el envío de médicos a México Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
+    },
+    {
+      "title": "¿Gasolina para los Castro?, escribe Luis Cárdenas",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWDVGUW9ESHd1THJJYmNPMTl3NllMNHprUm50NUNpSF8yWnNJQWlxSzVlUVV1ZFU0LWs5UFBLN2FCQnptQ0FIZFFlQm5JdmJROUtFM0RDYjh3RC1kWnVJVXQtenZtWkt3djdnOVdKeERQYXVtQXFpWm5xZktoTlgtcUtXcW4?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 10:20:20 GMT",
+      "description": "¿Gasolina para los Castro?, escribe Luis Cárdenas El Universal",
+      "source": "El Universal",
+      "outlet": "El Universal",
+      "domain": "eluniversal.com.mx"
+    },
+    {
+      "title": "Del impacto al silencio: dos años del colapso de la ayuda global | Artículo de Gina Romero, relatora de la ONU sobre libertad de asociación y asamblea",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOXzFwbE94ZHZhbkp3R1R5TTlnNjRIcklKaXQzV2d3bF9jeGxiYV93Njh0M3ZWcy00M3gtVEt0ODdWR1FvTFVZVGxsSnNRT3NYRkVzbU9GRUdrcFJUY1NsTUtPbGxGWlJ6cjdidjVmTmVvTWt0UTBFc0hrcWNsRXVyRlk1ODNQYXFPSlNxMU42aGVqLUFER2ZYSHJOZGtjbDdNYW9oY05tWnVYRWpIZUJvYk5DMHlkVEJwRTg2VXpBTzRYUkk5N09KNU5RbFhNZWJsdjNiVkptNGhJSXFiZ3gwNW9rNV9DOUNWczA0UkdQOTFwNkpHWlIzVkluc1Fldl9CZEI1M0dlbDZETjhTQlVWcE9qNzl6ZUU?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 09:13:00 GMT",
+      "description": "Del impacto al silencio: dos años del colapso de la ayuda global | Artículo de Gina Romero, relatora de la ONU sobre libertad de asociación y asamblea Aristegui Noticias",
+      "source": "Aristegui Noticias",
+      "outlet": "Aristegui Noticias",
+      "domain": "aristeguinoticias.com"
+    },
+    {
+      "title": "Asesinan al ‘brujo mayor’ de Catemaco, conocido como ‘Unicornio Negro’, y a su esposa",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnIzbXVkUW9VQVNMc3FTVzNYanBndlkwbE12RVBXZzBmZ2JMLU9tX2RNVHR2NlNsTXg4dUIySzF6Z2wwRU5sZ1BPT3o2NGFlbHpvODkzRmRBd2lzVVNlVTM3NzItZk5UeWk5TGZFLUt6UElBb2x1SVAxSm1zS0MyWjVhN0pDaDJwRlZHRTBOQzdNMm9JdGZEdEVoSDEwbG1mYVJsOVJpM3BLLXZoTkNlMEd5SklBQVdaT3pfSTh1Vjg1Y0U?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 08:19:00 GMT",
+      "description": "Asesinan al ‘brujo mayor’ de Catemaco, conocido como ‘Unicornio Negro’, y a su esposa Aristegui Noticias",
+      "source": "Aristegui Noticias",
+      "outlet": "Aristegui Noticias",
+      "domain": "aristeguinoticias.com"
+    },
+    {
+      "title": "Deja 18 asesinatos jornada violenta en Sinaloa",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa0xhU0JnSG54TGh3VEswVXZNblBZRFRMNjNNUzVfNXVGeUJMWkxqMnFCM3dqM1FCcWp5eTR0Y1JDeDhhZkJReHZySkgxOW4xanpxcmdaaTMybEdodmVJWlZWNjN2VThBUkhVNkxYdmJGUjI1X2lIS0VVbG1yLUdJbmRBbHBYVGM?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 05:50:34 GMT",
+      "description": "Deja 18 asesinatos jornada violenta en Sinaloa Reforma",
+      "source": "Reforma",
+      "outlet": "Reforma",
+      "domain": "reforma.com"
+    },
+    {
+      "title": "Asesinan a tiros a \"El Brujo Unicornio Negro\" junto a su esposa en Catemaco, Veracruz",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORzJrVVZZbm13MW1rNk9BSHRQZG16dmh4VVVPUHhTdGRmaVFXVzh3azUxTnpvQ1NNbTdnN1ZEczNBQ2kwVTMwaWJQZERKck1GTkFwRS1yRHROdUZIVnlkZm9iZGZfREQxWDdsSHIwNzhSQ2tVMFBkUU5JU1hiR0dqVmRSMjBtMzNRdU9TMHpwS2xpenIybEd6WUpid3FSdTRKal9SQ0lHdnNxSHFXRXdMckN5dEljdURReWZqLVo4eWtKa051aWdCZEZpem9TOUctT01UR1Q1ZXJVdjNPOTBTZVhnR19NMVnSAfsBQVVfeXFMTkMwU3ZkWlg3d2FZWlQwc19lbHBIajBJUFNCNjEtc0ZjaEx3Q2RHQ2JBcVp2WnZxVWxLeVhtX28wVDV2MnZMcG9hUUktdzlFQTd3Z0JqQTdrT1UtUXNIQTlpdHJFZXFBeWRDMlYzcjR1WUtBOTBUV3k1VGJJaTZBbkt3aFdITlpwa2t3bFdfcDhHSjdjQTZwUnU4bDVIazhHR0dYRGQyXzhFa21BMXh4WHBWT0FLWHNFZWpRNUFscWE0UnhxbFRsMEZCanNqdXFMSGZOdzdyTXZNUWg3aVh4Uk00WmdLZzFGS1Y3eHViSVN5TURVSWtXSWc3b0E?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 05:30:00 GMT",
+      "description": "Asesinan a tiros a \"El Brujo Unicornio Negro\" junto a su esposa en Catemaco, Veracruz El Universal",
+      "source": "El Universal",
+      "outlet": "El Universal",
+      "domain": "eluniversal.com.mx"
+    },
+    {
+      "title": "Asesinan a balazos a “El Unicornio Negro”, Brujo Mayor de Catemaco, y a su esposa en Veracruz",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWnY4aEVzS0dRMklGVVFLaDZuY0ZYSm90bEZ2MXpOUHFDaFBUZjBCYmJiSi1MNWhTQ3RRalNZOEstLXVPZFQ4VzZ5a0hoZTA2TC1BV2hWbm9KZWdiUWZjamZNWVlXenJOVG9NM3M5SWpwTkVjLXFaZ0YwYlR1YkZGcXJHNXRIYU1kSzJScWNrUHdRVU5MUnFMcFpCSzJCZjNZU0JKWEFMSHN6VFJmcmFtdUM1WXgzcVJ0dXNIdlE3eFZURXdhLVNZcl9UaVNBN3lpYXN2RVAzWUF2NTZGY2Vubkt4YW9oS216Ukg3Xw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 05:19:24 GMT",
+      "description": "Asesinan a balazos a “El Unicornio Negro”, Brujo Mayor de Catemaco, y a su esposa en Veracruz Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
+    },
+    {
+      "title": "Paco Arias, Dulce Gipsy y otros creadores de contenido despiden a Unicornio Negro, Brujo Mayor de Catemaco ase",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ0VFTk1zWEM0MmxKQ29mSV9HeFR1LUpEa2dZT0FqbTRWUnJieW1XWUt4djJtcHRBTDcwamN4YUpoS2k4S2V3bWdTWGRtZm02Qk1sT1VSZ3pWM0cwaEIzdGhPVHlsRUZmSXVUMWdtbkdKcVFLTW53NWpOZlJSS1FqaExZU1VDT0NYX3VmcW10eWRiQUV2OE02c0FkWEdrMlUyZ29vNWQwVUNTN21EbG1nZDM1RnRmd9IBtgFBVV95cUxPWjV0aDNUM2xicXdQTy1TbDFmTmdyXzhwS2RrXzdYZjh1N3JiOXZsVnNrSnNXVkE4cTk4cndwNHRab0IyM09XZnhhcldXc3pRc0ZSa0F5Rm1DaEtyblQ3dms1REd6cndGd3pDXzJBTDNTLUNCREJpWE1TZXJFQTg0RURIeHA3ZnFPMHVwcjZ6NnlFUEFxZmhFQ0hlUGdkZFo1LWp6XzJSeDFBRjQ1SzJ2VDZXT200UQ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 04:40:00 GMT",
+      "description": "Paco Arias, Dulce Gipsy y otros creadores de contenido despiden a Unicornio Negro, Brujo Mayor de Catemaco ase MILENIO",
+      "source": "MILENIO",
+      "outlet": "Milenio",
+      "domain": "milenio.com"
+    },
+    {
+      "title": "\"¿Es mejor ser temido o respetado?\": ésta es la ÚLTIMA publicación que dejó el Unicornio Negro, Brujo Mayor de",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGp0VzhvTjN2TF9Ea1dRcm5DWHdXcG9WeVFzR1cxaWJDZGZKRE9MTlNIRnpjcl9aUklqSjl0aGVnZzdNbXd4VzhyajE4Qm9EdFhzRXVLelZoUlRqRnVHOU1DNE5rcHR0VXFFMGVhU2pLWFFoMi1DX0paY2V6SnZPeU00cFpkaldNd2hlNGNvRHBNOVF1bmtVSHRn0gGaAUFVX3lxTE9XTjhBb19hY2lhaTJoMFU3NnhNN0VMU211WDA3WHBCTGNaM0Z4ZUZqMWJIY3plclRiOTNOck9JR3ozNFVrV2VfakotUElPdEJfQjhhRjZZR1BEWkRwQUhQTnVwWU1LTmZRRlhVQzg4aEtOZmlSdkZRY0tHdjk3SGh4Unc2S0JJZHFmLUxvZS1nYnpob0JvQmR2UWc?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 04:10:00 GMT",
+      "description": "\"¿Es mejor ser temido o respetado?\": ésta es la ÚLTIMA publicación que dejó el Unicornio Negro, Brujo Mayor de Milenio",
+      "source": "Milenio",
+      "outlet": "Milenio",
+      "domain": "milenio.com"
     },
     {
       "title": "¿Quién es Loreni, esposa del Brujo Unicornio Negro de Catemaco? Perfil y cuántos hijos tuvieron",
@@ -86,15 +175,6 @@
       "domain": "milenio.com"
     },
     {
-      "title": "Masa de aire polar traerá lluvias y frío el martes a estas entidades",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWWV4VDJmWFVhRS1IUnAwSzlsTFhhOFhwSVpNVnQxYnVlZFIya2VtZVNRTzBrdnZTbWFHb19fYk1Cb1JqTTZDaGhYSUNPa2ZmeGx0ZXJ0RG0zVzQ2RkU4NjJlRUx0Rkp3WlktTVU2MlRub3RhSWxLMEpHTnB4UjcyeXJ5R09Xa0xSemlNdkwxTWZZa3BpTGpfcVI5T3RCNTY1Z0JaN25aaVZXeFBFRE1OakZYcGNoNk1ralVQNE93?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 03:47:06 GMT",
-      "description": "Masa de aire polar traerá lluvias y frío el martes a estas entidades Proceso",
-      "source": "Proceso",
-      "outlet": "Proceso",
-      "domain": "proceso.com.mx"
-    },
-    {
       "title": "¿Quién es Unicornio Negro, Brujo Mayor de Catemaco? Perfil y trayectoria del influencer BALEADO",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY3dNcTZXSDlJWkUwZENsVF8xbTI0cE95Nm5aWml1QVhfek04RFVkOWVON2pwSlVpQlhZYzZ0RFJyX1h4R1pScEwtMk5CZ1pmZFVvelB4T01VSjRpZGtrWUhrOEREVmVwQ2tFUW5OTjY5RnlaREhQaERmV3RtbzRtQllrQU9hRWNLZUVKLTRoVUF5eHFaV3VHMkM5T08tLXZ10gGgAUFVX3lxTE9HTHp5ckVMeE5NOFhLZnBuTnVxMzRqX1dUWk5tcXZFUFNGY19SazZ6Y3d5RzhoR0NjVzdFVEx3QmRDbVNkTDg2ZEZHdjN4WEt2Z3ktaEpSRVFFallTWmF2RlcyMlYyTml1N3lpS1FEWlppd3lqNHVDYThJMVpJQU8wdm92LWJfRzJZMFE5Y0VFUmhYZG5sUUJ5LVRIWUtBWDQ?oc=5",
       "pubDate": "Tue, 29 Dec 2026 03:24:00 GMT",
@@ -104,13 +184,13 @@
       "domain": "milenio.com"
     },
     {
-      "title": "Expertos cuestionan afirmaciones de EU sobre drones cubanos",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcGVzNDhybVBFaWthdUt0OXhqNlBTZHZHcVlIbGZVNjduSjRnZTdySEh6Z1NYd3NaSXZPX20yb3MwYkJlbTNLYlNNUU1fUThWZTBLZm5XSzM1UzZfdEYxalFubGpMQ2oyYmdnWklkM0xiT25vdkkxbmcxdDJFVnQ3MjZoUFo4WDd1Yk5Fc2JqQzJPRXpOV1oyRDNxbjN6b3AwMUl5TWZqbExLTVhaXzFmUjB2MkF0THAwNEJ2Z3FiRmY?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 03:04:19 GMT",
-      "description": "Expertos cuestionan afirmaciones de EU sobre drones cubanos Proceso",
-      "source": "Proceso",
-      "outlet": "Proceso",
-      "domain": "proceso.com.mx"
+      "title": "El mundo del futbol mexicano lamenta el fallecimiento de Ana Gabriela Esparza, esposa de Julián Quiñones",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUjRydHhpcklGMWpnRWZlMjVHSmJNOVdpNWxPVVlBT0NhUFdnTWhIMTF6TkE2MUsxenA2SFpiNmFnZ3lwNnZBVnJDNnpaTnkzajVGenZOV0ZyZEM0RUd3d2NZV1NJUTNGNzVtTnY4eGU5MHlnbjRDOWVfMVRyYTU5bTFDS1RGWGtDMHF5U2x4U2pwdUhVb192NzlBNFB2M3R1MFBGanJDNks1VnVTNll2TzhvRHJ1R3FjU3lSZEVDd0xBTW5TQ2RtVm5GVjRNUzhBVHF4ZEpJOXRLckVocVN4TmJn?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 02:45:00 GMT",
+      "description": "El mundo del futbol mexicano lamenta el fallecimiento de Ana Gabriela Esparza, esposa de Julián Quiñones Aristegui Noticias",
+      "source": "Aristegui Noticias",
+      "outlet": "Aristegui Noticias",
+      "domain": "aristeguinoticias.com"
     },
     {
       "title": "Balean al Brujo Mayor de Catemaco en Veracruz; su esposa muere tras el ataque",
@@ -122,13 +202,13 @@
       "domain": "excelsior.com.mx"
     },
     {
-      "title": "Detienen a dos cubanos en Cancún tras riña en protesta contra intervención de EU",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaXkyVHQ1cjhSY3htWThmc1hXbUlfejFRZFJoaVA5NUlrc2xpcDMyMkhXanpLVnhKejhWQUN1S2dKa05KbTNLS2RsaFY2QzRXNkRNek1BZjRHTUtpYy1MV0ExMTFWTnVsSm9zMFl6V2pyOWtsZjI1bFpPVjR1NlpBUENWLXZQSVVBSmxvT01QSXlqWlhCbGs2c2xReHFYRmk1ZUhIaGZUMWpvQnVUYzJvbU5HdUIwb0V4Nm1OUzJmWHJqWjJvTlh6VjZzNXZfcjBJOF94dDV1NlJFbVBwbi1FXw?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 02:40:04 GMT",
-      "description": "Detienen a dos cubanos en Cancún tras riña en protesta contra intervención de EU Proceso",
-      "source": "Proceso",
-      "outlet": "Proceso",
-      "domain": "proceso.com.mx"
+      "title": "Muere José Antonio Iturriaga, actor de \"Muchachitas\", \"Dos mujeres y un camino\" y \"El premio mayora\"; tenía 56 años",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOek5hcTItTk9hNWJZZXh4MW93RnFaaWNvSDNKejNOdTZFRHlCVHFrUUpuYmwtalRTTFJuVnVHbHlrSTJKYk45T0hLSWdHdWRrWWhvc1g5U2E1dW9xOVA3RGlJQjZ3Y2R0U0M1RjRUdFBuem1EYjdrRHdNXzFUYTNRTVFKLUtHdUgtd1dSclJDd05aMnhUN194dTVxbTIxUkJCWXBBOGlWM3M1d2w3RlltZVpjczRrb2dDZ0pPRDhzQlE3N1pLa0wtRTBTWHJ1YlU2X05DTUhtOGVkaHdUOUdqb1FOQWR5Zw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 02:42:00 GMT",
+      "description": "Muere José Antonio Iturriaga, actor de \"Muchachitas\", \"Dos mujeres y un camino\" y \"El premio mayora\"; tenía 56 años El Universal",
+      "source": "El Universal",
+      "outlet": "El Universal",
+      "domain": "eluniversal.com.mx"
     },
     {
       "title": "De pareja a apoyo incondicional: así transformaron Yolanda Andrade y Montserrat Oliver su historia en amistad",
@@ -140,6 +220,15 @@
       "domain": "excelsior.com.mx"
     },
     {
+      "title": "Rusia y China consiguen reunión de emergencia del Consejo de Seguridad por ataque contra Cuba",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmZwcjNOcWJWZVRCenBEVkd6bTVnT0VKQ3NyLVR5bXVKb09JcUFaY0M0cXhHeFg4WFd6X2VRQ0xHb04xMzZ6YWt3WDZwQU5vMkdmSEJ6TXgyd2lzOF81VGJRYWRhcW12a0dyc0NuRGpPVTMyR1lvSlN5RlJfTGxlRy1kOUc0OUdqRGpKVENHSjlKUkRFTHI5dWFEY3BPeGs4cFljVDRjMFhtRk5Vdlg3U1VKeDVrcUFETzhPWGdxX1dqSjYtNTZyN0VKbHZaekE?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 00:40:16 GMT",
+      "description": "Rusia y China consiguen reunión de emergencia del Consejo de Seguridad por ataque contra Cuba Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
+    },
+    {
       "title": "Los drones de Cuba que mostró EU se venden comercialmente en 195.80 dólares",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTHJNRmpvLVFueDF2d0hxbDZiZmN4aUhsODdaelRCU0FlcnZ1S1JpS0MxdmxmWTJaNjd5QUZaMTFRc09YU0N1Wm1MNTA1Y2JVUHlJY0tpSjFWTDVhTFBGc2RIZnNSelotXzdjVnZ1RnVTMWRoS3g1LXBpZkxpV210VjB4R2hxQjRWaXFtdU1aMzVYd1ItWjFiatIBngFBVV95cUxOb1JxUmdqXzJ2Nk82U0NSNlpnbGYxSm4yNGU4U0pPbUdQQmhFQnotZHNIS09JZEtfUU45U1c0MnFWVFpIMVE3NWlEYkkwWEN1bHczbDFLYnRtYmh6WF8ySkVaMko3a2psZkQ0YjQ0NWxnMmJyWHFNWkVuNmw5RjQ5UWhrOTl5T204VXpITXJlTTZqNWpVcGhfVVJobzVHUQ?oc=5",
       "pubDate": "Tue, 29 Dec 2026 00:09:47 GMT",
@@ -149,13 +238,13 @@
       "domain": "excelsior.com.mx"
     },
     {
-      "title": "Murió Ana Gabriela Quiñones Amato, esposa del futbolista Julián Quiñones",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODN2eTc3bmJFRUZ3VHVsOXdLR2FkR1V2Q2dMakFSMXRYc2ZGMDhXcHQ2M3JWRTl4VWVYWFFFblJoNkItZ0hZcDNtdm1SN2VweVk4MzNYYTVrT3ltcmk3NnpscUgyZXJkbjNQY1U0aHRJNjVPOFc3SHczaGlQbEJRa25qcHRQdXotZ1dBM1NjbV9iQ3h3eFJZamdWUmR3TzFwUWpKUVVFa2oxN2ltQjNMTFVGRTNVNzg?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 22:55:00 GMT",
-      "description": "Murió Ana Gabriela Quiñones Amato, esposa del futbolista Julián Quiñones Aristegui Noticias",
-      "source": "Aristegui Noticias",
-      "outlet": "Aristegui Noticias",
-      "domain": "aristeguinoticias.com"
+      "title": "Ataque de EU contra Cuba: Cómo reaccionaron los gobiernos alrededor del mundo",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYURxcTltTWNLeWg0QjA4OTNHSTRZUXgtNTZDVDRXemlpMVN3VDFpdkxVcndTcFV2eG8ySDRfelV1cmJpYUFOdTZuMExmT2VfYlRYY2pHcU9nRWpaZC1vYkJYbXpkaUxjN3ZoRjVVT3p4T191UFJQRUlJYzNKeklnUEtZYjVrSS1QSWkzZEJidXNIUEk1RHV0LTc4Nk9tUkdkYTJIVlNSRzd4OHVLSno3cEdMRTgyclVWcmxuLUo3WdIBxAFBVV95cUxPSTJtTklDUlIzN1JLNUtzNTlnYmJUSUhKcWN3RldGWDhqY1BEYUp5Z2RnbUkzMHZTWGpCWHZRSzlzZkxMak9wU2xpS0pqUkZ5YUVOLUlkSllqbHlpd05tWE1qYldLMzJOT2s0U0dyT0dCeGJLQ2ViUjJVVzFDOVdBOEx0NWJ0Y1d6VXBtQk5RT2xOVUV6bG9CaXdZVlhUUG9nWHlmc1FQWFVtclMyVjNjTmRtUE9HQnNoYjZWQWl0QTVTbTcx?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 22:18:12 GMT",
+      "description": "Ataque de EU contra Cuba: Cómo reaccionaron los gobiernos alrededor del mundo El Economista",
+      "source": "El Economista",
+      "outlet": "El Economista",
+      "domain": "eleconomista.com.mx"
     },
     {
       "title": "Murió Ana Gabriela, esposa de Julián Quiñones",
@@ -176,13 +265,31 @@
       "domain": "excelsior.com.mx"
     },
     {
+      "title": "Fallece la esposa de Julián Quiñones; Al-Qadisiya manda condolencias al delantero mexicano",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVWNBeFc4eXRJdy1aV1M2T2s5QWNraHFuS1pPNldxNFg0ZzFKcDlLbEpOVTNEYm8wdC1qdlc1S1VNYWRhbHJrR3BiYlBBMTRHb2FXTUtaNnBvVGdRMGFZeHJLODUzbE02NEEzdlZZZEd0ZDRHNE9OVXpScTNRVzVfdlRTYUNOS3VfU1NYMDdaR0JkNHZrUXhCR1hFdVM1UFkyMC1faDAzb2ZnWkVWaGV3SGhCUlFJdi12VVJYSkhTdGdPclRiekZNNjBB0gHeAUFVX3lxTFA4ZW9idVZmQVJOcmEyLXltYm9aTjdlR1ZuN2VLZDAwSGV4amNHR1hIS0pEX2RPU0RTc3Fxd3VHd01jcTFzOWlGbFBicFJYSFVYbkdmUWNOTTRPMjFfdllkWkkxRjRhNnZOZ0Z5RHNPaWplVTduaFk2X1dsQ24zbGdqRTlUQS13VDgwQTFhZGNBSHZBeFJKZ1MtM1pFbkg3bWtjVlJXZFFsc2g4XzZoakRMRVpLS2F2ZmtqWUI3SlRaNkVRSktVaV9ZQjB4YTVyNzRfbTN3Znl1VC1uaUVqQQ?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 21:42:00 GMT",
+      "description": "Fallece la esposa de Julián Quiñones; Al-Qadisiya manda condolencias al delantero mexicano El Universal",
+      "source": "El Universal",
+      "outlet": "El Universal",
+      "domain": "eluniversal.com.mx"
+    },
+    {
       "title": "Murió Ana Gabriela, la esposa del futbolista Julián Quiñones",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc2NGM3Z5N2RzWnByUkxLLTU5UFE5dkN2QWNtTWlHVEx0LU5lUkd3VG5IWnJpNlhqbG1Fd2dJbzdORmFSck9tbG5BaS1UUTctalY0aGNyVUMtSmlSZnFYbjdWemJuQk5VcnVIc0JIUXU0bEw1eFhrUkZXTUtHY2c5blZfTjBsVWZwc2VSUlpMQlgxV1ozMkhhbHdkT3VCeFXSAZ8BQVVfeXFMTUxWdW1ad1Z6NVd1aVdUcHUzUEFTYmFMcG9vRmtVa1hKYWtucXQ2ZnNaTDYwU0M0RG1XM3pDdF9sUUZCQlJGYkJxdW9MdktNODF0OUpIVS1ZTWEwTng4RnNRV3VfamVCQm5ObVRsRVF6ajdjX1ZSVlRyX0xjUDhqbk9qRnhDdEl1ZGFJRllmS3dJcFdvYlFIRWhsZGJDcENB?oc=5",
       "pubDate": "Mon, 28 Dec 2026 21:37:00 GMT",
-      "description": "Murió Ana Gabriela, la esposa del futbolista Julián Quiñones MILENIO",
-      "source": "MILENIO",
+      "description": "Murió Ana Gabriela, la esposa del futbolista Julián Quiñones Milenio",
+      "source": "Milenio",
       "outlet": "Milenio",
       "domain": "milenio.com"
+    },
+    {
+      "title": "Cuba no dialogará con EU bajo presión, advierte Díaz-Canel",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmNmZlhwWTM4bDhCczl2MklNTUVfT2Q4ajFnb3V0cEladW1fSzIxOE9GOXFiTjk2N3NMSF9sUUQ1VENSanRxdU1mMEhxRmFsZHFuZ205aFk3RXhFaFFpei1sX1ZLdDB2VWhpU1owV1ZpTFc2LWFGTlg0d2s4Y19sLXA4U0RnRS0zZnBJREU1aU1kcFlzWEE?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 21:17:33 GMT",
+      "description": "Cuba no dialogará con EU bajo presión, advierte Díaz-Canel Reforma",
+      "source": "Reforma",
+      "outlet": "Reforma",
+      "domain": "reforma.com"
     },
     {
       "title": "Díaz-Canel advierte que responderá a nuevas agresiones de EU; activa las fuerzas de defensa en Cuba",
@@ -203,15 +310,6 @@
       "domain": "excelsior.com.mx"
     },
     {
-      "title": "Habla Sheinbaum con Díaz-Canel; respalda petición a la ONU",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOek9faFBUTzJYcDU1X05SOVcxSVpUU2hsVG5sNE5NUTVnU2N2SURjU180VVBrSFJlSlktQTE1ZE5ELS1EMTA0cEgyMlNTeC02THhWcEVxb2RGNU9MWDg4WXRUcGhlY0VkdkwzenlSYjBCZExDM2dDNGdxdWpmSGxiMWltT3FXbHN2dkZtSHdMTVExMmZzelE?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 19:49:37 GMT",
-      "description": "Habla Sheinbaum con Díaz-Canel; respalda petición a la ONU Reforma",
-      "source": "Reforma",
-      "outlet": "Reforma",
-      "domain": "reforma.com"
-    },
-    {
       "title": "EU atacó planta militar que, según autoridades cubanas, fabricaba estufas de bajo consumo",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRVBZa0Qyc3VXM1hXel9jOWFUV0JXNFVPdU9IZmxSZzRuZ1lGbkpmZ194dXhVblF3ZXBzTWMyU0hCeGFkMUFrMUpGeE9mZGpHMW85RHo3RGF4Y3JMbnJHUXpDTldJdWlRaWNaUjE5X3ZKaEVxX2VOTlZXVllrY2g3WDBTY2RORDlxN1UxNzluR3hmdHNPLXE2SG1MQ05RZHRwczFUYmNiVEhRYWkzLUJjMDJ1a2puZ3NpTzBORkdxNGh4REMtVktqYkZINkQ1VFpJd3NxZdIB2gFBVV95cUxPQ3BUQzBOdHNqRXhKQmNrUk45c2EwbmNJQXZnbTNLTXNmYjV4aXhmLUFtR19DNWFEeUYwRnVYWWtEUnhTVTdodUN6LWd4RXNGSG16bXgxZjR6YmlBb2dweXJLTTlQUk82VjlvdHdOemZEZ1VEU3FFZ0gwczY2Z2kxaGhaempMeGRINmVPeHhYbFpCSUZfdzNKQXRUM2tsVWdjendOTjExMGc4VXd4dExZZDFLN1FCX21yYUk3SWJaN0w5bXB3U3pzNWJTQ1lwdWdLbnFQMlIwdXVMQQ?oc=5",
       "pubDate": "Mon, 28 Dec 2026 19:26:26 GMT",
@@ -221,13 +319,31 @@
       "domain": "eleconomista.com.mx"
     },
     {
-      "title": "Muestran 'arsenal' cubano: kamikazes y drones de 200 dólares",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdmpNakRhSWFoaDBianVOSEV6WGNrb1ZIaGc0MXp0eWgwZnV4MWFLemJCLXQzaGtzMGd6dWduLTg2MW9wMGMyTlprb0ZTMDdUX3puRHVDOWx1WkNVbURFeWdsSUNNZEdJNnFkazA0a05VdzhZcTVWM0Ffd1RCUVBpMkNiajZHTlRhMjVpTy01Nl93MW9fV3c?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 19:02:33 GMT",
-      "description": "Muestran 'arsenal' cubano: kamikazes y drones de 200 dólares Reforma",
-      "source": "Reforma",
-      "outlet": "Reforma",
-      "domain": "reforma.com"
+      "title": "Transmisión Especial/ Ataque militar de EE. UU. a Cuba",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOWM1QmtBZDFZYVlUb29jNU42UFAtdE1VQmtCYU9TLUNiWTZSSUV1R1l6MXNaOFVfcmRsdlJmb2lKSG9yRzhsaWpTVEM1R0VlRWEtZHozdEZ4YXFPTEZERmlSVFZndnZGanZHQjdjd01sZ09rQklHUjFkRmI0ZGtVZEVkS0RWRm41bmN0a2QycUpMQ1RGemdoanpNNkgxWTQ3QTd6V0I4S0NmY3BLNjRnbkdRTUo2SFZaSzJ0ZXpkMTBFZ2s?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 18:53:00 GMT",
+      "description": "Transmisión Especial/ Ataque militar de EE. UU. a Cuba Aristegui Noticias",
+      "source": "Aristegui Noticias",
+      "outlet": "Aristegui Noticias",
+      "domain": "aristeguinoticias.com"
+    },
+    {
+      "title": "Trump revira a Sheinbaum tras condena del ataque a Cuba: “Que se ocupe de sus propios asuntos”",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdnNkZTBMSEZhc3lJdk1mcTlFLTg4WnByVjM2NjNjMVdnM2tXOXhWVlVfUDBRR1hIclN6ZTZjVnVLMGZ0TnNMVkdYckpOaTkya01xS3p5SHRHWkpYeC14RUZlY0gxT0JBZ2tOVHdhYk9IWkpINWotM0tObEJ0Ums4dk5HaDI5b096eEl3c2hiWGtaRjVKbWRaRzNqWlhjUWx1WWNmU2xOT2lKa2x0cWZ2SjhESGJ6Ml9vUk5xT0I1WTBPZUM4TDhHYkM5UjhMLVJQdVlXX0FTc2lrNDVRcHV2ekRaRmg?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 18:02:28 GMT",
+      "description": "Trump revira a Sheinbaum tras condena del ataque a Cuba: “Que se ocupe de sus propios asuntos” Proceso",
+      "source": "Proceso",
+      "outlet": "Proceso",
+      "domain": "proceso.com.mx"
+    },
+    {
+      "title": "Explicador: ¿Por qué atacó (oficialmente) Estados Unidos a Cuba y qué implica esta ofensiva?",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZUZfNG1MU0EwVmlJZ0pxRllRbzVFWUsyRVRKdTJFTTJtWldWd3p5bzQ4cThvSUYyZzk1N0tudlE2Y2dOTXpfbzRVaFhpdkp6end5N1lvbEJXR2R0VTRZWTUyUEU4Ykw3LTVWVkZ4ZjRzWmpRMldwYVdNSGswbUpFenhTSGdTVDRnTEx0bWYwVW1yMTlSa1JjdnQ2VF95U0ZEc05FRtIBqgFBVV95cUxNaGJKMHVud3owWkdRVXdPbU1UZGNQRVp3WDJNSWk2ZFpuNVBxT19tT1BKYVdrNGNqMmhXbTRpN0RzNU1Rd1ZxbzhaMUlJU25rZVVCTGRCVFlBNV9hdWJ5dHRadExkRGwzcEVXLUhEc1Q3RDJGS1ZGV1RJbzVkWVd3OWx4SFY4VEVDQnhxUkZXNDlHUExQZmdVVWlrYUxVZXdhWkJCTWhYZ2RFZw?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 17:40:42 GMT",
+      "description": "Explicador: ¿Por qué atacó (oficialmente) Estados Unidos a Cuba y qué implica esta ofensiva? El Economista",
+      "source": "El Economista",
+      "outlet": "El Economista",
+      "domain": "eleconomista.com.mx"
     },
     {
       "title": "Amaga Trump con actuar en tierra contra cárteles mexicanos",
@@ -275,6 +391,15 @@
       "domain": "aristeguinoticias.com"
     },
     {
+      "title": "Muere Sofía, joven de 17 años herida en explosión de auto con pirotecnia en la GAM",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYUFaT05Rek5ncXl3Nm9WX181N1lQZ2N0Q011eHJiMEJNa21OQk43Y2tvOTctY0tvb01QcGFrOUtvNmFNSVNuRlg1U01qNnRIREg3TEE1SU9Xa0FURVNKVjlPelBxREU4c2VzbHBQQzdQalRGM0lvX1dKTVZkbXlCYVNzY0ZCR0k0c2FlRVBmWDhObHZnNHJ6QnNza2d3c09Wb0hDb2gxRTlTa2Z0N1dQX1Z6TW1LN01JS29MMWVPTmk1ZnlRSUNpMWFFdkN0ZVRvU25scG4zelnSAewBQVVfeXFMTjJKUjZ3SktZWWdoSG5fTTdiMWdHZE9ET0VlbFNYbC1SdXlFZnQ4NnhwNmVuRmVKWDhlNjEwY2ljZ3lLWjJpSUtRQTJ1YmNXMGZsN0g1UjFWMXQ2cWl0amJFeVFFdnppQ0VOWEZQRk9JWlVPZzV5ZG4xSHM0cTRSNzg2VDhqZnJRWU1JT1JVRXh5SnBHcWgxNGNPQ3BldHRsSXVjNndIcVVFVUtwT2FaaktXRGtOMlRidnVzQWV2aDVQeHhwU2N4a2p2b2dldjFKaGhTYU1TRVR4QUxrUnMxZnN2NmEtdlFBS0RDSW4?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 15:03:00 GMT",
+      "description": "Muere Sofía, joven de 17 años herida en explosión de auto con pirotecnia en la GAM El Universal",
+      "source": "El Universal",
+      "outlet": "El Universal",
+      "domain": "eluniversal.com.mx"
+    },
+    {
       "title": "Peso mexicano se deprecia ante el dólar en mercado cauteloso tras el ataque de EU a Cuba",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWpjb0swWWdIbFVWbENUX2xiZGRoeDJ1WVhTV0R0em1GSlpEYzhGVUphajZGT1l0OWFjUGh5SmhubEgtUmxSb29uUDl6SFdoRi1BdVRKNEFGcEVEb0hXRDBCanY4dG50LWROSF9UZ3hiQjhfRC1ObklfcUhvWWRfLWhNVWJWVDY5OFJkZ0xOZmRYVnB3eXVuM3RuUE5MVTJKSGZmYlZCcmllNVZpMzJF0gG0AUFVX3lxTFBOUDF5NzRObER4cG42Ti1ZV3ptNEZ5bUVtTlFQMFAzVFdBZTE4ZnNRcGpZWkV3WWZ0TzBmVUJvYmpDRnNoRFhLc05tbUVZRDhzSnJQZU1mWmgzMXpVSmcxaW9fWHlwaW5HQnFqcEFMeXhCazZITmlYVFpNQWRCblViYXpUeWdmUlVRMURqSXh2ZDNFYUE0bUkzbUpTdlkzYlVZRHFic0hPblNtQUc4NFRDSWhkUw?oc=5",
       "pubDate": "Mon, 28 Dec 2026 14:57:41 GMT",
@@ -293,24 +418,6 @@
       "domain": "eleconomista.com.mx"
     },
     {
-      "title": "Cuba rompe relaciones diplomáticas con EU tras el ataque contra La Habana",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGJNNHcxaHpfUmpkTjVhU2lxLVhLWVhnd0lrUkJtNGtkYnZwbHBXOUp3ZVBpWDZxaTBEYUtWQ2QxdU14SFFoVEl6aFdqMUV0NnFaMjJRYWUtU1BHcmlkR0x0OWk5Uldhdko2d0Zrei1fWV9sY2VZaDlaOFZ2Y0NlYUdsY2FMU25sQVBNUlNnX0V4a25JQ3NRNDI3MHlnYlhrYzh2cVpPTmNPdWJpdlNZc0hCM3kteE5VdTREQnBNWXJIQUo2T2FiWXg3X2lxMV9hTHNj?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 14:19:21 GMT",
-      "description": "Cuba rompe relaciones diplomáticas con EU tras el ataque contra La Habana Proceso",
-      "source": "Proceso",
-      "outlet": "Proceso",
-      "domain": "proceso.com.mx"
-    },
-    {
-      "title": "Trump no consultó al Congreso antes de atacar Cuba, denuncia líder demócrata",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHBpQWxKOThiT0dlVzJJWVJicUd1LTc4Q1dUSUhkOFVNbExLY0owcXFSZERYb2xrNzNMOFFCcDU4aTQ3NVRBZ1lMQzV5d3Z6eGxHVUcweVQtUXZqNTdDdzhrcldiX2o5ckRDMHBHbzhZX2gxbENMS1Zsb3Z5aVJKZlZfdlQyaWk5REhZRGU4MktMNHBPNEl3U3hNQnIyZ3U4eF8xNUdLaHJCUDhCcEZhSnR6cElZcXc3?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 14:18:00 GMT",
-      "description": "Trump no consultó al Congreso antes de atacar Cuba, denuncia líder demócrata Aristegui Noticias",
-      "source": "Aristegui Noticias",
-      "outlet": "Aristegui Noticias",
-      "domain": "aristeguinoticias.com"
-    },
-    {
       "title": "Sheinbaum descarta que EU intervenga militarmente en México tras ataque a Cuba: ‘No hay preocupación’",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeWlBSWF5OGpfRUFQZl9HZ0J6enRCWTF1N1RoZGFsSmFPMmRUTFpZX2d5SHJ6OWhPMXB5UEctS0R2azBCQ3pxWlUyNXVyNjlaWGpYbEtSYjEzeWN0cFI2cmU2ZlVtTFhqYmt0enpJZzhVMDFIdUJpOGNXNjk1d0dLTmE2cTVpWjdSUWJJeDRQVEdMRXRRUXNpWGl0NWFxaV9VbGZEQzQ3Q2swUnhuQTlIc3lSblpXa21qUXdfYUx1WHE4VEo4ekE?oc=5",
       "pubDate": "Mon, 28 Dec 2026 13:29:44 GMT",
@@ -318,33 +425,6 @@
       "source": "El Financiero",
       "outlet": "El Financiero",
       "domain": "elfinanciero.com.mx"
-    },
-    {
-      "title": "Los cielos de Cuba quedan vacíos tras los ataques de EU y las prohibiciones del espacio aéreo",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNamVhWU9RcjVNNHZpWkM4dFN2VHhJaGt3dEhBb0xSWURLMzdQakFaV2pXRGd1Q1ExejJPLUROc2xSNUpPS2xsMzVhcU1SaF9BeWV5Z1kwV2VYSXVjNk42Vm1xYWNkaWJ4cy1wUDhuSTc2X0NPeXp6Tm1kWmJjYVMyWWZQSmJTRnJ3dkhFY3hXMlZzTFF2N0kzS3VnMGNESkhvN3AxbkxtbGZ2Ym5OU25Ed0lqVDZNQWNCeWxEbW1wWjZJUEVKaFVXZUdzQ0std9IB0wFBVV95cUxQUWN0N0tzZTlLX3BwU3ppVVAyRHVlaFFFb05zMkdtemdXd05lSFhDbHA1ckdLeVdNcmdhZFp4ZVNycFBSejlHeTFJVHVCUmhna3pIZWJKbEN6blFUSGYtQVhkVzl3ME1UTnp0a1VKWk9sWnlwWm02aE1oR2hEZzVtV2xxZFVGME1mYy1WSkNOMFVqdU5TblRGRkd3eU9tQ3RqY2lpaVcwdzItM2tzb3NsR1Z3M1EteXI5WjgzX0lTNGpHdG9FMVZ1VWc2R0lMSzNrUFI0?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 12:49:25 GMT",
-      "description": "Los cielos de Cuba quedan vacíos tras los ataques de EU y las prohibiciones del espacio aéreo El Economista",
-      "source": "El Economista",
-      "outlet": "El Economista",
-      "domain": "eleconomista.com.mx"
-    },
-    {
-      "title": "'Cuba no renunciará a su derecho soberano de defenderse', advierte Díaz-Canel tras ataque de EE.UU.",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdmdKOFJLeVBTTy1ibVhJNlZRUGJEeXBqVEhpbEZSbDN4SEUzT3N0RmtxRUpISzZzcWpvVDJJa29welNQT2d4QlY1YjJ2anRHMVhtMVdlV1hWVkU3cW1HV1R5S1QxanpMcFRJUnpHWTZ4LW8zcXBkejFkQm12S1ZUWEJWQVhJQzVIMHl5c1haLTdLYkFpTV9rSU5Lc005anpZTXFreTRqS0hQT1hwaXJxQ1p5V1dPNml1X19CdXJHRy0xdjlwalRXUjV5c0VRMW9iNG9v?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 11:33:00 GMT",
-      "description": "'Cuba no renunciará a su derecho soberano de defenderse', advierte Díaz-Canel tras ataque de EE.UU. Aristegui Noticias",
-      "source": "Aristegui Noticias",
-      "outlet": "Aristegui Noticias",
-      "domain": "aristeguinoticias.com"
-    },
-    {
-      "title": "Revela ex agente a EU que protegía al 'Mayo'",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTXhBRFNtVncwX25TNVFEUkQzbWJIdUlsQUNLcXBEcUMwdWhyTHN0MTlEMmR6WGxEb0NaVHhXLTZhWHgtbkVjVGpQNmJXd21YSFJmTGVrQzdLSklzZjQtd1RISFluNWFsazNaRjFDYk9oOEliemJBZnJBempvWUNPMUlB?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 11:03:55 GMT",
-      "description": "Revela ex agente a EU que protegía al 'Mayo' Reforma",
-      "source": "Reforma",
-      "outlet": "Reforma",
-      "domain": "reforma.com"
     },
     {
       "title": "Horacio Duarte y la plaga mexiquense",
@@ -374,33 +454,6 @@
       "domain": "elfinanciero.com.mx"
     },
     {
-      "title": "Trump asegura que Estados Unidos lanzó un ataque de precisión contra Cuba",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaEpxei1LVFNsd3RGVVB6dkRDSnhjemlkV05aOUZ0YWZ1emFBeEIwZ1hXckhGcUtMczFzeWUzbVV3dExPVFRsU1AycE1MSXozdFJrNFJxVzJmZ0ZnY1ZidUQyWDFKczBpdDcxRXZObmZrdHpiakU1VGN6Q0N5TDBDYU9KVHdKd1ZpRTNBSDNHUlk4QmhyRkRtS0t6LUFwNk5hUVB5aUJsbnBPV2wzajVPSU1ZTF9rak1TYTNqTEVra0djLTTSAcgBQVVfeXFMT2RoeFREc292WWhSZ1ZuUEFTSUFXMkwtV1FtWDZhcmVGNUEtZUEzU052RDFkUHJkYUdoT0w4b0VzZ1V0Uk9JVnZUbEZPSDJrMDRlWUxsN1pIQTN0X3JQbnM2ZDdxMWQwUllVaElOYXpfN3dTU0FfaWdBejFPVEk2YnRrdENZUTdQNGhFa1lxMV84c2hmNlp6eUpHMjJ6djFZenpMZGk0ZGlwTjctUnYycVBEN3hXanhROTNraDkxa1lJUVV2cW5KRjc?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 07:53:22 GMT",
-      "description": "Trump asegura que Estados Unidos lanzó un ataque de precisión contra Cuba El Economista",
-      "source": "El Economista",
-      "outlet": "El Economista",
-      "domain": "eleconomista.com.mx"
-    },
-    {
-      "title": "Trump anuncia bombardeo ‘de precisión’ en La Habana; amenaza a Cuba con ataque ‘mucho más potente’",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU0NDUTJSZ3o1LTBaeEJCVGQzT3Y3ZUp4aXhIUEgwTDlUN3ExTVhrdVA3eGljc3dSbkxxb3o0QS1jblUtNzRjbkd3TU9CY0lJLW92UXczODFLRS1jajhYTTNhSU1raVNGcy00NHVYNFN2d0NWcHdSS3JWUWNsakpscWpvbDNTN2ZWNFZBdWJnelgydVZaVm93TmgybERyVVIzdHlxV3RiOHYzYlRuemVTVzV2WXVmWEEtQ2ZZdjNOWXBLNHk0MDdBY3kwUnZDOTZh?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 07:53:00 GMT",
-      "description": "Trump anuncia bombardeo ‘de precisión’ en La Habana; amenaza a Cuba con ataque ‘mucho más potente’ Aristegui Noticias",
-      "source": "Aristegui Noticias",
-      "outlet": "Aristegui Noticias",
-      "domain": "aristeguinoticias.com"
-    },
-    {
-      "title": "Trump anuncia ataque militar de Estados Unidos contra Cuba",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUVWWjdIWnhnY0VheU5HVkxKMXo0RHhGSGU3SHdRZzd4SnNma3BpbmRuZFZ4a2tXM1BCZmJPNW5HNWJIWjdrejh0ekFXUnFhWjNIZWNrTEtTakhxdC1TUkZhRmZERlozYmcwbXFyQnpDek1vb1cydUNxQV9MVV9wUUpubTg?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 07:17:00 GMT",
-      "description": "Trump anuncia ataque militar de Estados Unidos contra Cuba MILENIO",
-      "source": "MILENIO",
-      "outlet": "Milenio",
-      "domain": "milenio.com"
-    },
-    {
       "title": "Hacienda destaca que nivel de la deuda pública es sostenible: ‘Hay capacidad de pago del país’",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWVFFM2Q4dEtRWFRfTGhrbTdHVnMxZkhEVWwzM0xJQUNxczNtV2pYaG5CNzJrVF81bExKRFVPWEpGdnRGc2k3N0t6bklleXpUUGcwSjhIUkxXS0VPN3dpYU9hd2xKYmJoWVB2Z0JZb1lseV9DZ081VjFleGgxOHJfaS1faUZSMndpeVhmeVZENjdESjJDMktnQUlDM3ZQekVvV0tValBDazcwNkN2WG1VN2o2X2lfVmV0T1Y5R3ZLeW14TDlaVE04aUFZU2ZUbEI2amVybkdUdUhKME1T?oc=5",
       "pubDate": "Mon, 28 Dec 2026 06:09:11 GMT",
@@ -419,13 +472,13 @@
       "domain": "elfinanciero.com.mx"
     },
     {
-      "title": "¿Explotación laboral en La Esperanza? Esto sabemos sobre las denuncias por presuntas irregularidades e inspecc",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYTA3STFCcFlqR1c0eGZ6ZWU5ZEdjSlIzUFAyTndvLTRWZjEtY0J6TE5YZDlya3Z2dk9JV2h1YWFzZUU3TXJ4ODFicjIzcUdpWWdFQmtzQW5sM1FPZUppTDNLb2M3ZEFjYWQwMVJoR08xLS1UN25jVWhMcTN3cHl4NnVGdzMzSThYQVFsajhjRG5tSUxzX0owOWF4UnFvZ9IBngFBVV95cUxQaU1JejgtS1hmaTNPem8xOHQ5Z0d3eHlsS0gwM0xsMWFvVDd0Ukg0WW1uSHZuMzVrVkpRWmxLUkJ6YmxneTJBQ1NRdGlMekd2NGJ1STlvcjU4cWotd09tUEhOSHotRXFVdG90azZ1S2U2emVDZkFmVUg3SGNKUHB0QzNPNjV3cWVvRjE2QktzSVNZMVA0MDZVd2NibXFNUQ?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 15:56:00 GMT",
-      "description": "¿Explotación laboral en La Esperanza? Esto sabemos sobre las denuncias por presuntas irregularidades e inspecc MILENIO",
-      "source": "MILENIO",
-      "outlet": "Milenio",
-      "domain": "milenio.com"
+      "title": "Detienen a joven en Uruapan tras reclamar pizzas equivocadas en sucursal",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQXzlvMllzMnhVQ2ViUTJpRzNhQ0tGY2I4YVA5ZlBFcTU2SmxPdENKMEpCY1ZRWVdrNzgwLV81aXlmeEtQS21ESUJlaTJyWVNJTGN0WWYtYXdTNV96eTRheUIxZzVnU1ZDMnZvbm1OTEdiQTNSMGZyZ1JRWEgxZDMtaldGcHFRY0duOEtIWDdOYnBPakVXdUI0elVKeDFvXzVzVkZSYjdPMHhsNEFPRVM2SEhzaUdkUUlLSW5ySEEtdUpySjFxRkd0eURmQktueldiM0HSAeYBQVVfeXFMTlkzOUdob0VNOGhpNWZXRngxNFVpcWxBYmI5cVc0NW9vc1lXM0xNZ1hIMzhYa2tpeXNFUEVYdVVIbEV4bUV2YTIxSGpVMm1hLXF2UHBHTmJIR3RYelVLcDRsS2JUcDRyZ04yQzYyS182LWpGU0NuanBKeGpZQ3dsaWVNeS1UNnpWc3ZrNVNrY2RiS0hpRVlxc1dHbVluMGFUb3ZJVW5PNzhISjktNTVRQ1Z1UUZiOWtScnM4Zm1XTmpoSDY3ODlWU2R4dmFVczZMam1mUEhZbnFzSjcwV1FhUFNnUFZianc?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 18:38:00 GMT",
+      "description": "Detienen a joven en Uruapan tras reclamar pizzas equivocadas en sucursal El Universal",
+      "source": "El Universal",
+      "outlet": "El Universal",
+      "domain": "eluniversal.com.mx"
     },
     {
       "title": "Roberto ‘N’, exgobernador de Nayarit, es condenado a 7 años y 6 meses de prisión por lavado de dinero",

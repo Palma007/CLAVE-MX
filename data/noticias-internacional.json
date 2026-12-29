@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:04:57.993Z",
+  "updatedAt": "2026-12-29T14:05:44.673Z",
   "sources": [
     {
       "name": "BBC Mundo",
@@ -10,9 +10,8 @@
     {
       "name": "CNN en Español",
       "domain": "cnnespanol.cnn.com",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "Reuters",
@@ -47,9 +46,8 @@
     {
       "name": "El País",
       "domain": "elpais.com",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "France 24",
@@ -66,6 +64,87 @@
   ],
   "items": [
     {
+      "title": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FclJpTUMyQ0J5ZGtPcS1lNHdmcFQ2U1JxbWU5V29ZREI1d1laakxrRU5FaUNaOTg2TjZuUHBZOUllTzNDUmMzNzlCVDF2MGpXNnNHMzF3dTRSTi1V0gFiQVVfeXFMTlo2eEI1aU9yZG93ZjdlTk5xYzUwQ2kxZDg0ZEN4NW95cHhiWFF5MFRxNTlOZ3NJdG5Id3ZYQi05SC1kdTZLcDJsb0I0Z0hCS2FjazZzYW5mSFJXUGV4SXZtSnc?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 12:17:11 GMT",
+      "description": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto BBC",
+      "source": "BBC",
+      "outlet": "BBC Mundo",
+      "domain": "bbc.com/mundo"
+    },
+    {
+      "title": "3 posibles respuestas de Cuba al ataque de EE.UU.",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VZWF6OVl3N2ZNN09zclVCMTlHcHZoV0ZDSlcwaUp4VWl6S0lsTVJGTEdDTlZWeldDczN2VVQ0ZVJUdmNZMU82cFFJMWZZRTV1YzVOdHM1bDVCeDlU0gFiQVVfeXFMUHktYjMyS051TEtMamRkY0tESDZWaHZ4M1RvQlFtN193bnVxY2tPVlJOaHFOeDVqNVN3aGVqSTkzWFV1TU5SZW5VYXFpY1hwTXlUVXY1VGR0UmgtbFFZYjVITWc?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 11:22:05 GMT",
+      "description": "3 posibles respuestas de Cuba al ataque de EE.UU. BBC",
+      "source": "BBC",
+      "outlet": "BBC Mundo",
+      "domain": "bbc.com/mundo"
+    },
+    {
+      "title": "La UE expresa su preocupación por el ataque a Cuba, en una declaración sin Eslovaquia",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWxkZ1R6U2xTRDk0RzZ1R1NLYUZ2clZYdmM1Q2lPTkhqTUlfcXJVSDJQYlVzWWQzeFlQVk5tTDV1VFMwdG5fRTJpQmNuRTVCQ2MxcHJpWHVGUzFYbi1UVTJqT3pWN0RJWlQ5enVJZ1UtLWZEVXV5WmNVeFZseWFjc1UyU2hlX1kwZE9reVlwNGdPWi1qNkNaMVhqSi1UdkhkV19zSdIBpAFBVV95cUxPWFAtQXROWnl1UDVpdXllblZ6ZlRMZERiOTVfV1RxMGcwalNlSkU3SmZvOEF1cXdGekFyV0xHeEdjNXRaWVVSWk9mTk51cTB5N1FkOTFrb3FvRjNTUzBzcWozcXdLc19FWVhZSDlaTERqYTMxWWxtMlczVzdMUlpGX1lCZ2pwM0hxTE9CMGFTYjhzYmZIMmcyaVZSRGlwZVJGTnI0Mw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 10:11:57 GMT",
+      "description": "La UE expresa su preocupación por el ataque a Cuba, en una declaración sin Eslovaquia DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
+    },
+    {
+      "title": "Ataque de EE. UU. a Cuba: ¿presión para negociar o paso hacia un cambio de régimen en La Habana?",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVlUTTIxNHVCcjl1SmpHWHZ1QU9fVmE5Zm1YNGdPanptcmRZd2FWTnBLc2FreXpieHlGeWF2bmFnVWZNY20xMXgwUkhlR191ZzF4bHc4VE90cUJuYUtoTDdYV0lDYW5KdF9RWmNhd3lqNnhILUhIcTNONGprQWl6ZV93aG5GbURrcXZydTAzZ3pZc3E4UDJnem9uMzN5QkIxdzVObzlkZ9IBpwFBVV95cUxNbU9vVWtVNVRmX1NrMTlJSFR4RjNNZnZkbnZvX2U2WE16bGVweUVpLTQ2Q2J3eUw4NzF5d0w1U09CN2QwWjlYYWZLcmlLM3FteG1Wang1THcyTnhmTmt3ZnJsSDAwazJRNWhUaFdBeldtOUU2NGhYaVlkZGlLRV82WDlZQTZVbVB0cGZtcEZEOWx2VEdERlRETTVzZl9JaDBaNUk4dUZmcw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 07:40:23 GMT",
+      "description": "Ataque de EE. UU. a Cuba: ¿presión para negociar o paso hacia un cambio de régimen en La Habana? DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
+    },
+    {
+      "title": "¿Hasta dónde está dispuesto a llegar Trump en Cuba?",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmhEamRvUW1iOUVkODVmWTZnYkR0Rk1BdFpCTm84akVJQ0ZEcGpPNXJRX3l3RUNVTzRvNDFpeDA1WmFtbnYxU05BLVpYUnBHd0ZiOUFVNHZhYUpITFliRGNXdEdSMnlYcVg2WkxNUTh2MWtodlk1R01wRE1WaDF5Y3p3Z1hzOUlleDJLdUY1MEh2TjR6anp6U2RPeGpfRThrUFhjakpzNm9CQ3JU0gHAAUFVX3lxTE9sLXBKMmZ2QjBHWjRxeXBIVmdpbngzWHVCcnVIQUUwYkpFcVNHbnRBWDUtWlNxckR4alkzOE5vOEZfU0kzWFYyS0syUTNWcGd4UjAtRXhBbWtYODNqa2FHZllJenBRbnliQlVhMXpYMjRhR1NJS0oyYTRwV3NkbGJoWU9YOElialZuVkp0UnZucnJTaVFLYVhaTnV1M2c4UHg4RWF2WUlZZTRJMFpVT0xSV2VtVW16ampwOGx3UnR4cQ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 04:45:01 GMT",
+      "description": "¿Hasta dónde está dispuesto a llegar Trump en Cuba? EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
+    },
+    {
+      "title": "Cuba: ¿y ahora qué?",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jLXBpZG9vc0pWbXBmLXJqM0pTWG95Z21kWlFPdjZaT0VpWmJBZnUyTWg1TWRGN1JvUGs2emVFNUFVdEhlcWhEUUVDMDBpUklmbWpWcDdpWEd2Rm9JdGFubGY0aWh2UnZMWVNn0gF_QVVfeXFMTWpYNHFsMGlROUZtcnJaTDRxTlZmQXNKNGJmRThoMlBpUmFUd1dCYUQwbGhxTWROVnQ1LTBkb08yV3R1cUw5ZTdKbzFqNHhIQUpNeVc1blBfTUtUVlNsX01OaldNSUZZMlM4bjRWYXU2U1pUVjl0Y3BoajJ3OENSVQ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 04:30:01 GMT",
+      "description": "Cuba: ¿y ahora qué? EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
+    },
+    {
+      "title": "La inocentada televisiva que escandalizó a un país",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzdOMF8tTkNqdWxWb2hwYWlSanB0RHRKUmx1VDR6dWw1eWVjTWpFLTQtaF9sYnlZNHZ4bl9yczNDSDBYX3lyblRRakYzU29qcFFBbENVdE5ZZlljNjFKVWh1bTJWZnJ4Y0UzMjlWcVoySXRwMVBMQ3BUUldVVnRFM2NfX2plM0tXaFNiS01zb1k5WXRxd0pQektPTGrSAbABQVVfeXFMTWMwV1VhNEx0NHRhRkZHX3V3ZTJXZnFRUDQ5U3M2cy1CUUZNSXhOdGtFbHVKLVZ3NEtzWjBBck1Pd3dmeFg4aUw4RGlyakRURmNTbkRCWlJqLWU3ZG5kTlFVd1o4M2xEMF9RRnh1ZzZLUUt3U2ZURW14dFFfeFNWanhsX1EzZEFEbVNfUlc1dmxsRUFrS1pMVUtDbE5PaVE4NHVPTm1tazY5S005T1d1RUs?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 04:30:01 GMT",
+      "description": "La inocentada televisiva que escandalizó a un país EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
+    },
+    {
+      "title": "Video exclusivo de CNN muestra el momento de los ataques de Estados Unidos cerca del puerto de La Habana",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPckszN2c5WElqSmZ3X2lZRHdTX29Mdmlkclh6c3pMTkExSHhkeFo5QVdhc0VJV3BacV9reHVpSlhDeG1xZW81bU01b1pOUENFSHA2cFJmRVpvUTBEQ3J6VVc3dUFkTEJuTGI2cG15SkpVV0pRc3FnclM5Xy1pSTBINkZGVndsd0gwRk90NlNGZw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 03:02:31 GMT",
+      "description": "Video exclusivo de CNN muestra el momento de los ataques de Estados Unidos cerca del puerto de La Habana CNN en Español",
+      "source": "CNN en Español",
+      "outlet": "CNN en Español",
+      "domain": "cnnespanol.cnn.com"
+    },
+    {
+      "title": "América Latina, dividida ante el ataque de Estados Unidos contra Cuba",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTV93MHJFcnAweWstb1BnOHlVNUE2ZjUwemlJZWJWUlJaS0REVW1uSW1Uc2tENXRRaGs4VC1RZktIalBmTzBvLTZUaFNicHYyc29FeFdHMWZKRmdJVTMtcUdyXzI2eno4MHVkRTVGNjRDY1hoVTNhekRlQlUyYm5VS3RkOUt3eHhrckxyYkJEU3BkOUdBYkZqU1VRclVhUUdITlVIT0Z6a1RJQdIBqgFBVV95cUxQX2MwdWVldGpxbnBlYk5uQ2ZPS2IxWWQ0bXNWdXRJYVNGMjg5bGRsQVdKSGticUE2X3F0QWhJRlBqbTRfclM3OGNkM0VxSWtVWVdseW94LVNfcHhEYWgyYnBGSFgyS0lhNFhKZ1VYM2RVdW1nX0pGV0dMQ1gtRUt5YlZ0M3RkXzdIZlZJbHJnUkFDOUhVc1dlaUJfN2t3dWtNTlNEMzlFa19LZw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 02:49:47 GMT",
+      "description": "América Latina, dividida ante el ataque de Estados Unidos contra Cuba DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
+    },
+    {
       "title": "EEUU ataca Cuba, en una escalada que deriva en una ruptura diplomática",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFMzbVR5dmVpTjBmYmFNeGs1eTNaZTl0VkFxTHA5dThwNDZGYkVjTk5DejR4R3oyVFhHSzBCZU51MXptcUprdktlVUdtZEo2TUhaSDN3dW5BbnA2ajZRWUNfM085WVRvNUR4S2FQUUxhdG9vckxQelM0UkxnTk0xbUNEeVRkNU5vVzJBNEJaZGg1bWM?oc=5",
       "pubDate": "Tue, 29 Dec 2026 02:21:00 GMT",
@@ -73,6 +152,24 @@
       "source": "AP News",
       "outlet": "Associated Press",
       "domain": "apnews.com"
+    },
+    {
+      "title": "El ataque de Trump: así fue la primera ofensiva militar en suelo cubano en más de 60 años",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdnNuZjFPNmRCRXh0STNGeVpjcEhXOWJ2ZnFtNmFrbWM0SkJHMjc4cTI0VFZ2elZxcEc0ZEgwalQzdXpqWXVmOVI2ZGplTk1VcFhvUzlNSHdUQlNUNHpNbXFlZUt5NTg3Y0JQelVRS241ejI1QW5qN09FS0VmMk5IRl9BM05pZU9UdUNWTVZlSTdsOWNNOEVnd29hYmRLYVlpTzNaRlppYkZSUXQ1UzJoTnEzN3AxYUNPbXNxZXlYejZXTmZ3RU1YVFdDZU1rdENqak9kQU5NX3IyZzdvNlFhY1QyQ2RXbXg0WlN3MFRfVm9hQQ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 01:45:20 GMT",
+      "description": "El ataque de Trump: así fue la primera ofensiva militar en suelo cubano en más de 60 años France 24",
+      "source": "France 24",
+      "outlet": "France 24",
+      "domain": "france24.com/es"
+    },
+    {
+      "title": "Presidente de Colombia denuncia que los jefes del ELN intentarán trasladarse de Cuba a Nicaragua",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTgyR2Q5c24xaWdFQ01FQVlvak04X2RlSTZJTEoxT3pZNUl0UmY3Ym1ualJEV1dkREhfXzBxT0xaNnFvRm1MTVBTV2ZIUkx4STlnZzBFS1MwRGF2N19iQUFodlY1Vzd1cjhFSlRCaHZKc3RSbHNNdEd1MHJCRVNEQWd4bU90TFhmeXZKaVNhR0VIYTQ3b3pyeVNINldvbDhCN3F4WNIBpAFBVV95cUxOTjl5dHRMQXcxMlBoUzFBSEVDekZwTTVaYTVYUTFFZlpSRVZVbm5vQTQtd1hYN0ROZkhYQU8ydjJUcHBaYlE5NWNJM2ptdFJOOXBmTEUxYWFkVkRGVENIMEstOTRkdVlTVGhSaU5fTmk0S2FxQzgzYkQ3VVZaRkw5UFlocjAwM2lVdFhfTWFkN1ljTGViS1BjWmxFTUZsLU9CalZHYQ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 00:41:45 GMT",
+      "description": "Presidente de Colombia denuncia que los jefes del ELN intentarán trasladarse de Cuba a Nicaragua DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
     },
     {
       "title": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
@@ -102,6 +199,15 @@
       "domain": "apnews.com"
     },
     {
+      "title": "De la celebración al rechazo, el ataque de EE.UU. a Cuba divide opiniones entre venezolanos",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkhnenA3RDZQdnlreHlILUlLOVZaSjRUSTRUSG1jV0JJN1FBdlJSMFN3WlN3NTlyX2JKa2FvNUZhRnU3NmtPTlhoa2p5UGtiZ3hVYktNYUU5QVVFWjFsRDMyNm9tQkNsQWtIT1BtZnVaMUxjUkhWTzJGUU1fOEJyd3ZWRERKNFBrWlV1RngyVGQ5VVExS0R5cWNQakdUU28?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 23:07:00 GMT",
+      "description": "De la celebración al rechazo, el ataque de EE.UU. a Cuba divide opiniones entre venezolanos CNN en Español",
+      "source": "CNN en Español",
+      "outlet": "CNN en Español",
+      "domain": "cnnespanol.cnn.com"
+    },
+    {
       "title": "De la Espriella apoya ataque de Trump y pide indagar si drones de grupos armados colombianos vienen de Cuba",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR2REeE1wZ21Ld3o5WmxWNTBrSG1NdlQxWW1BSXlBVmlFWEpGTU81N01ORDVwVXRZR2U0VWNpR2VNUEJwZHZnUGp0ZG53QXZDb2twQVluNGNjTnhEWnZuQUtzUUpJdXNjcnVHX0tKTW5IcFhqVDFHUFZUejE2NHNOWnQ5LW0ycTdZaEJUR0t1d2FVWXRuUHZjMUtnZ0ZOUEVoUElHRERWbjBsVXRXYldHeUVEM0luUkRVVEMxQW1qNlBNTnNJUUVNd2dHM1ZkU09Jczhwc2Q2WXNndHFpRG1EaklNQ2ljU01HaWJKanBYaDRCUHM2OWRR?oc=5",
       "pubDate": "Mon, 28 Dec 2026 22:32:05 GMT",
@@ -111,31 +217,13 @@
       "domain": "france24.com/es"
     },
     {
-      "title": "\"Llegaron los Estados Unidos (...) Yo me sentía como en una película\": los testimonios de los cubanos que presenciaron el ataque estadounidense en La Habana",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JLU11VWdCX1BzbmNncXVrR1Y2eGRGLXV4LUxiT01JRVdMeVpNZ3JmQXlRMllrdk96a2dQLWJTQ2lpc3htRW9FS2hiZWJlWlIwODM1bUxHVXZTT2R30gFiQVVfeXFMTWVaNUw5OHVrVE80MDlwRk5YbDA0NFlFbEdEYnFEdzI0dkVwbDA2UmRtZ2dmeENrQ1N4alZHSC04VktVclZfc1E2YlJaanlNY1hTbk52OXhFYThtcmVTRi1lalE?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 21:40:16 GMT",
-      "description": "\"Llegaron los Estados Unidos (...) Yo me sentía como en una película\": los testimonios de los cubanos que presenciaron el ataque estadounidense en La Habana BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
-    },
-    {
-      "title": "Por qué EE.UU atacó a Cuba y otras preguntas sobre la operación militar en la isla",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03TEh6b1h3V1NTaWxNRVI4dUQtUTZSWUkxeU0wUjc4WndqN3UxcHhqRzdWb3oxNk9VaTdia2FkVEswQU1ld2hNYmpqZlVheFNoMDRSRFVFSkPSAV5BVV95cUxONzIxOWVGdkFaUHNvX0xGWkV3MmtqY1dlYmxxQXlJeFE1VzhWSThicWpVMXhBR1A0WU15THRjTWktY29yNWhVemxTZDNCTVJCOWVuOVJudGZpVmRKUTF3?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 20:42:05 GMT",
-      "description": "Por qué EE.UU atacó a Cuba y otras preguntas sobre la operación militar en la isla BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
-    },
-    {
-      "title": "Ataque de EE. UU. a Cuba: ¿presión para negociar o paso hacia un cambio de régimen en La Habana?",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVlUTTIxNHVCcjl1SmpHWHZ1QU9fVmE5Zm1YNGdPanptcmRZd2FWTnBLc2FreXpieHlGeWF2bmFnVWZNY20xMXgwUkhlR191ZzF4bHc4VE90cUJuYUtoTDdYV0lDYW5KdF9RWmNhd3lqNnhILUhIcTNONGprQWl6ZV93aG5GbURrcXZydTAzZ3pZc3E4UDJnem9uMzN5QkIxdzVObzlkZ9IBpwFBVV95cUxNbU9vVWtVNVRmX1NrMTlJSFR4RjNNZnZkbnZvX2U2WE16bGVweUVpLTQ2Q2J3eUw4NzF5d0w1U09CN2QwWjlYYWZLcmlLM3FteG1Wang1THcyTnhmTmt3ZnJsSDAwazJRNWhUaFdBeldtOUU2NGhYaVlkZGlLRV82WDlZQTZVbVB0cGZtcEZEOWx2VEdERlRETTVzZl9JaDBaNUk4dUZmcw?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 20:37:10 GMT",
-      "description": "Ataque de EE. UU. a Cuba: ¿presión para negociar o paso hacia un cambio de régimen en La Habana? DW.com",
-      "source": "DW.com",
-      "outlet": "Deutsche Welle",
-      "domain": "dw.com/es"
+      "title": "Carlsen ahonda su crisis al no renovar el oro en el Mundial Rápido",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOamRSZTFiYTZxbFp3SVVmT0g1LUttdkZHS3FjTFRncXBQZjJYYUhlNHJweHdFMml0YmVSY0x4SVBwa2ZJNUJsb2QtdzdUTzMtMjMwUVZhZ0JnazQwOUF0VWxhSXplODJfNVdVcFVfRVJ1Q25ZWm1PeV81Z19uYVdPNXhmcVQ3QlN1RHR0ODl1dzdwU3ZUVUp6Q2hKOXNlUXlyZlV4QmItdnNoc3VPek5zNHlpb3dqbUFPV3JPeNIB0AFBVV95cUxOUGFOY1NBMU16OFY0V0ZDX21ScWdrQTg0OU9yNkFIR05IZVlIcXk1Rk1GXzZndGxYRG91ZDU0M2Z1a3VPMTg1WEF1NDV6aG9ER1JGVkJBUUl5bGNyeGc3ckpBVjB0cHV6bE9kczl4THlUMkUtN2ZLX3kyRzE2MFplM25GWmRBR2VudmxiY000SW90TXBWQVpzWnA5SkFGVkVtX2lEdlZNZGx4cUdHM0w0cXdyS29XcnlKVkdNeW1McFNsaU9QcTRYVUtFbkQzMzMy?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 19:56:16 GMT",
+      "description": "Carlsen ahonda su crisis al no renovar el oro en el Mundial Rápido EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
     },
     {
       "title": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
@@ -147,22 +235,58 @@
       "domain": "bbc.com/mundo"
     },
     {
-      "title": "El presidente cubano, Miguel Díaz-Canel, dice que \"Cuba nunca atacará a Estados Unidos\"",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVUEySVF4TVBRa05TOGlDakFzVGdsYlVXWEtDS2JDcVpETi12M1BXemMtTXFFbFlyRWZzNkRJbjNwdkdIeUV2QUNMclJ3eTFkcU5HcVpteXBKcFhVZFdlUnNXbHlfdGtsVUJ6aHJrTDBqMmpLUkFuN3BCbWtzRklZVkd6czZOenFMaXltdXhmQVZ2OXFRZnZIS3QxSmYtemdlUmwyUXFsOVNIQUN0R1E?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 18:22:30 GMT",
-      "description": "El presidente cubano, Miguel Díaz-Canel, dice que \"Cuba nunca atacará a Estados Unidos\" DW.com",
+      "title": "A quiénes afectará la ruptura de relaciones diplomáticas entre Cuba y EE.UU. tras el ataque en La Habana?",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYXpwcEFhcjNySVJlMzR2MXhuNktmaUZ6d1JLbl94eHlyeWRUdHF4TGY4cTNUbjEza2ZmRl94NzhneEpFRnJwOUJWSUw5bnJBTE13OHNUZVBBM3ZGaXRMbVZIQXZCQ0VTaFFCa29waTBFUmRCanY0T2Zvd1AyX1U5cDFrUUhDT3czR1ZDdkNmVkJCaVEwQkczUm5aeFE?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 18:03:09 GMT",
+      "description": "A quiénes afectará la ruptura de relaciones diplomáticas entre Cuba y EE.UU. tras el ataque en La Habana? CNN en Español",
+      "source": "CNN en Español",
+      "outlet": "CNN en Español",
+      "domain": "cnnespanol.cnn.com"
+    },
+    {
+      "title": "“Hay una oportunidad de un mejor futuro para Cuba”, dice Marco Rubio",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdkVjLXlPYmpkaGIzaUR2OEhPRkZXdzU1M0NWNFUzWG5oc2M1Z2lMcWN5bEYtY3ZQOHNVUjZubjlPOXgteE5ZTnhPY29NLV9pTU1wSDBVYnIzYXphNWtybFBUdlkzaXJBLUZkSTczMlFaNjVTN2lwdUp2MHpWNnpvbWI1TENZNlVXblE?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 17:12:32 GMT",
+      "description": "“Hay una oportunidad de un mejor futuro para Cuba”, dice Marco Rubio CNN en Español",
+      "source": "CNN en Español",
+      "outlet": "CNN en Español",
+      "domain": "cnnespanol.cnn.com"
+    },
+    {
+      "title": "Experto militar de CNN analiza los drones que el Gobierno de EE.UU. dice que Cuba estaba desarrollando",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTGhGMEZBRU9OWTBST3VRV0Z2b0RiTlZtVkZEblVONnNhSzBGMklvU2c0TlZBWnNVNzJCX2QzMGtHNDZVaUdaTE9xWUJYMXAwMVdvbC1BOTdJSWJFTjZveW4xSXc2eTUtNF83bTcwTlFkc1hOd0NUaGxVTjRGV2lEdXNR?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 17:11:57 GMT",
+      "description": "Experto militar de CNN analiza los drones que el Gobierno de EE.UU. dice que Cuba estaba desarrollando CNN en Español",
+      "source": "CNN en Español",
+      "outlet": "CNN en Español",
+      "domain": "cnnespanol.cnn.com"
+    },
+    {
+      "title": "Cuba rompe relaciones con EE.UU. tras el ataque y Díaz-Canel dice que quieren \"exterminar\" al pueblo cubano",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QM2g4Wk9yYkRwbU5OVHdORDdST2hpYmRSZjVwZXlsMlRxNi0xWWxEVjd6bHUzUU5QQWpuaDlpcGQ5UVNLRHF2NUhYQlMwR19Kd2pOTHl5RlJtel9R0gFiQVVfeXFMUFI2U2FyLTJ4NjZuRERGYjdQbWlEVlY3UDRkdUUwMjlsRHBqVDU0dW84SUVnZ0taOXpBTGJlQ0JRWFBGOUR3OHd5MnZ1WUNDNG5JSnhTU3hRcjR2YVNSZ2hscVE?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 16:32:10 GMT",
+      "description": "Cuba rompe relaciones con EE.UU. tras el ataque y Díaz-Canel dice que quieren \"exterminar\" al pueblo cubano BBC",
+      "source": "BBC",
+      "outlet": "BBC Mundo",
+      "domain": "bbc.com/mundo"
+    },
+    {
+      "title": "Los gobiernos de Brasil, México y Canadá piden evitar nuevas acciones militares en Cuba",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlNGN1UtVW5wTEVPUGxITThnTWJHRmtSb2Ytd3pBRnlQWVhPMUlIV2xkd2VEd3dvalZuemZMc0hqbnhFRDZEcjlwWWx5eVg2c2JYck0tc3pnSHBoWGp2ZkVKVi1QbDZRQWJlVWRpaXRGNmJRajlINjg1b2xQOFlNX3RGM3ZiQVBmOHdiSE83Wjh0ZUlIN0dpUDAwYVNoZDNmNFRkTUphdFFEX29tZmlfcTc1Q1JtZw?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 14:55:32 GMT",
+      "description": "Los gobiernos de Brasil, México y Canadá piden evitar nuevas acciones militares en Cuba DW.com",
       "source": "DW.com",
       "outlet": "Deutsche Welle",
       "domain": "dw.com/es"
     },
     {
-      "title": "América Latina, dividida ante el ataque de Estados Unidos contra Cuba",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTV93MHJFcnAweWstb1BnOHlVNUE2ZjUwemlJZWJWUlJaS0REVW1uSW1Uc2tENXRRaGs4VC1RZktIalBmTzBvLTZUaFNicHYyc29FeFdHMWZKRmdJVTMtcUdyXzI2eno4MHVkRTVGNjRDY1hoVTNhekRlQlUyYm5VS3RkOUt3eHhrckxyYkJEU3BkOUdBYkZqU1VRclVhUUdITlVIT0Z6a1RJQdIBqgFBVV95cUxQX2MwdWVldGpxbnBlYk5uQ2ZPS2IxWWQ0bXNWdXRJYVNGMjg5bGRsQVdKSGticUE2X3F0QWhJRlBqbTRfclM3OGNkM0VxSWtVWVdseW94LVNfcHhEYWgyYnBGSFgyS0lhNFhKZ1VYM2RVdW1nX0pGV0dMQ1gtRUt5YlZ0M3RkXzdIZlZJbHJnUkFDOUhVc1dlaUJfN2t3dWtNTlNEMzlFa19LZw?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 17:41:05 GMT",
-      "description": "América Latina, dividida ante el ataque de Estados Unidos contra Cuba DW.com",
-      "source": "DW.com",
-      "outlet": "Deutsche Welle",
-      "domain": "dw.com/es"
+      "title": "Al grito de \"¡Trump!\" y \"Libertad\", los cubanos en Miami celebran el \"ataque de precisión\" de EE.UU",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSHlkTU9WdTRZQ0VjSEVPbDhrQWpJZFkybWlpak5tV0NwZzY4TlpXcnlSX21lV1loZ2wwR3dTWFk1ZVJFWDVCT0ptWEtJUm0wdlp0UUpuVzVWaFlzVmtMVjRmQUd6dlkxWmFCSUlJUzcxWUp5OG9MRm5HamhwcW9FWktyaTFSSTFtQUpDR2ZWQm54QQ?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 13:14:00 GMT",
+      "description": "Al grito de \"¡Trump!\" y \"Libertad\", los cubanos en Miami celebran el \"ataque de precisión\" de EE.UU CNN en Español",
+      "source": "CNN en Español",
+      "outlet": "CNN en Español",
+      "domain": "cnnespanol.cnn.com"
     },
     {
       "title": "Estados Unidos lanza un \"ataque de precisión\" en Cuba contra instalaciones militares en La Habana",
@@ -172,33 +296,6 @@
       "source": "France 24",
       "outlet": "France 24",
       "domain": "france24.com/es"
-    },
-    {
-      "title": "Por qué EE.UU. atacó a Cuba ahora y otras 3 preguntas clave sobre la operación militar contra la isla",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51UEdkZUd2Q3ZEblJ2TmNkSTBOaDRZTHZmaTMyQ250MFhENmpVaVdNLXpiWWl0d3J5TTRZZnQ4TXQ5bWRWYWFSTVlwTmxUZ25mV2oxU3dMUm8xUkYz0gFiQVVfeXFMTVplMmUtM2FIQ2tSTVVXTUh6U1QxaUJrd253ODZNX3NWNFJBQnV3ajFQcTVHMGMwZk5mWE1OS2dDWnF3ejBPb1Q3NmI1NGF0ZVNsWS02ekFrclFOSnhVREdEeVE?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 12:00:20 GMT",
-      "description": "Por qué EE.UU. atacó a Cuba ahora y otras 3 preguntas clave sobre la operación militar contra la isla BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
-    },
-    {
-      "title": "Trump anuncia un ataque de Estados Unidos contra Cuba y amenaza con una ofensiva mayor",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEdXZmVDQ2xMcmd4TUZaMktsXzVaYnozcU9oYjVjWWV3SmZFaC01ME5rN2Nmb2tNVU1zLUZLWmRKZk1IZmJMcjh4OHFyZ21mWUlic3Y4NUpaVlp2MFpLSTlCNmhEdTkyUFFwX2lDbUFTVkdycHhLem5jNC1wNFBXVEZfT2VFdTFJa2lsWGJUTmVDbjJUdHdWdEo4WVpCeG1iVlJfTzRZMS1fQdIBqgFBVV95cUxQcGFiVGZtTlNDeWtGdkptUGNKaEd6eXNFOFN1VGpxdXVWWHllalJHM3pnUGtnMmpSdFhLN0lKQ2dvMVVtaVZFYzNuYXlYcGF1T0lqcU5FdWFva2VqX29WRFdUZ1c5bHJpclhaYmwtbG1QNGFDQlJqUDc1dG1Ub1Z6a3BUSERyMjJCZUFLcmZnVmtOYTV3YlFoQ1EtdjlYa3J6WXNMT0RFbFlVZw?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 09:47:17 GMT",
-      "description": "Trump anuncia un ataque de Estados Unidos contra Cuba y amenaza con una ofensiva mayor DW.com",
-      "source": "DW.com",
-      "outlet": "Deutsche Welle",
-      "domain": "dw.com/es"
-    },
-    {
-      "title": "Los gobiernos de Brasil, México y Canadá piden evitar nuevas acciones militares en Cuba",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlNGN1UtVW5wTEVPUGxITThnTWJHRmtSb2Ytd3pBRnlQWVhPMUlIV2xkd2VEd3dvalZuemZMc0hqbnhFRDZEcjlwWWx5eVg2c2JYck0tc3pnSHBoWGp2ZkVKVi1QbDZRQWJlVWRpaXRGNmJRajlINjg1b2xQOFlNX3RGM3ZiQVBmOHdiSE83Wjh0ZUlIN0dpUDAwYVNoZDNmNFRkTUphdFFEX29tZmlfcTc1Q1JtZw?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 08:57:05 GMT",
-      "description": "Los gobiernos de Brasil, México y Canadá piden evitar nuevas acciones militares en Cuba DW.com",
-      "source": "DW.com",
-      "outlet": "Deutsche Welle",
-      "domain": "dw.com/es"
     },
     {
       "title": "El Consejo de Seguridad de ONU se reunirá este martes para abordar el ataque de EE. UU. a Cuba",
@@ -228,6 +325,33 @@
       "domain": "france24.com/es"
     },
     {
+      "title": "Ataques de EE. UU. a Cuba: Trump dijo que EE. UU. enfrentaba una amenaza ‘directa’",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IQ3FuMHhicVZkU1dXUGFUVmdyTU1MZUw4alJMVmpaVDBQNVQtZVVYZXBPZVgybzNlU1NRNkxZa2M3RFpNUF9CWF9zSmlTckN4dTNQRnUyejBjM1lqRW8yOW05dEVkVy1KZ3pOeFV6VVEwYmxpLVQ5eWtGdFYySVU?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 08:03:13 GMT",
+      "description": "Ataques de EE. UU. a Cuba: Trump dijo que EE. UU. enfrentaba una amenaza ‘directa’ The New York Times",
+      "source": "The New York Times",
+      "outlet": "The New York Times",
+      "domain": "nytimes.com"
+    },
+    {
+      "title": "La guerra golpea la industria petrolera rusa y desata los nervios en el Kremlin",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR1VtYzlWTi15d3dBOGNPeVdoUEdHT1ZDdlBJRWlOVTFUejRST2xrZDZtaWVqdzRSM1VaYlVlb3JYODlvXzVBUmpLc25CbUZtOFoxbzlvdmNycmQwRElGOUtVd3B3cnBQYmZNcnN6SlJFNVZ5cE0wR2laWkx6MDBieDkxM3RKV2hZTlVJZVZKZ3ZnSERtRXEyY1dBd05pV3hmS3h6ZF82bDZrS2JGcW41STZXTEpBU0FEREtyMlhtWUdFWFRFSk040gHbAUFVX3lxTE8xS1JHQlZLNVdMdmU4clRyMUFhaDAtdERCTUtMeEZfdGpadFVSOEFyNFRjcEI3czhOalZndXctT1BiQjV5OVVpYUlCbXhyQUk4Szc1WVZUYUxueVEtaHZpT29kQklLTzJ5Rk1QTXptWUdVTG1PeURWUmJpVGtUWkNINUlzY3ZnbF84ZThGdmc5UDJDZmNERG8tMVBjQ1hjTGtybDJ0eWZxaWhibHN0Vkh5OXRoQTlrWXA4OERNc2VZV2xheTZOa1owZk4tdmhHTHB4OWNfVUlpdnJJQQ?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 04:30:01 GMT",
+      "description": "La guerra golpea la industria petrolera rusa y desata los nervios en el Kremlin EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
+    },
+    {
+      "title": "\"Avengers: Doomsday\" se mantiene al frente de la taquilla ante el embate de \"Jumanji\" y \"Werwulf\"",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMllOVDA0WFlRUWY3bmpiVzBHNldRYWMzWUhVTFlzSW5QVGRBZGJSWE45dnFqOFZaMktRTTRKUFZJYzVqMzhUMU4xTjJ3b3VYM0k2blJFajBORFVBOW5ESVAtcVpJc2hyLTlFcEdEYkEtNEw5ZnFXM1huQzhQdkdOc0RWaDkyV2ZMX2M0UF9BQ2pZN3FJQ2tjVkUzdk0wdjhBTkF3dDEzNlhTVVRscFJhT0Q2MHFOVUk?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 19:01:00 GMT",
+      "description": "\"Avengers: Doomsday\" se mantiene al frente de la taquilla ante el embate de \"Jumanji\" y \"Werwulf\" AP News",
+      "source": "AP News",
+      "outlet": "Associated Press",
+      "domain": "apnews.com"
+    },
+    {
       "title": "El Consejo electoral de Haití anuncia el listado de los candidatos aceptados para las presidenciales",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTS1OVHJWMTVrbUpzd184YUJwN2d2SGtXUlFyVnNUYW9HRUUtM1N6SU5zNWVJakZlWVJEMHVFeXFiMFVDck5PTUdsUXNxNDJJV3FjWC1JMHB3Qk4zdlZzbTJQUC0xVGZUYVF3aEY5MGF4Q1JSeGJLV3F0eUw5b3hfQjlwcjloZjZUUzkxaUZacm5WSHhJcHFKOUVtbVlpNjRNUUVMUWNZajBCT0dLS0hDLWExanpGX0lrMm5QNEZEMVJEMmRQa0EyZ0JqSzg0bWFMTWVMV3JMRWFISlBMWkM2UFZlWFozY2k5YUpaTlhNX2t5NjRE?oc=5",
       "pubDate": "Sun, 27 Dec 2026 17:51:10 GMT",
@@ -235,6 +359,15 @@
       "source": "France 24",
       "outlet": "France 24",
       "domain": "france24.com/es"
+    },
+    {
+      "title": "Alejo Igoa, el ‘youtuber’ en español con más suscriptores: “Me trataban mal y me pegaban, pero el rarito de la clase triunfó”",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOelMwSDRmalNoV1dESkZMeHRseU9tNzFNcU1YRnl3Y0ZBaVJkck1tRlc2dHZFYlNmMGE3MEgyQ19kRWdNNlRWNkRXQWx6OXNrd3JGSmlvTFc4b0MwRXY3Y2JpenF4ZkVlTWgwS2t1MUhwQ2tXZy1SUWMzVU9UN2JEUTBHTFpBUzhoRmRPLXVOSGJ6bXVwdU42bjhiZ2RiaVhrTU5tb2lKdEVxZ1oxemNyM1pzWFdPdkNkcDZ1VlVYdlIwMmptRDQzVENzRk1tVVZPc19jS0xBcWtIRWo4VzlJWmtaSVBtX09BOHNpLWh0N2nSAYQCQVVfeXFMTnp0ZDhKT3NtMi1qWVNtM1NqcE9sR1NmdkVPTk9Jek1ZZjJHQ3VFdTJsM3NCQUppTzhHVm9ia19lNFhHMGRzMHA1V2xsZGk5T1o4WDZ6aWp6MWIxaTc2c05wTkNCN09wTUFDM0taVC1CZjB1RUhVTC12a2FqbDk2OTVoQk93UWdsb1lhSGFIQmUybjFGNGtzSFZ5YlNFMmFRWEZPY01oWU56aTBQWWtDNENBV3ZTdHhVN2JOcHh1X2hFSWY5QVVzb2kwRV8za0E0bk1SMV9TODN6M1dnRV9zYXp4LVpHakhxTllMblRiaEVkbnlvVkhqWGNKZURKMFZjYjY5dEw?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 04:30:00 GMT",
+      "description": "Alejo Igoa, el ‘youtuber’ en español con más suscriptores: “Me trataban mal y me pegaban, pero el rarito de la clase triunfó” EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
     },
     {
       "title": "Los hermanos Russo hablan de ‘Avengers: Doomsday’ y el regreso de Robert Downey Jr.",
@@ -300,15 +433,6 @@
       "domain": "apnews.com"
     },
     {
-      "title": "El CEO de Anglo American declara como imputado por el vertido tóxico en el río Mapocho de Chile",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZHlwTWlOanlYS0FXdDBtUlRibVZac0tDcTJzYmFNd21fb0wyZzNZNE9XNmRRU0RHLTdTbTlqcHdQMlBPS3V2azVYazBla01YU0JZNXVibW0xX1VIdWlJeDZrZDBVdE5IbnFPN2E4bW05cHhoQUZoZG03M3VBS3IyYjA3OUZDUmoyemp1VFpqcm1xY0xJWjdFQ1ZCWmVPa05yYlRvSkJkdmdzYkZHeTExOXoyb2laZmpIQmhsandKUllQSC1jMzFEeQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 20:38:00 GMT",
-      "description": "El CEO de Anglo American declara como imputado por el vertido tóxico en el río Mapocho de Chile AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
-    },
-    {
       "title": "La fiscalía retira los cargos en el caso del autor acusado de inspirar un crimen con una novela de vampiros",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWxPck5UZ29EYlQ5ZHk5enJRQ2ZUTjZWdWxkTEY5TkxfdWJBeE1xd1g1aTZ5eDlRcTF0OGU2eV9PUVJYbV9tVmd6cWVxNFZCSHBuWHhNcS1MRkhYclpYcF9vd3VPdkYySEdMVGtJVVR2MmQzZW1CUXc5bGhMcHJaamlleTE1VTNHVWVwbVY0STFnLTF0M2JqZXFLSXJIRVhiYkI4akhpcUI5LUhkbkE?oc=5",
       "pubDate": "Wed, 23 Dec 2026 19:54:50 GMT",
@@ -336,15 +460,6 @@
       "domain": "reuters.com"
     },
     {
-      "title": "¿Es suficiente la \"Guerra de Todo el Pueblo\"? La estrategia de Cuba frente a un eventual ataque de EE. UU.",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQemJKM0d1d2pzUEZ1al9VRjlISWRsdjBobVV0VHVXUnIwaGlncUk5WW00RWVUZ3ZjQmVNOHFFNVFPTTREQjFDYXJxclFleVRLLUdPeGd6TlRkdng4QjRWYkNFZGV6UmNQNUlhdEZvaGdhYWFnUUVvV1lwZ1d3Y25USTZvS3p6aEkzMEEwQVBEdGdnLUhDVHo0bl9fdGVfaUVjU1R2QUxxdjFFeWxBUjBJWVRrOWNLLUJIeE9oc1VGOXRZY0pWT3Z4elc2Q1FVNmt1MWFtZUpCZlVSV0ZFMkYwTmgtMm1SQ0toai1TVEZ3?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 23:28:00 GMT",
-      "description": "¿Es suficiente la \"Guerra de Todo el Pueblo\"? La estrategia de Cuba frente a un eventual ataque de EE. UU. France 24",
-      "source": "France 24",
-      "outlet": "France 24",
-      "domain": "france24.com/es"
-    },
-    {
       "title": "Mexican, Venezuelan leagues to allow MLB players in 2027",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeVoyUUZHNjU4Xy1nOEUxbjJNMDlJUWdCZkRZVDFlaXhVSHBSRm9lM2tpWC1TQUpBZ1dxdWxYX1JhaHhOaUNoelBUSkM3UFlMS3dLWU9kM3JERjNabmtNR0RBTThBcTlFTkhOeldJcDdyWm1NRWMta0hrTmVBNVB1dnJiTURvYWxiRUNWSGJreEltUElZbmN5a2dkeC1Qdw?oc=5",
       "pubDate": "Tue, 22 Dec 2026 18:28:22 GMT",
@@ -363,15 +478,6 @@
       "domain": "reuters.com"
     },
     {
-      "title": "La democracia de Costa Rica, la más antigua de América Latina, enfrenta un desafío",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWm0tZnVjXzgxSTlqVUNKZUtyLVR6TkV2eUxwbExVbnBYMG5CQ2VjM2VNLXo3Wm9sTm13Z0I2NVNEaDV1THc2bXF5VXdhTkdaUXRabDBSNnZqLW1xX1F2T0QxMFlqQWlYaklwUVJJZ2owU21OSVhlOHdlTGN5SXlrc3JCbFRvbTdHRm5XVWlZVnY?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 10:10:11 GMT",
-      "description": "La democracia de Costa Rica, la más antigua de América Latina, enfrenta un desafío The New York Times",
-      "source": "The New York Times",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com"
-    },
-    {
       "title": "Anglo American halts discharges from Los Bronces mine into Chile's San Francisco estuary",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQWNSaWlTNU1SZl9PeVdnME5JRExDYkpqSnhZWmhTNV9mb3VqZWdHUzJ0d3E5SVljZlN2QzJJRjh3RllHMXZYN1o0c3hjTm82QUc3OWx2NVlwV00tVzNXbkR6NEFFMDhkMEt0YU5RNE9WYURfam5Ba1FUVVcyT2x3U0xmbjNtSE5uLW81bllqLXpLalFDU2hMLU9tbWFsbktpbjJWVEk0THFlWUFtV2JQdmFFTmhTYzhJUVpuVlNfQWUtcDB3NktMOXBQQQ?oc=5",
       "pubDate": "Mon, 21 Dec 2026 19:56:13 GMT",
@@ -383,7 +489,7 @@
     {
       "title": "The 100 best male footballers in the world 2026",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbW1LeXBuTW1ZXzFDS1FiVzhHVHZ4bVdLdnpleEFOdWFnNkdDNnBNS2UyWG82UUVwV3pSOWpGczZveXcyXzUxWkdDWDlMaXFfSXFUczNTaS1sZVhKYmpyakNmakozZHQxQkpOVzFldjh1amZCekxaTGhNV3Q0eFJGMk44LWg4M2hfdWw1R19DcXdGamduczdXbl82eWdjak9mM2ZYVldId210Zlk?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 07:51:00 GMT",
+      "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
       "description": "The 100 best male footballers in the world 2026 The Guardian",
       "source": "The Guardian",
       "outlet": "The Guardian",
