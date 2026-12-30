@@ -1,11 +1,12 @@
 {
-  "updatedAt": "2026-12-30T03:54:47.083Z",
+  "updatedAt": "2026-12-30T13:16:34.622Z",
   "sources": [
     {
       "name": "BBC Mundo",
       "domain": "bbc.com/mundo",
-      "status": "ok",
-      "count": 6
+      "status": "error",
+      "error": "HTTP 429",
+      "count": 0
     },
     {
       "name": "CNN en Español",
@@ -22,8 +23,9 @@
     {
       "name": "Associated Press",
       "domain": "apnews.com",
-      "status": "ok",
-      "count": 6
+      "status": "error",
+      "error": "HTTP 429",
+      "count": 0
     },
     {
       "name": "The New York Times",
@@ -40,8 +42,9 @@
     {
       "name": "The Guardian",
       "domain": "theguardian.com",
-      "status": "ok",
-      "count": 6
+      "status": "error",
+      "error": "HTTP 429",
+      "count": 0
     },
     {
       "name": "El País",
@@ -64,49 +67,103 @@
   ],
   "items": [
     {
+      "title": "El director de IA de Meta se disculpa tras usar un término despectivo para describir a los humanos \"estúpidos\"",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaUJWdlE5ZF8weFNlaW5mU0RFSkd1bkhUMnI0T3UwVzJVYkxWN3BEZ1RhSWxSazIwUTBzV3dkZkMxNktYM0RPc1dkTVFMcUxYXzQxMnR6VDJjU1lzdHpfOTRWMXh2QUR5a2FGZ0pUVTZRcVUyR3dic1YxRmdxSmd3N0dUZzVzSFVsTDRtRVVfUHpGSGZNcENadFp0UQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 08:39:00 GMT",
+      "description": "El director de IA de Meta se disculpa tras usar un término despectivo para describir a los humanos \"estúpidos\" CNN en Español",
+      "source": "CNN en Español",
+      "outlet": "CNN en Español",
+      "domain": "cnnespanol.cnn.com"
+    },
+    {
       "title": "Fuertes críticas en Naciones Unidas al ataque de Estados Unidos contra Cuba",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGRFVXo4U3BHSFotVXYxVHhMMHktdVBJUkZBTVkyTk1YVXIyemJMTGRFM0plMF9FYTF1QkV6N0ktQzlSX2VEYldlYldPeDF5YmJhVUhVd2ZfZnRKbDlaSWxxVzZCOXdNWVQ3bE9jcjVKWnAxVWpyLXlCYUI4TXFCOWtKcmZ0UE96VmNWWXI2RXBFUWhjbGhLVkF3UlQxMy1LZWVobVdwSdIBpwFBVV95cUxQdVc0UUw1OHFXTHhoeGZUSHo5VS16eEJ5cXVjSGRDZlFYRFRZOF9jbUEwN3FWbkF1c1llNXQ3dTVVcm1JTnpuT2RLRld5QkNyN1V5LUJaMDAtMmNOM2hnemJYZEtmUEI2WEF2YmhBWDhvSXUzNDE0UE1ESFI4U2F0UEYtSUZOa0NkRG51dnBRTW4xY0dqTno2RnFiVUVyWmx1LTdiWGduSQ?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 22:38:45 GMT",
+      "pubDate": "Wed, 30 Dec 2026 07:42:32 GMT",
       "description": "Fuertes críticas en Naciones Unidas al ataque de Estados Unidos contra Cuba DW.com",
       "source": "DW.com",
       "outlet": "Deutsche Welle",
       "domain": "dw.com/es"
     },
     {
-      "title": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sRzQzeC0tUl9xOFBFUzBJZ3Zwdjh5NlRzWlczeHBqT3B5WDkzX2h6SDBFeXpMdWNyY09Ud1JWbTk0aGptS3RVSzJvNGpCUk9rNVJfeVdtWWN6cW5k0gFiQVVfeXFMT1Q3QlgwUlBRR3NjSFViRGRVU0t5OEItU20xSElVSjItdXhZdG5xTDY3Y0FyM1FhTlpyN1hqM3NxUG9oTDB6UjV0U21BNUIyRl9lUTlYOS01SFBzNW1vSjhzUUE?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 22:13:09 GMT",
-      "description": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
+      "title": "Gobierno de México despliega fuerzas especiales en Sinaloa ante ola de violencia",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVFPb19jNlZ5ZTFTU0VldmJZeHl6ZlhXQndsZzdzR0pWZTdPSVJmX3JfZEMxeHVMUzkxMHR2WkQ0N3MwUWdZUU52SEQxc3dQLTBCaXBkTmpEODlDN2dQbnZ4S3RDY1Fqa3M0dlRPNlNtN1BxMzlDejY0MElsUlZYM1JLcE1nSHdiSnhrTUlRemRudmRsczA2OWdUcVZtTlBkVUZ6bmdoZG9sd9IBqgFBVV95cUxQMEJYbm9RQVZ3Rkh6c0ZIZi00d1VZTGxPLWR3Sk5KRVNtempITkd2VVhhV2x1VzR0MFpvYTZ2YjBhSTYtSTFMOXlhRjctVVVjZ2FFbnk5Zkt2Q1RJTnlOc1ltU3pianJXZGdVUFZZRGRUYkc4eEY0MEIzTDJoR3dLVzA1R0Y1NFp6aURLT1Q3UTBXTmt4dmE2R0dfMExYV3pJcm1NRHFNamR1Zw?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 05:14:36 GMT",
+      "description": "Gobierno de México despliega fuerzas especiales en Sinaloa ante ola de violencia DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
     },
     {
-      "title": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkazZtbE5TV2xIb1ZURWFHODUwNU5sZ01rcW1TYWw4NUlZQjRqQjVpXzh6QlNkT0FVT0JrbzNlblJXNDRzS3JDLWRCRXZoM2VPZnMzYkJLRU5RZHRq0gFiQVVfeXFMUHZadW1Md3JIaUdPcTBjNEF5bXNnVWhSSXppTHB1OERiUDlMcTdBd2hYdUFwNE9tOWpHTWloNTNCS1ZwWVZpOWRaR1dUQm1qQXBSbkZ2Z3NJZkpWT0tFbDRWcHc?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 22:07:11 GMT",
-      "description": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
+      "title": "Cuba, el ataque de Trump que retrata al mundo",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQanNIQTd4b2M0RFktUlFFeGFvMHFkSkwteEQ0MVJfbmdjU1BUN0l1RzViQlB6LS00Vzl0TTFzQXVWdlAxSEVoMmw5WHhwSXVJSjZHOUZnSE9xME55c2pCb0t2UE4yX0RkUmp5NTdsVlF0T1czM0hZRGgtaUNsT3hFQlNfOXRkMy1yT2NrTFA0aE1jUndCTERHMG9iaDNDUXhOUV9jTF9R0gG6AUFVX3lxTE5seFNkenRhdzN3ci1hT1RJbFFTN19EZHNocHdjeE1CbFdMLWxvVTI2TTNlNGpjVW1mUGhEclhyOFlTSGdvLWlUR05RX25pUktJTWJxa1VUR1F2ZHdfbkN5NFM1Tk1HcG5PZm10MGpQT2tzUmd3ZGhrUEVzZXo2SDlPQkVIVzg0MEloSVRodzZrTmZLMXFqdlVZZEpxOVlmZjZsMjBjMGRUWUdUWjlIV1NNUUpvT2ZuSDJuUQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 04:45:01 GMT",
+      "description": "Cuba, el ataque de Trump que retrata al mundo EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
     },
     {
-      "title": "Un análisis visual parece contradecir la afirmación de Trump sobre la amenaza de los drones cubanos",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFZjVUlmWmVIdk1HdVl1TkhSZFR4bExGajhWRkp3engyWDY3cHR4cmtGYXEtSXRfWjVfWFRhZGo1TlIyRW80RDB1M05aMGtCMFB0TWxVZUJLSmJzUDd3SDVPQVN5X2pkeGp4bUw2YWJZY2R4eGZNN2JaYmhQVGc4dA?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 21:45:18 GMT",
-      "description": "Un análisis visual parece contradecir la afirmación de Trump sobre la amenaza de los drones cubanos CNN en Español",
+      "title": "La pimienta rosa contaminada con semillas tóxicas ha estado a la venta en el mercado durante un año sin ser detectada",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPX1NlRUtVc0M0d2pCYmlLMEh6cnpLaVU4SDhGeWN4dkpRdDMtcUJtMmdnU3d1Q2tZWFQtemdlbkx3cERDVmRpeFNHdEQxY2hfWWlEc05yajVKaGpKNlVBeTlpSXNSVEc3d2QxVk11Y1JfVUxudG4tMWczc28zZG00ZlJ1SF9YeWNfLTBNdzNNN2s1bThEVEpmY3BBQzRObjl4S2tpZ1VqaXVVOUZ3cElHbFZyYVBzVjBsRFhScnA3RkljSjY4enpxQkc0Y2RBYWg4YVNRYXoxaVRpZ3ZydXFNcEl1UjhmWXJ0M2hFcVZXU1Z0dmvSAYcCQVVfeXFMTnU2MzAyNjdyRGc2STd2aXo1NFd0TWxuTXVFeERHUDhhUVNJRTRLVmZTbXYwOFk5S2Y1TFdSVTVYRjhvZUtBZDJaYk9Eb0o0dkZiM21pUWp6TzVNZnl4VHNwM0FueU5jRUd4T2R4cHM1Qy1zRVdKRWl1ZVg5VFZaTGNIZFVFdnQwU0JSeDRHWGJWX3M2ZmdwS3RqWndXUkZXRnc1RldQZVFveTh3N2tYS0Q2dUNibGlWRC1ESWphR2ZVcW9BRTYyRHUwLW80ZXFlRmduWXRYZGRPUGRwUkhncVhmQWhRT2FBcnFJOUJFVjZxWGNRYXBlUEhST3JBOFpxNzVPbXRPZlk?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 04:30:01 GMT",
+      "description": "La pimienta rosa contaminada con semillas tóxicas ha estado a la venta en el mercado durante un año sin ser detectada EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
+    },
+    {
+      "title": "El mundo no empeora, mejora: 42 buenas noticias para empezar 2027 con optimismo",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWExBaDY4TDg5V0tlalotMnRMU1RqUzBRTUJvdDl3eVhXTG45SDBZRjF5MmpGUldud2hueWowUEtGbDR3aklZTklGNEhsaHJTMHFMdmVYdHNMNnpQMHFPcjNJdXBNMHRLbVc1MGJkdXVuNUxhUEl2OWppU1NSTGdJdXFCQ2VIZk9rTnpLRWN1a1RkcEI2QWhJOVNlQ3ZLOU1MckJCbl8tbWppZVN4cUxNOHhWTU9ETVgxUFl4ZlpicG80N29pTS1PRWkxRkhXWHViUDZBYXlsN05YQWp6dnFRdlhn0gH2AUFVX3lxTFBhZWRReVRnNE5uZnNRTE95N0VoZlJQNXhvTkIxUDNZZ0lKeXlXRzJrS0RpdlE3U3JsYmJqZUdvZnliTEVNU0pmSm8ySXNqVl9aeUc0ZnRyVTUtV3JBbnRucmVqOC11cmNVanJqM3IwcUtRWFU0elk3TmxZVE9zN2xSVWUzdDRHVnh4bnljQTZfREpZTHFFZkJQam1mRVdNV2dwa0hJSDcwZDlIV2VJMUEzZWpuTElLNGM2UW95ekdUSUNqYW41ZUtIdXU0WUxJQTRLYzNnYUYwTDhwQ0otaG80T3hGN0pER1lUeTZtY1ZJNmVqV19jUQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 04:30:01 GMT",
+      "description": "El mundo no empeora, mejora: 42 buenas noticias para empezar 2027 con optimismo EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
+    },
+    {
+      "title": "La crisis de Cuba reabre la incertidumbre sobre Taiwán, gran centro global de fabricación de chips para la IA",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMF90ZUcweG5ieFM5ckw3YzEwcW1HV3ZpWDVxUzBpNlZyM3M3Qlo4MWVQVXZHNzYzTzdRLW54WC1uUzFib1FVS2lMU3VjaXlsUEx0STBzRzh4Zy1LdE5GVmFMZWpTTEFaTE41STVfSS1TdzNOMjcxRVZtRlgzaXV5LUdBV05DMHUzZVp1NWx5aUl0S2Y2YldRQkhoWnBhS3ZoVlgzc3hDc0ZvbVVhNEVoVk9nXzJxdW5jeWdWYlFFWjNmVFV2ajVRMFJrd0lLRmNMMnRPcFdGeFJOaW52VHA1aG9SN0xhMDTSAfsBQVVfeXFMTXFBYXNZSHRJMTBGcWJvMXNPWWZNODRuazVHWUZHNktKcDFmVEdXeE02bjFSRDY3dlFBMGZ1UFNKUXpmLVV4dzNvVTJKVVRiY193Z21ZdE44UjVnTGhPczJLN3c2X2dPb084QmIzS2lnWFY0a1FVaW9UQUF0VWMxMGo0Yzk1UEN0VHpYSEtQNFJ4YmxQNC13YmNfdEpvblcwS19zT3MweFRRSzJvRVNTWmdsT0xMdVRucWVyTG9VZVVtRUUySXh0b3pqUTdkclNEclpOQ0k1WnJsd25VR2dCNmFVNW1DVDhFS0xVSGR3TGhwQ3FBdWJGV3VHMnM?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 04:15:00 GMT",
+      "description": "La crisis de Cuba reabre la incertidumbre sobre Taiwán, gran centro global de fabricación de chips para la IA EL PAÍS",
+      "source": "EL PAÍS",
+      "outlet": "El País",
+      "domain": "elpais.com"
+    },
+    {
+      "title": "El presidente de Panamá corrige comentario de Trump sobre el canal de Panamá",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbEt4RzhPR1ZqaWU4RVBXTGd5VUlHTFR2NnpZaUgwcmFLMnhHbkJ0ZTRoU054cXIwU2djVEZscGV4V1VtQk0yc1Y1ai1rOFNVc3RILTZ2bXVUQ2IxOXN0OC1oaEJORzgzQUtmbDRraXpMUDYzVk0xVm1YbGsxQ2k1SHhXZDY1YlZXcEZnX01IMm04amtoV2RuMTg2Vm5FSzZu?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 03:20:44 GMT",
+      "description": "El presidente de Panamá corrige comentario de Trump sobre el canal de Panamá CNN en Español",
       "source": "CNN en Español",
       "outlet": "CNN en Español",
       "domain": "cnnespanol.cnn.com"
     },
     {
-      "title": "El escándalo de los ‘sexocontratos’ de Gustavo Petro conmociona a Colombia",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzJtTktyY0lzbFRoOUVmemYwQU1Wa0Vic1BNbTNMQlFWMVU5Q21MLTV1dk1EckZGQnV5dmFjMG5MZTc5OUx3Qnp1eUM5eVBwa192VF8tenJrRzB0MmxsODA3RzJPWHU0SV9tQ2NxTDNBTnB2SmZ6Yk8tTU40cTdKYWJBN0MzUXcwSGhjSnhwVVFaOGJjN05UX2RR?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 20:01:45 GMT",
-      "description": "El escándalo de los ‘sexocontratos’ de Gustavo Petro conmociona a Colombia The New York Times",
-      "source": "The New York Times",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com"
+      "title": "EEUU mantiene conversaciones extremadamente buenas con Cuba, según Donald Trump",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVkhjRjB3alRiaEJlZmx6LVpodGZSLUFNcjg4bjdaanE3emhHRnRNbERMbS1mUEJ3bFlxb1hUMGpTRU1YM3RGMldiazg5V3E1NmZGQ01LTWttWk94UVRFaG1XRjBnbXZvZG5lY3ZYM1JHbHdtT1ZuNy1jZk0wcm96aVZrT1JUeU5MT01RSGt6MHlpUmdKOTJHZFNnZDRQclZaRGVMTWxoNWJ3Z9IBqgFBVV95cUxOM2dXbm5OR3N0UEtpX3U2Ukt2bnRfUE02VkVicUhZTDJMazNCWTdnaGRHc1Q2ZGN2YkJHcEh0dGhtZW1uQ2xTUXZOdzZIZWJHNENIODNqaE9nWmMwaDFWbWwycjcxSzBvSnhFQ2c2ZXo2YVBWX21PU2FHYVRnUmg5R2tSZHFpSld6OHh3Yi1RLVRoeDR6SURfdS00Q1hhczdmNVcyUVZFakJwUQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 02:13:36 GMT",
+      "description": "EEUU mantiene conversaciones extremadamente buenas con Cuba, según Donald Trump DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
+    },
+    {
+      "title": "Mientras Rubio asume un papel protagonista en las iniciativas sobre Cuba, la ausencia de Vance llama la atención",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOUhRRW1NNHdxbjZndi1tTlVEZE1FMkRaREVwd0FjOS1PUE1ydDJ0MERkMHVRUzdUckNQQ0YwLUxjRWRGSVZIckl5d0w2a1ZXaGloUXF6NXJsRnZzaDRZaC1OdVdQT0tidUJLUTcyX0RwUmpaZUdwN1RYem4yTFJ0eHpQUkdyMGc?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 02:03:00 GMT",
+      "description": "Mientras Rubio asume un papel protagonista en las iniciativas sobre Cuba, la ausencia de Vance llama la atención CNN en Español",
+      "source": "CNN en Español",
+      "outlet": "CNN en Español",
+      "domain": "cnnespanol.cnn.com"
+    },
+    {
+      "title": "Dos cazas F-16 se incendian tras colisionar en aeropuerto de Arizona, EE.UU.",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVWxWbTJjRXJ5MVVObk1HZFotdjhEY3A4ZlM0RHJkbk14YS15elB4UFV5YnQxeERoV3lqX29BQ1pXWk82NV83Q1h5Rnh6T0F6MmNKdFBoU3oyd0lTUWw4UTN5ZmpBZm9venUtTER1RVgwN1pTT3U5V1hCRFprX3k4VEF5Q3lKcTltRUh5NlY4bHZkcVd4VWp6R3dMUW1rUdIBngFBVV95cUxPZWpIcWpTNk9wMjFISlkzdFRoRlVHWlRFTzgxSTVJNTFpZE1DYXpIbDVmdXdJSjNudk02eHNxQzl4dC04UGhoWkpzTEp2T21GYnV0VGxSaGtuYU9lWkJqdUhVLWFzcDctaUR2NGpCNE5BT2dlOG9BRTFNUGItOVd4WnhBbUZvVkkzV1lWLUxSQWlLUFI3dU13VndDc2RZQQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 01:32:10 GMT",
+      "description": "Dos cazas F-16 se incendian tras colisionar en aeropuerto de Arizona, EE.UU. DW.com",
+      "source": "DW.com",
+      "outlet": "Deutsche Welle",
+      "domain": "dw.com/es"
     },
     {
       "title": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts",
@@ -118,13 +175,13 @@
       "domain": "reuters.com"
     },
     {
-      "title": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUThBM19UbUd5RlJ0eGFmMEZDcGljLU9iellibU90eE5aZGhnOFdLOUswV2ppcXhFR3A2bnJqNUk0dUoxbDB1WWdLejFhR0dKWkx0Rl85dXFmR05Ud1ZWTF9zSnkydFVlenZUU3B5OUxOZFZXSFFybEExY3pUSGNXMm11eExFeUpQSGpCWURBWkkyX3BXQlhmOGR1TE9xdEJiRjVKNzRVRXYyb1ZMS0d4V00yRHIxclFfVmfSAc4BQVVfeXFMTjJTN205OVF3ZlhXNHlqZlZuMHV5NktrYXNKMVRhVHNia042VjhqVDF6ZS1tRFM4Sk1teHc4anJOUVctMGlsand0bUZiR19LRkpiRFZkbGF0c01xM083TDhNZWQ2Vkh0bU1kcS03czc5bGdvYjRXb3d0NVBGc2ptMVM0bzR4NXppU2pma0ZHcGVmbzVUTk1seFBpcEZSdmY1TmQ0ODUzRDBTME1CRTQyd1pfTk8xa2ZkWjAxM2s1Q21NYkk5aGNjam1tUi1KdVE?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 19:20:19 GMT",
-      "description": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba EL PAÍS",
-      "source": "EL PAÍS",
-      "outlet": "El País",
-      "domain": "elpais.com"
+      "title": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNek9RREVzZ2FINFZMdVdZTzZYMmlvMno3NFRIM1docHZPZFM5Vk04SlV3NXJ6VS1mbm14MzJNbDFLZHJ3VFpPS3ExMEh4bmtUVjlkX0xwVjhvVWdsN1FzanJpbUlQcjAyT2VZUGZOREJDTEExVmhqQVJscDl1YnE5Mk5HcGo1VkFXTHRYTkNIdWxNZ19VbXY2QzhRVlRLQnB5N2VSaFl3SXI1VVY3RjRsQV9hV3BSU0EybWZ1ckhxeEpSN3lWckk1Uw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 18:57:46 GMT",
+      "description": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows Reuters",
+      "source": "Reuters",
+      "outlet": "Reuters",
+      "domain": "reuters.com"
     },
     {
       "title": "Trump invitó a sus aliados de América Latina a una cena en Florida. Solo algunos viajaron",
@@ -136,31 +193,13 @@
       "domain": "cnnespanol.cnn.com"
     },
     {
-      "title": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbThKdUFwY1Z2MHMxejBfVWFDR3VmV2Z5Y1NZUmRmZGFJaWxHWmtZdU4wbS1FTndvdy1zNFRvcjZLclpKNkxjOEVjT21JcGhRU3FRLWU2QlZyRUk0RUtITzlJejJ3TWZLLTZWSzVFZzJrUTdjUzlSaGR3VGw5U0JoM3c4LVdiWEZKTXJLY2UtMlAwZnFhVkZxS3VwdVc4ZW9MMDR4VmF3NTFvSEZHWWRyOVRxRVMtc0dsaklodi0wZThBT0drZ0RvWmVmYVgyQU1VeFdhbU0xdzNMSjNa0gHwAUFVX3lxTFAxZGZXNS1Xdm81RFhHN0owTWFrTGQyN3dWNER1czE2bjU5b2RENzdLaFZza01TaHBhbkVESzNlak9mdzZWZnMzMUp2UTJOcXU1ODEyN01POGJOR09udVMwYlpuY0xHX0tzZS1ESlA1REVySGZQVldZdkMxNk9mSjBtVDd3bmluV2NzdFkyYXN4S1BYZzJOMl9QVE1HYjFfTURaVnhNbVU3OXlFczktZi1XcnFXcFROX3lEd0ROOVRJMUtkQldMUmtKWFJfbDNFLXI5bnU3NnNRYUpUSlRFSENRUlFsTHV4ekU3czlVRUVVXw?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 17:20:33 GMT",
-      "description": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad EL PAÍS",
-      "source": "EL PAÍS",
-      "outlet": "El País",
-      "domain": "elpais.com"
-    },
-    {
-      "title": "Cuba ya no cuenta con el apoyo de América Latina como hace dos décadas. Así explican las razones los analistas",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTVI3SUxDSmUxaTlfREhiZ2p1MnFOYTJBNVV1Xy1OdzNXZWY2dXNfYmlBdF9YVDM2VVNFdjRUbjJLVXh6WjYtMlo5aGxUa1ZLclhhbmY1eE1SMFBzNmJEWkQ3SmNMM2NpbmVHcHNrSUoxc1RBZG9uMG44bFdZV0JKMXV6UnY3M3U5blE?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 15:41:00 GMT",
-      "description": "Cuba ya no cuenta con el apoyo de América Latina como hace dos décadas. Así explican las razones los analistas CNN en Español",
+      "title": "Conoce a Max, el nuevo cachorro chow chow que le regalaron al papa León XIV",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObzltY1hBdUNEbm5Oa1M4SUU1NXFobjIzTTRZeVdUbk80TkMzelNmU3FRWmRsMElIVXQ1YjZvLXlid0l1T3o0RmgwVERQRnlHQ05wRmRWRDRreDBjWVI5QlU2Z3J2SWpabENRZGd3eEswSUVxamVqRkR1RGVnMWVhNVZOaw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 16:16:00 GMT",
+      "description": "Conoce a Max, el nuevo cachorro chow chow que le regalaron al papa León XIV CNN en Español",
       "source": "CNN en Español",
       "outlet": "CNN en Español",
       "domain": "cnnespanol.cnn.com"
-    },
-    {
-      "title": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeUVNd0RQRG1IVDYwUkZtb2NJXzFZVnB2a1lPQWloSk1pS0p6a1FvaWVsTjJ4dmR2aWxfSHdMRmNpcmFPUG16NFhfODJVOU5Nc0Fnc1FQeU9MWnNTb2Q5R2JTajAzYUhjNkt0cXdLdGQwSE1wQm5IeThPaEIxdmhMVjdNQm5WQ1BjOWtVbi1UdVZndnVfOS1hLXBVSVZocGZNTTFIN0d5ajg5LVhBQjNqMEN30gGyAUFVX3lxTFBlZDVaUldIN0lxeG1vVFdpUWdubDZvZm1IN3hPaVZCbl82dXhCeVlrUHlCaVEzM0lQb0pvcjZxOUt5N3ljTXJIVHZjdmRRc3hwZ1Jpb1Y1cGVkYl9KR0xXbV9ScTJEMElJck9KTnoxY1dXdEl1Q2hHQ3h4MXR2UFAzRVJoTVNHOUFDQ2NhbHN3UmswbnRyVXMtWjcyYWlsSUVpM21Yb2V1VUNjLUx2N0tCNFE?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 15:26:53 GMT",
-      "description": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia DW.com",
-      "source": "DW.com",
-      "outlet": "Deutsche Welle",
-      "domain": "dw.com/es"
     },
     {
       "title": "Muere Ana Gabriela Amato, esposa del futbolista colombomexicano Julián Quiñones",
@@ -172,103 +211,31 @@
       "domain": "cnnespanol.cnn.com"
     },
     {
-      "title": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoc283ZDVhLTdJTFhtUnlHMW5KaVRFVXpfQzlibW1Qb3ZiQ1FaMDVxa0gwZXFIWkpDRDUwQllRNFF5X0R4enM4YkdiSE1QOGMxNHMyeVFaTG5sdUNz0gFiQVVfeXFMUFVwLXY3UlVhRExMZFpYVEZLZFN0X1BLeDJ6dk95RkhhWGxRTTVJSTFGSU5MaUxfTkRiRXdMUWVkcldCVHJOTmFaSjR0MjVoMWFZT3ZBWEhwUkEyMmFybXl0dmc?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 13:27:42 GMT",
-      "description": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
+      "title": "El escándalo de los ‘sexocontratos’ de Gustavo Petro conmociona a Colombia",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzJtTktyY0lzbFRoOUVmemYwQU1Wa0Vic1BNbTNMQlFWMVU5Q21MLTV1dk1EckZGQnV5dmFjMG5MZTc5OUx3Qnp1eUM5eVBwa192VF8tenJrRzB0MmxsODA3RzJPWHU0SV9tQ2NxTDNBTnB2SmZ6Yk8tTU40cTdKYWJBN0MzUXcwSGhjSnhwVVFaOGJjN05UX2RR?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 10:10:06 GMT",
+      "description": "El escándalo de los ‘sexocontratos’ de Gustavo Petro conmociona a Colombia The New York Times",
+      "source": "The New York Times",
+      "outlet": "The New York Times",
+      "domain": "nytimes.com"
     },
     {
-      "title": "Los ataques de Trump contra Cuba demuestran que la guerra económica tiene sus límites",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc2N2eGFaNGJXWHNFTmlqYmNVXzMtTmV0YUpiN3NuRi13Wl9fVlRtQTRZZUtSVEU5WDdyU2lOeHYySmNHYkJNSUh3MllEX3d2NFI1VVpzYUZ4U1ladGRnejRsd1RaT2d1TEpQSENySFd6ZnRuS0lNMzU4QkU1bnRIbTNEOFZnVV8wQ3NR?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 12:26:00 GMT",
-      "description": "Los ataques de Trump contra Cuba demuestran que la guerra económica tiene sus límites CNN en Español",
-      "source": "CNN en Español",
-      "outlet": "CNN en Español",
-      "domain": "cnnespanol.cnn.com"
-    },
-    {
-      "title": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FclJpTUMyQ0J5ZGtPcS1lNHdmcFQ2U1JxbWU5V29ZREI1d1laakxrRU5FaUNaOTg2TjZuUHBZOUllTzNDUmMzNzlCVDF2MGpXNnNHMzF3dTRSTi1V0gFiQVVfeXFMTlo2eEI1aU9yZG93ZjdlTk5xYzUwQ2kxZDg0ZEN4NW95cHhiWFF5MFRxNTlOZ3NJdG5Id3ZYQi05SC1kdTZLcDJsb0I0Z0hCS2FjazZzYW5mSFJXUGV4SXZtSnc?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 12:17:11 GMT",
-      "description": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
-    },
-    {
-      "title": "3 posibles respuestas de Cuba al ataque de EE.UU.",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VZWF6OVl3N2ZNN09zclVCMTlHcHZoV0ZDSlcwaUp4VWl6S0lsTVJGTEdDTlZWeldDczN2VVQ0ZVJUdmNZMU82cFFJMWZZRTV1YzVOdHM1bDVCeDlU0gFiQVVfeXFMUHktYjMyS051TEtMamRkY0tESDZWaHZ4M1RvQlFtN193bnVxY2tPVlJOaHFOeDVqNVN3aGVqSTkzWFV1TU5SZW5VYXFpY1hwTXlUVXY1VGR0UmgtbFFZYjVITWc?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 11:22:05 GMT",
-      "description": "3 posibles respuestas de Cuba al ataque de EE.UU. BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
-    },
-    {
-      "title": "Trump, bajo presión: crecen las dudas sobre los motivos del ataque a Cuba",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQXZfNGVuWlVaY3VuNnVKOERSaTE4Y29GSDBaaWJKenNqVHZJMHEyWHBpOEJad1VIMmZpd1JBbDkxRXJDX2otY3k1YUlWMGV6S1BPYUFMdjdtUUFYQ0MxYVBiZXV0RzZsem9FQ1hJUWZMS1o1VnhjcFVIMTlkTldwdzl1MmFhRl9JT0lVb01vTGFhbEIxN2dURHNkYndReWtfRVh30gGjAUFVX3lxTE1kZG5sM2pRXzcxMjRsaWJDeE0zcktnSlhlREROaU5RNUFVSUEzRUZnWkcySDRYa3JzX2RPbktldzhUQWpWWmpKVTcwZTRqekJ0S3lrUmR5SlZ2WTctNG5teFp4dUh1Vm5ISlBFRlVHOHpjY1VkdllYZHdiOC1hZTdIakVGN3RpVUNETHhMaVlMQUo5WWliYkgzMXJsY3dhTE5RSjQ?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 11:04:14 GMT",
-      "description": "Trump, bajo presión: crecen las dudas sobre los motivos del ataque a Cuba DW.com",
-      "source": "DW.com",
-      "outlet": "Deutsche Welle",
-      "domain": "dw.com/es"
-    },
-    {
-      "title": "Alemania busca a seis desaparecidos tras el derrumbe de un edificio en Leverkusen",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlNLbXN2UVFidl9IdkJBWWVTN1dTNWFkdnJDeFhiTzdkdmQwMlhTWEkyY1JaNm81LWJXSVFnb29jLXNYTFRSbk1XU3FzU1ZSclREWWt5UTltVHU2MnMxUWUzTzVnRFpmS3RQQUdubnAwUldjX0xmY2UzbDBwdlprYVUxdDF4a3hzSXpYQmJXNzNfV0RLVkFHb1BUZ9IBmwFBVV95cUxOQzVoMng2Z0JJaDBaOUkwcHAwRzE4dEMwSXM4MXhJNXdVbjJBdWIyeElGeDY2Qk9LcVByRHpmTHRNVnRDTVladVNqOVBhZEV1Rk40dHEtdWdCNGdCSnZnM2xYMVI3X3Y0X2M0VExGVENWUzhoOG1rbFZaRko5NzlLNGtfMWJrSWZzNFAwVmo1UVlOd05SYjlUUDdGaw?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 08:24:51 GMT",
-      "description": "Alemania busca a seis desaparecidos tras el derrumbe de un edificio en Leverkusen DW.com",
-      "source": "DW.com",
-      "outlet": "Deutsche Welle",
-      "domain": "dw.com/es"
-    },
-    {
-      "title": "Las explicaciones de Trump profundizan la confusión sobre los próximos pasos en Cuba",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDIweVlSUGpLcGliSXhCSHl6MmFiUUxURmM2SERHYlNYcF9LbmR1U2VtOFdSWWhlVnN5LXVxTkFwVGhtUllSRDdObGxId2xEVXhITHJUYldLOVhPcTdUV0lOWmVISDBCa29SZFV3VDZmRzBpYWF0OW5HNWlsaDJQUlFfcDk4alhXM3hj?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 07:15:00 GMT",
-      "description": "Las explicaciones de Trump profundizan la confusión sobre los próximos pasos en Cuba CNN en Español",
-      "source": "CNN en Español",
-      "outlet": "CNN en Español",
-      "domain": "cnnespanol.cnn.com"
-    },
-    {
-      "title": "¿Hasta dónde está dispuesto a llegar Trump en Cuba?",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmhEamRvUW1iOUVkODVmWTZnYkR0Rk1BdFpCTm84akVJQ0ZEcGpPNXJRX3l3RUNVTzRvNDFpeDA1WmFtbnYxU05BLVpYUnBHd0ZiOUFVNHZhYUpITFliRGNXdEdSMnlYcVg2WkxNUTh2MWtodlk1R01wRE1WaDF5Y3p3Z1hzOUlleDJLdUY1MEh2TjR6anp6U2RPeGpfRThrUFhjakpzNm9CQ3JU0gHAAUFVX3lxTE9sLXBKMmZ2QjBHWjRxeXBIVmdpbngzWHVCcnVIQUUwYkpFcVNHbnRBWDUtWlNxckR4alkzOE5vOEZfU0kzWFYyS0syUTNWcGd4UjAtRXhBbWtYODNqa2FHZllJenBRbnliQlVhMXpYMjRhR1NJS0oyYTRwV3NkbGJoWU9YOElialZuVkp0UnZucnJTaVFLYVhaTnV1M2c4UHg4RWF2WUlZZTRJMFpVT0xSV2VtVW16ampwOGx3UnR4cQ?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 04:45:01 GMT",
-      "description": "¿Hasta dónde está dispuesto a llegar Trump en Cuba? EL PAÍS",
-      "source": "EL PAÍS",
-      "outlet": "El País",
-      "domain": "elpais.com"
-    },
-    {
-      "title": "Cuba: ¿y ahora qué?",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jLXBpZG9vc0pWbXBmLXJqM0pTWG95Z21kWlFPdjZaT0VpWmJBZnUyTWg1TWRGN1JvUGs2emVFNUFVdEhlcWhEUUVDMDBpUklmbWpWcDdpWEd2Rm9JdGFubGY0aWh2UnZMWVNn0gF_QVVfeXFMTWpYNHFsMGlROUZtcnJaTDRxTlZmQXNKNGJmRThoMlBpUmFUd1dCYUQwbGhxTWROVnQ1LTBkb08yV3R1cUw5ZTdKbzFqNHhIQUpNeVc1blBfTUtUVlNsX01OaldNSUZZMlM4bjRWYXU2U1pUVjl0Y3BoajJ3OENSVQ?oc=5",
+      "title": "Cuatro propósitos sexuales para el 2027",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2ZkaHFIUm4tLUZSczFxaE9CaU9uTDdHUG5VLWhma3BJR1FHMUdNRGJBNjRuOVJkV21CdWotNEFRaW0tUVc0REI3SHhOS2xER1NhTDRlbGFxNGtlSnBObEFRV01SN3htU1J6UkJXUW1pZnhQVlFfMWV4LXhkSzVsWm5XRXc3WllRaVA4QnkxcFRBUmPSAacBQVVfeXFMTWlXQ0pGOVVDeDlSWkhudFRmdnJQb2d4V2VSbkFNcXR3SVpDeUFVS2pZeWkzcHZVdWtXdTVDZFYzX0lKcXBWOVVEemxIQmhqcVVlMF85bjlkRzA2dXVGY0tGMnd2OWRRMVdEUE12N0tWUEdLOU9kTzIzc3dlUFlocG5UbWpHdHdDcVl4elRQdW5UdlBlWmdWVVJCSDBubElBUDBfa2dhaU0?oc=5",
       "pubDate": "Tue, 29 Dec 2026 04:30:01 GMT",
-      "description": "Cuba: ¿y ahora qué? EL PAÍS",
+      "description": "Cuatro propósitos sexuales para el 2027 EL PAÍS",
       "source": "EL PAÍS",
       "outlet": "El País",
       "domain": "elpais.com"
     },
     {
-      "title": "¡Que vuelva el canapé! Seis bocados de 10 en pan de molde para Nochevieja | El Comidista | Gastronomía",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa3VFWlNrME81MkFNMF9QRTJ3OHNnaXN5VklPQlZiSGlZVHYweDZnOUp0VE81SDFHQjg4TS0tcTg4d2ZXcUZCWldnVlBIWEhJcW45LWRkNm1LUGhIS1lhT0lBWmc4SWdGNkhCM2t1emM4d2Q5UDZXWHNmOFV5QkFvcFAyR3QzZnlTTXBmay1tRlotU3BrdFFsRV9XaE5YTGZKa3ZDeS1FbW5vM1hvWXd6THB5OW1ZSEE5X2Z0MUNuNkR4eVoyVjh6RnNDWQ?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 04:30:00 GMT",
-      "description": "¡Que vuelva el canapé! Seis bocados de 10 en pan de molde para Nochevieja | El Comidista | Gastronomía EL PAÍS",
+      "title": "Carta desesperada a los dirigentes de Vox",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGhFU1ktNVRJV3NMVy1XTXBOV21oOXExQlRMcUltekVzdGg1bWVtdS1DX2ppQ2k0RWJ5VDVWZmxBMktCdERQemlpRVlJbGo4dHB4dzJoU0g1OHVtOUlXNEMzVG9QckQyWlB2dmxiV3lDZlR0M193b3lCbVZfZFdsOFl5dkl4N3BMbkU3adIBoAFBVV95cUxNVmFwdkVuRFR3X2JfU2t1MFN0X2tvZGNCVWtyNDlnOHlaekgwUktUaUF5eHhuMXVNMVBTT213RWR4RWMwNEhsR1Z6Z0YwOGdjeGZuTUhtaExyN1VJV1NBZE9tSEsyLUljRG1oNVNmVFF4VDBRYU43Q3JKMjBxQzVQRGVOdHNjRUt6UHJyUkRQV0V6VW9kWXVtcEVaX2htc2Ru?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 04:30:01 GMT",
+      "description": "Carta desesperada a los dirigentes de Vox EL PAÍS",
       "source": "EL PAÍS",
       "outlet": "El País",
       "domain": "elpais.com"
-    },
-    {
-      "title": "EEUU ataca Cuba, en una escalada que deriva en una ruptura diplomática",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFMzbVR5dmVpTjBmYmFNeGs1eTNaZTl0VkFxTHA5dThwNDZGYkVjTk5DejR4R3oyVFhHSzBCZU51MXptcUprdktlVUdtZEo2TUhaSDN3dW5BbnA2ajZRWUNfM085WVRvNUR4S2FQUUxhdG9vckxQelM0UkxnTk0xbUNEeVRkNU5vVzJBNEJaZGg1bWM?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 02:21:00 GMT",
-      "description": "EEUU ataca Cuba, en una escalada que deriva en una ruptura diplomática AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
     },
     {
       "title": "El ataque de Trump: así fue la primera ofensiva militar en suelo cubano en más de 60 años",
@@ -280,22 +247,13 @@
       "domain": "france24.com/es"
     },
     {
-      "title": "A horas de atacar Cuba, Trump insiste en la amenaza de los cárteles; Mexico descarta intervención",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbFdydDFZMHh1dFJtRzh0emNNTDBZeE9xUjBLc3FmTzVKS2c3Y0NHTldqekcxOVR5TW0taGVMeDlpT2gwS29PSV9hcTFobzZrN2tUYlZubXpkal8wclp0UEJqeFY0MG50dzZEbUIwdXZJVkk3d3ZpWWV6V1BaYTN0WURUTDlXVjFSdjBfTW1BRUMyLVdRNk9n?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 01:39:00 GMT",
-      "description": "A horas de atacar Cuba, Trump insiste en la amenaza de los cárteles; Mexico descarta intervención AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
-    },
-    {
-      "title": "Qué saber sobre los ataques militares de Estados Unidos contra Cuba",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOG8wSFhQclVKMUxtTVR3M3MzUDh6V0p1TTgyUVpEbGJETXgxdzZkQmRsYm9NM1p3VjFSYTdEQ0ctVUg3aVBqM2RWT0VRU05TNGdRV3llelBySFI1dFlCZGlORTY4eGNfWHhVcnppb0xVcWt6N21tb0IzX2pWcFpPZExzaFdOQWEtVnlxRTFwUGFoV0doQUpzYkNfRzNzMjZENVJ4a2kxRmpVSl9pY1dz?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 23:26:00 GMT",
-      "description": "Qué saber sobre los ataques militares de Estados Unidos contra Cuba AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
+      "title": "Thousands of Cubans march in Havana to oppose US attack",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS285aGF6Y2RBQVRXYUVZOXBiM09fM29lMmxnaEduUUlJWUhwcUNsclQzUGFxbV9FbzdYVzlTMXJ2dVB3QVhrRndraWhIVkVrTE9UblJja3hxdHE2NHpEV0VfMTVwck9IYmE3VUhQRm9KakZudzRURnl3STBrakk2OFdZcHQyQ1Z5VFNxd3laaWhFbFNPQnpYTXBDUnAwQQ?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 23:36:00 GMT",
+      "description": "Thousands of Cubans march in Havana to oppose US attack Reuters",
+      "source": "Reuters",
+      "outlet": "Reuters",
+      "domain": "reuters.com"
     },
     {
       "title": "De la Espriella apoya ataque de Trump y pide indagar si drones de grupos armados colombianos vienen de Cuba",
@@ -305,24 +263,6 @@
       "source": "France 24",
       "outlet": "France 24",
       "domain": "france24.com/es"
-    },
-    {
-      "title": "Por qué EE.UU atacó a Cuba y otras preguntas sobre la operación militar en la isla",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03TEh6b1h3V1NTaWxNRVI4dUQtUTZSWUkxeU0wUjc4WndqN3UxcHhqRzdWb3oxNk9VaTdia2FkVEswQU1ld2hNYmpqZlVheFNoMDRSRFVFSkPSAV5BVV95cUxONzIxOWVGdkFaUHNvX0xGWkV3MmtqY1dlYmxxQXlJeFE1VzhWSThicWpVMXhBR1A0WU15THRjTWktY29yNWhVemxTZDNCTVJCOWVuOVJudGZpVmRKUTF3?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 20:42:05 GMT",
-      "description": "Por qué EE.UU atacó a Cuba y otras preguntas sobre la operación militar en la isla BBC",
-      "source": "BBC",
-      "outlet": "BBC Mundo",
-      "domain": "bbc.com/mundo"
-    },
-    {
-      "title": "Carlsen ahonda su crisis al no renovar el oro en el Mundial Rápido",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOamRSZTFiYTZxbFp3SVVmT0g1LUttdkZHS3FjTFRncXBQZjJYYUhlNHJweHdFMml0YmVSY0x4SVBwa2ZJNUJsb2QtdzdUTzMtMjMwUVZhZ0JnazQwOUF0VWxhSXplODJfNVdVcFVfRVJ1Q25ZWm1PeV81Z19uYVdPNXhmcVQ3QlN1RHR0ODl1dzdwU3ZUVUp6Q2hKOXNlUXlyZlV4QmItdnNoc3VPek5zNHlpb3dqbUFPV3JPeNIB0AFBVV95cUxOUGFOY1NBMU16OFY0V0ZDX21ScWdrQTg0OU9yNkFIR05IZVlIcXk1Rk1GXzZndGxYRG91ZDU0M2Z1a3VPMTg1WEF1NDV6aG9ER1JGVkJBUUl5bGNyeGc3ckpBVjB0cHV6bE9kczl4THlUMkUtN2ZLX3kyRzE2MFplM25GWmRBR2VudmxiY000SW90TXBWQVpzWnA5SkFGVkVtX2lEdlZNZGx4cUdHM0w0cXdyS29XcnlKVkdNeW1McFNsaU9QcTRYVUtFbkQzMzMy?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 19:56:16 GMT",
-      "description": "Carlsen ahonda su crisis al no renovar el oro en el Mundial Rápido EL PAÍS",
-      "source": "EL PAÍS",
-      "outlet": "El País",
-      "domain": "elpais.com"
     },
     {
       "title": "El ataque de Trump a Cuba es ilegal e indisciplinado",
@@ -370,15 +310,6 @@
       "domain": "dw.com/es"
     },
     {
-      "title": "\"Avengers: Doomsday\" se mantiene al frente de la taquilla ante el embate de \"Jumanji\" y \"Werwulf\"",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMllOVDA0WFlRUWY3bmpiVzBHNldRYWMzWUhVTFlzSW5QVGRBZGJSWE45dnFqOFZaMktRTTRKUFZJYzVqMzhUMU4xTjJ3b3VYM0k2blJFajBORFVBOW5ESVAtcVpJc2hyLTlFcEdEYkEtNEw5ZnFXM1huQzhQdkdOc0RWaDkyV2ZMX2M0UF9BQ2pZN3FJQ2tjVkUzdk0wdjhBTkF3dDEzNlhTVVRscFJhT0Q2MHFOVUk?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 19:01:00 GMT",
-      "description": "\"Avengers: Doomsday\" se mantiene al frente de la taquilla ante el embate de \"Jumanji\" y \"Werwulf\" AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
-    },
-    {
       "title": "El Consejo electoral de Haití anuncia el listado de los candidatos aceptados para las presidenciales",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTS1OVHJWMTVrbUpzd184YUJwN2d2SGtXUlFyVnNUYW9HRUUtM1N6SU5zNWVJakZlWVJEMHVFeXFiMFVDck5PTUdsUXNxNDJJV3FjWC1JMHB3Qk4zdlZzbTJQUC0xVGZUYVF3aEY5MGF4Q1JSeGJLV3F0eUw5b3hfQjlwcjloZjZUUzkxaUZacm5WSHhJcHFKOUVtbVlpNjRNUUVMUWNZajBCT0dLS0hDLWExanpGX0lrMm5QNEZEMVJEMmRQa0EyZ0JqSzg0bWFMTWVMV3JMRWFISlBMWkM2UFZlWFozY2k5YUpaTlhNX2t5NjRE?oc=5",
       "pubDate": "Sun, 27 Dec 2026 17:51:10 GMT",
@@ -415,31 +346,13 @@
       "domain": "nytimes.com"
     },
     {
-      "title": "Espías, empresas fantasma y contrabandistas: China a la caza de los chips de Taiwán",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVVBEbkVOc3NuLXpkVFBYd3JCQjBjVnRVckd1QjNrSThYNk5KVHJtb1ZycWJUWVdKUmx0WnRoWGp2LTNJU09tUzBZMS0tOVNaTXZrTDVWcHN2NnVlWG85T1ZUemdhLTBhcXE4REtRQ3prRllVV01WcmhvS2FBejJkVlZLR2MwU1E2Vk8tQXcxWTk?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 05:30:09 GMT",
-      "description": "Espías, empresas fantasma y contrabandistas: China a la caza de los chips de Taiwán The New York Times",
+      "title": "La fiscalía retira los cargos en el caso del autor acusado de inspirar un crimen con una novela de vampiros",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWxPck5UZ29EYlQ5ZHk5enJRQ2ZUTjZWdWxkTEY5TkxfdWJBeE1xd1g1aTZ5eDlRcTF0OGU2eV9PUVJYbV9tVmd6cWVxNFZCSHBuWHhNcS1MRkhYclpYcF9vd3VPdkYySEdMVGtJVVR2MmQzZW1CUXc5bGhMcHJaamlleTE1VTNHVWVwbVY0STFnLTF0M2JqZXFLSXJIRVhiYkI4akhpcUI5LUhkbkE?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 19:54:50 GMT",
+      "description": "La fiscalía retira los cargos en el caso del autor acusado de inspirar un crimen con una novela de vampiros The New York Times",
       "source": "The New York Times",
       "outlet": "The New York Times",
       "domain": "nytimes.com"
-    },
-    {
-      "title": "Sam Altman, CEO de OpenAI, advierte que IA llegó a un punto de inflexión y pide más regulación",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVDhMUXNCQ1UtZ3RHckprZlNjaGVnMHN6QVp0VS1Mb0VlZmpobnk4LVRTNHBEYkhNYXJIeXNDRzI4aXpJYXA2ZXo4ZE1yT0dDUWx6dm45aTNLQ3hDbDNxblAtaDl6dnpxRmVWOXVzTEh1cXdZSjEwWTExS3BxSk4walc2Mnh1aTBCMGZ5T1NzbW1fOGI1?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 02:24:00 GMT",
-      "description": "Sam Altman, CEO de OpenAI, advierte que IA llegó a un punto de inflexión y pide más regulación AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
-    },
-    {
-      "title": "MLB dice al Congreso que perdió dinero 7 temporadas seguidas en su defensa al uso del tope salarial",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVHRvTUVwaTloeFViNTFQZXJaQkpubTNfVTlhM0FPRlhzSW1fVVU5emw0azVmRFpqa0lySzRKYjR5U3BrdnhHM1VkNVR2OWh4Sm9CNUVadkRUa3h6akxsZW1nTVFoM1RlMlBNcUxTWU5EcWhsc2xVY2I5TTYwLXNsdjVLZw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 22:38:00 GMT",
-      "description": "MLB dice al Congreso que perdió dinero 7 temporadas seguidas en su defensa al uso del tope salarial AP News",
-      "source": "AP News",
-      "outlet": "Associated Press",
-      "domain": "apnews.com"
     },
     {
       "title": "EXCLUSIVE: Venezuelan shipping tycoon Ruperti says his detention followed bid to recoup $610 million from PDVSA",
@@ -460,15 +373,6 @@
       "domain": "reuters.com"
     },
     {
-      "title": "Verificación: Video de Sheinbaum fue alterado para simular prohibición de la Navidad en México",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbTRvMUlDdzVuMTE0cW0tRnZ1anBmVVZJNkZRV1N0MjNJVEhnbnZxNjNWQXdySjlPWlBSd01VTkxzV0ZtOGdPNmE5Q1hESmVVOFVtVG5vN1Frc3UtU1h1aVdJMXp3X1JtS1dMbWcyMEtOUmZrUnFJMTBkRC1EenhqV1J3ZmtGck1L?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 14:33:42 GMT",
-      "description": "Verificación: Video de Sheinbaum fue alterado para simular prohibición de la Navidad en México Reuters",
-      "source": "Reuters",
-      "outlet": "Reuters",
-      "domain": "reuters.com"
-    },
-    {
       "title": "¿Es suficiente la \"Guerra de Todo el Pueblo\"? La estrategia de Cuba frente a un eventual ataque de EE. UU.",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQemJKM0d1d2pzUEZ1al9VRjlISWRsdjBobVV0VHVXUnIwaGlncUk5WW00RWVUZ3ZjQmVNOHFFNVFPTTREQjFDYXJxclFleVRLLUdPeGd6TlRkdng4QjRWYkNFZGV6UmNQNUlhdEZvaGdhYWFnUUVvV1lwZ1d3Y25USTZvS3p6aEkzMEEwQVBEdGdnLUhDVHo0bl9fdGVfaUVjU1R2QUxxdjFFeWxBUjBJWVRrOWNLLUJIeE9oc1VGOXRZY0pWT3Z4elc2Q1FVNmt1MWFtZUpCZlVSV0ZFMkYwTmgtMm1SQ0toai1TVEZ3?oc=5",
       "pubDate": "Tue, 22 Dec 2026 23:28:00 GMT",
@@ -478,15 +382,6 @@
       "domain": "france24.com/es"
     },
     {
-      "title": "Mexican, Venezuelan leagues to allow MLB players in 2027",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeVoyUUZHNjU4Xy1nOEUxbjJNMDlJUWdCZkRZVDFlaXhVSHBSRm9lM2tpWC1TQUpBZ1dxdWxYX1JhaHhOaUNoelBUSkM3UFlMS3dLWU9kM3JERjNabmtNR0RBTThBcTlFTkhOeldJcDdyWm1NRWMta0hrTmVBNVB1dnJiTURvYWxiRUNWSGJreEltUElZbmN5a2dkeC1Qdw?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 18:28:22 GMT",
-      "description": "Mexican, Venezuelan leagues to allow MLB players in 2027 Reuters",
-      "source": "Reuters",
-      "outlet": "Reuters",
-      "domain": "reuters.com"
-    },
-    {
       "title": "Europe's Vega-C rocket launch postponed after Ariane 6 delay",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb3R5a05JelNONFN3MjJwY0c5cUdnSzktRExVamxLTGRDMUFnVnJWTjJwUHdUNnZLdWs2SWVRUUVmYi1ReWR2VUdsT05DRFZaSnhSNzFxekRCanJpLXFlSXZSVVk1OFN5S3ZHWXJEbDd4cGFaaDUwQ0hoNHZhZm9QZUplWHdON05rTUh0QzFzeXFCU0FRWFg2QlBzVjhuVUl3WGt5NktR?oc=5",
       "pubDate": "Tue, 22 Dec 2026 12:24:53 GMT",
@@ -494,42 +389,6 @@
       "source": "Reuters",
       "outlet": "Reuters",
       "domain": "reuters.com"
-    },
-    {
-      "title": "The 100 best male footballers in the world 2026",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbW1LeXBuTW1ZXzFDS1FiVzhHVHZ4bVdLdnpleEFOdWFnNkdDNnBNS2UyWG82UUVwV3pSOWpGczZveXcyXzUxWkdDWDlMaXFfSXFUczNTaS1sZVhKYmpyakNmakozZHQxQkpOVzFldjh1amZCekxaTGhNV3Q0eFJGMk44LWg4M2hfdWw1R19DcXdGamduczdXbl82eWdjak9mM2ZYVldId210Zlk?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "description": "The 100 best male footballers in the world 2026 The Guardian",
-      "source": "The Guardian",
-      "outlet": "The Guardian",
-      "domain": "theguardian.com"
-    },
-    {
-      "title": "I am one of the last of the Abuelas – the grandmothers still searching for Argentina’s ‘disappeared’. I’m 87, but I will never give up",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0lLTG5xVGZfWUIxbnZhYlVLRmNFZElJZllCeERqazQwS2hpZnl3SWhzam1JYnc4S0VIU0wzR1BFMUV3amE5M2lpdkNRYnVfNEppSTJ3N0VwbElwYlVCT1FiRXlkZmRfWnotX1lweVBwVk02bktUMkc4b1VBa1ZHeGNaRllKdjlLY1BSajF2b3lGVFVUWDF0alBubXpLTTdpdDhYaEFwaU15VnRpamc?oc=5",
-      "pubDate": "Wed, 06 Aug 2025 07:00:00 GMT",
-      "description": "I am one of the last of the Abuelas – the grandmothers still searching for Argentina’s ‘disappeared’. I’m 87, but I will never give up The Guardian",
-      "source": "The Guardian",
-      "outlet": "The Guardian",
-      "domain": "theguardian.com"
-    },
-    {
-      "title": "Robot surgery on humans could be trialled within decade after success on pig organs",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdXZxRzdSUWYyaVFwb3hodEZpME11UFlVY1hhNlVfNGRadnRNVmw0R2RzeGtiSEFnaGExZW90QzN4Rm5OUUZ0UnhCbUlXVVB5clFuTlFLUEZNbTdrQ3JCeU1VSWlnM0pBYVhUSEpoc3ZHeDV3NXZkRFdkOUw3ajJKVGlHdUtiTW9qT3RRZDJWLVZJN3d0NG1zSWRGWFhOYlFSWURhTlNhbWlkSmJxX0VpTldTQWExeEozRktHWE9RX1JyR3RSQnAwRXRZdw?oc=5",
-      "pubDate": "Wed, 09 Jul 2025 07:00:00 GMT",
-      "description": "Robot surgery on humans could be trialled within decade after success on pig organs The Guardian",
-      "source": "The Guardian",
-      "outlet": "The Guardian",
-      "domain": "theguardian.com"
-    },
-    {
-      "title": "Assassination attempt in Colombia sparks fears of return to bloody past: ‘It’s a devastating moment’",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcnV2ZGhVSHJNOC11enV2N25uVDRSYms4QV9scFE4MTF4YlJCU1V0bzEzazhyN1hCalF0Y2NSSXFMd2RySVZKUHRmUkltbk5DajZnTmNlNW93NGpIcHF5NTZrcjN1UHJMdlA3X1NXWGNsdW5kWEZFX0lxdTk5VU9PYXhGa25VcUZSdTNEdlRKTDNyY1R1cjhLRW5pSEJvQQ?oc=5",
-      "pubDate": "Fri, 13 Jun 2025 07:00:00 GMT",
-      "description": "Assassination attempt in Colombia sparks fears of return to bloody past: ‘It’s a devastating moment’ The Guardian",
-      "source": "The Guardian",
-      "outlet": "The Guardian",
-      "domain": "theguardian.com"
     },
     {
       "title": "Opinión | Rodrigo Chaves sigue los pasos de Trump en Costa Rica",
@@ -584,24 +443,6 @@
       "source": "The Washington Post",
       "outlet": "The Washington Post",
       "domain": "washingtonpost.com"
-    },
-    {
-      "title": "The Guardian in Spanish",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tZEd2dW5wQUlNN2VhYnNLQ0RidmdWT1M1U2tOQUREMHp2UlYwS0pBOU5CbEZaVHJlb0tqQjgyYTBMRFNVakx5RVVfdTFFWTdOcmpOUWJ5anRIM29pOEJ4ZTVYVEhHVmFMUXBFdjc4NlQ4Zw?oc=5",
-      "pubDate": "Mon, 09 May 2016 12:26:27 GMT",
-      "description": "The Guardian in Spanish The Guardian",
-      "source": "The Guardian",
-      "outlet": "The Guardian",
-      "domain": "theguardian.com"
-    },
-    {
-      "title": "La crisis del agua de la Ciudad de México",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObTVMTDBaa21sMzFoRFJmeldsTDFDTks0NHRfWGxXbDR6eFhkaWhnWFRZbFhSSDZScDNnUzNTLXpzdmE3ZFF6WFh0QTBMbVZpNHFjLXNQc0ZRVkJnSlRXanZrWHNyb1VWU0ljZ3NTRjVmNGZzc0JOWEd5WUhEcWZHZTdLSHVraGkwN3NUZDF0WUJZdw?oc=5",
-      "pubDate": "Thu, 12 Nov 2015 08:00:00 GMT",
-      "description": "La crisis del agua de la Ciudad de México The Guardian",
-      "source": "The Guardian",
-      "outlet": "The Guardian",
-      "domain": "theguardian.com"
     }
   ]
 }
