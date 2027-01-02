@@ -1,132 +1,75 @@
 {
-  "updatedAt": "2027-01-02T01:44:35.321Z",
+  "updatedAt": "2027-01-02T09:42:09.604Z",
   "perfiles": {
     "claudia-sheinbaum": {
-      "updatedAt": "2027-01-02T01:44:35.030Z",
-      "status": "ok",
-      "items": [
-        {
-          "title": "“Nos va a ir muy bien”: Sheinbaum comparte sus deseos para 2027 y presenta a Rullo",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNmRMd3ZoYUlMQWtjSWl1d0FPTXZVTnZsOWpRWHpWWUpHWnZTS3RKNm9LLS1LWnVoM1VybGtRZmZHZFE3N1QzTTNRVmxOaU9rd0h2SWtnS0JBUVpSNVpMTlR1ckxUTzBfMEVwTEQxQmZXR1NPYXIxNFczNXd3RHN1V0w4S2ozTFVlVFI0emF6c1VVRlBDYWdzT0xFU3BSTlk1N2Vid25PQmtTeVHSAbgBQVVfeXFMUHZfT2ZvNWNNdTl0eFBpcUpTaXFETVRjU0VjMFJLOTE2b3FINndJdHVZeE8zNDRuZG5NTWJuNzJocS0zRU90Q09tZ1VqR24wN2J1S09IcGVQNjRvRDFaWDM4Y25ZaFNXcFQtSTh0OE04MGRLcEUwMGxsTzVBYnRBVmI1M1VVdElMSUhia1RULUl5UWpBdU9QVWFrRHZBNEZwWFNqRGstMjhvdGVzcmd5WEI0THdaOTI0UA?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 21:55:00 GMT",
-          "description": "“Nos va a ir muy bien”: Sheinbaum comparte sus deseos para 2027 y presenta a Rullo Expansión Política",
-          "source": "Expansión Política"
-        },
-        {
-          "title": "Sheinbaum y \"Rollo\" desean feliz Año Nuevo a los mexicanos; \"a todas y a todos nos va a ir muy bien\", expresa",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYm9tTlptbU5UazlmX1NqTnk3aHhDRDBwRTQ3TlFqcnVtLVRtUnJFb1puSHRtUkhKa2JKNFh0Mm1nSGpWRzZ6dFZ0OXpRaXpDVGc3a3JsczhqbkFfQ2F6RzVjRkFQNnlRanpSa3I2Y2M2QW12YmNIcWgyQVM4blZyOWRKWno0VFJpX0xremg4Zm9wdTNNWkdyUzJJV19qb3JYU25oVG12MWxVOXhDanUzRUVGYVBTUHJNMDh2b3E5UnFmSDQ5akdVczFVX1VaajB2WmNIeUkwa2JxZ3pPejUwZkJTUjlteGFJWWRLN1dlYw?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 20:38:00 GMT",
-          "description": "Sheinbaum y \"Rollo\" desean feliz Año Nuevo a los mexicanos; \"a todas y a todos nos va a ir muy bien\", expresa El Universal",
-          "source": "El Universal"
-        },
-        {
-          "title": "Sheinbaum presenta a Rollo, el lomito de Palacio Nacional, y desea feliz 2027: “nos va a ir muy bien”",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOT3lTVWZWc21sZVdfQm1aQW5DcjVDOGppZWQta2Z6cThtOG5leklTencwOVc5NXFWWkRub3JWeEIyMl9hWFVNSjlDQUh1UWhwbUxnSVpOQ1g4ZkRfbExSUG5FdDZadEtGakdoejg4R1pzODZDTlFWSDdjdjZJbzl0Uk9nQnlvem9WLWVVX1V4YlBlVGN3bXNza2QtcUtIMHFyYS13MTkzT3RvOU9BYTdwSk5IWmhuNVVKa1lzeHZKSk5mWTVkVXRqN20yS0xKdWpoeU14Tmk1Tm5CNDFYZ2RUUnphMVZvUVhrVTE2MzFZVFVzaFZkRVU4cjlR?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 18:52:00 GMT",
-          "description": "Sheinbaum presenta a Rollo, el lomito de Palacio Nacional, y desea feliz 2027: “nos va a ir muy bien” La Jornada",
-          "source": "La Jornada"
-        },
-        {
-          "title": "La mañanera de Sheinbaum, 29 de diciembre, minuto a minuto",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWnFnX2otZGVycGZSdFFxTFpDS1NDSzQ0bGZpcHBZbXdwc3NMZ015Y2Fic0h6WUp2MTZwVHFWZjg1MmY3ZFJoV1J6b2xsUE9tZ1pCMW10ZXc1MVVhUTRCTm8zZXktRDJvc1dxdnJrMllwRGYyYXl2aG5VeDR0bTA2SkhnNU85Zkg0MXJ5LTU2N1dwbGR1VEYxSU1IRTBLUdIBsgFBVV95cUxQUGJfOFdmWUplRG1FVS02Q3VFdWZHcEwxQ2FWZ1h0WXozajNFaWpqQ2ZIMUxPcFpuUTQ0NTJSX1czSkRWc2E0Q25URmstRy0yaVNzeTVVNEd5TlJQanljdUsxQzFrQ0pBOE00Z1hkeUtmYVVsQU84bFYtdkZkZzN4ZE1Zb29iMklxYmJTTGFLZ3BxS3RKVVN2TFQ2cHhmWnd3SV81R2VWMXA4ZlhSQnJ4UFF3?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 15:12:00 GMT",
-          "description": "La mañanera de Sheinbaum, 29 de diciembre, minuto a minuto El Universal",
-          "source": "El Universal"
-        },
-        {
-          "title": "Elecciones 2027, el “six-seven” en el que Morena y Sheinbaum se juegan el futuro",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdDhBREpiWGFEc2x2OEtQTkRhb3JVajlVdnJjZzNNUVp4Y0JsVlFGSVNhVDJPZUQySVlaVDY0NjBaWUVkVXQzVkVwZFk5Q3N1V2RXVnVjMGRiTEpZVFBIblZjR0FmRWd0Wm1tY1VpUC01dm9vVlAzVmtrdGNWYTNMczRlQ1c0QlM3QUtkakZwakFNb3pfbGxXOFlVMHlaY0N0NDhfZC13RFVhY2Nod20wTjl5d3FUSWFlalZR0gHPAUFVX3lxTE5zY2dtdlpvZjZUbF9OX2NscXdrTXp1SmNPUjl1UVRpWThBaUtSWjU2cHVudXpDdWtORjBjOGFKdnR0X2dKMFQwQWNrR01LczZkX1l0R2tlU2xpWDdWeGF1emlvUmptS0w4MXFVQ1BpdEh2SmZvNGdXZDFQX2hINWgxY192NEpDSlhYcGxJZ0NMSS1oSXFWTmZLdGNJV3ZieDRNZXdaVE9oRGZ3MUNnLWJLZFZZc0hxV0twREd6cFF2SjBHcE4tbFZ5QjFDeUpnTQ?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 09:30:00 GMT",
-          "description": "Elecciones 2027, el “six-seven” en el que Morena y Sheinbaum se juegan el futuro EL PAÍS",
-          "source": "EL PAÍS"
-        },
-        {
-          "title": "Claudia Sheinbaum despide el 2026 con el popular gesto viral del '6-7'",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa3FZb2QwbEtDQVpmeWVTU045dVZqOEhiNXV1bENKOWVROHBSNlZiTHJZZ0dDTzhtSm1iZG9jYnRLb2x0UVlIWDBERXJZY3pRVlBjanVPSDFEY0pJbEdjZVNZZHc2MHhNbzNBSlAzN2hUQ0RFZEtfd2dycHNvQlFkTTBOZk8zeDhWajlXZGVuSmVTVlNNcGxSOVZOaHJ0SWpkeGdpanVsX2NDUkVmQUVNdWk4WVp5LTIxYU4xZHdIVk5XNlhYUGRfRENPVHN0bGpUMXE3RTZuQ3JYMUZrMk1jY0dRZ3NVWFVLdHR1cmtSUVFmNDlLUllF?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 05:27:00 GMT",
-          "description": "Claudia Sheinbaum despide el 2026 con el popular gesto viral del '6-7' Telemundo",
-          "source": "Telemundo"
-        },
-        {
-          "title": "Adultos con INAPAM reciben $10,588.65 al mes por orden de Claudia Sheinbaum: de qué se trata en enero 2027",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUXVwaE5tMjNNQm9heVgtZ3RFLU1ZclF6ZUZZV0Z5eHpPN29pTjJ6ZVdMMms2a2lQc2ZHSFFvd19lYWpqUmZtcGNtNmdWbUVsN0hGSDlUcTROVm9wTzYyWC1aSXhKRzBfVlNKMGdzZnd6QlU2cGZSbmwxMEVVZHpIU3JWdVBqVnZoMVNUOG9xckljdHV4S1FfMFFfdzRYWkRWd3pQLTdHd0NESk5LMlBMU3JFbWFkbVNrT3Y2TnN0M1BFOHVYVWdQdkRnN0NOZ9IB0wFBVV95cUxOUzI1b3dTcVNtWWZ4QlpULVp2XzRYWUVmYjdsZGVMSUdvMjJENUxmenNSOGF1YTZfYlhqU3ltczNIN1cyRGVXSGR6V1c3VV9NZWh5QnVhYVlxeFlCazE2VEdMN205ZF9CcUlKOTJJdExEc2hlUUtfdW1yNC1wTEdhNXNFblNIelNUTTBNc2RmaE1rZnNsSmVCa2RZMy1JYWV4WnpwY2FETlpGTWlGOGlQWklWQ2NfbjEwLXByc2lhYWxXeWp2aXJ3SzhTQnRwbldEQlE4?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 14:19:35 GMT",
-          "description": "Adultos con INAPAM reciben $10,588.65 al mes por orden de Claudia Sheinbaum: de qué se trata en enero 2027 Ambito",
-          "source": "Ambito"
-        },
-        {
-          "title": "Sheinbaum endurece combate a la piratería: proveedores podrían cortar el internet a usuarios en 2027",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdkZDSUNtYm5fSFROOVRHQThLc2ZWR3I2WG5sck1mU21YeHVoYmo5RmlUSGwzOE93Qzgxel9rYXB1dXVJWUU5eDlUSUtxVXlLX21FT01TcVJIaDQzb3F5UTlveURiSFNNWEpFZTd4SGVnbmlySWo5RGRWd21QRlFJZEhQN2wxcDZKS0FhOTR6bF8waTFWMnJCM2ZHbjZ6ZUlocXNCcV94SUtQYjR1aEdPZkVzZDI2R2U3d195cTFobFU3UGpzc3IyZlVObTNsVE95WWtadkRMTVR2UdIB9AFBVV95cUxNUXFfbDZHOG9JVmMxWjVZaFJqUWEzN3ZibFQ2Q1Bkc2t1ZnMyZkUzUldkb25EOEozOE1MSm1VbUhjNlZQb3NLVnUyNlVmOTMwNGJCZzBCaExrcWVGc3NQREgzMzlDcWhUeUtKRnB0Mm1aVXM4SmE3TjR0NWhNSFA2UVcwdGZMM2ZUcnBVRXlEMU5QZzRUTU5yM3R4RDRIRklXaTE4ckdqWlFHMVhZczRjS2ZEdWlLZjhoRC00RWFjWnlfOUZOOV9uZWl4ZmtfalM2MjNEaUd1cVYwaGpNNXRZalExYnRyMDB0Ni1XRWxoY09JQVJ2?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 17:47:00 GMT",
-          "description": "Sheinbaum endurece combate a la piratería: proveedores podrían cortar el internet a usuarios en 2027 Infobae",
-          "source": "Infobae"
-        }
-      ]
+      "updatedAt": "2027-01-02T09:42:09.189Z",
+      "status": "error",
+      "items": []
     },
     "omar-garcia-harfuch": {
-      "updatedAt": "2027-01-02T01:44:34.959Z",
+      "updatedAt": "2027-01-02T09:42:09.213Z",
       "status": "ok",
       "items": [
-        {
-          "title": "9 fotos de Harfuch que demuestran que sería el Peña Nieto 2.0 de Morena en 2030",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbWthRi16a3ptME1uZ1dmcW9KSVlya2oxemNMYjNHU1lIM19lRUFnUU1PNHhJR0U3clNJcHIzS0lGMzRaczdCeFRDemJsdllkTkF1d3U3YUI2bHZKMGNpZ29WLUlHRHlfcWltTlVJM19PMTFBcVBmZ0tjVlJmYjRpOXNzT09OWndjYlVSeFdiVDNXTHNHWEVXUndIRFFpYWhQVWZSSWJKTFVIVm9kTUxsV0VzX2JqV3RzUm1PNlhXQmlIQQ?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 18:32:05 GMT",
-          "description": "9 fotos de Harfuch que demuestran que sería el Peña Nieto 2.0 de Morena en 2030 Debate",
-          "source": "Debate"
-        },
-        {
-          "title": "Descarta Claudia Sheinbaum salida de Omar García Harfuch del gabinete",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUklwd0NhUjJYb0FBcEsyVXA2dUp6bS1CTGp2TG9QbFBRYXFOQmNERFJkSjhUZ1k4Y3NsLU5WRmprUUgzTEc0UTRvMXU4NTdQQmhPZU12VGhDYVdEQThyN1JNUTBfNHprTEFxejdEUzI4SlNTb3ZYT2RoZzIxZy1nQ0VfUWxzWkZpRE9hclFoLUVBNDBPTUVCeEt2TEFkQ1E?oc=5",
-          "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "description": "Descarta Claudia Sheinbaum salida de Omar García Harfuch del gabinete TVPACIFICO.MX",
-          "source": "TVPACIFICO.MX"
-        },
-        {
-          "title": "Harfuch lidera preferencias presidenciales de Morena rumbo a 2030: GobernArte",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdnEwVWFpSHBYUGxlcnUwd0V4aldjMldBakg2MHF4QWQxY3lrN2lsbVBLaGZXZlp0RTl2Zy1sZklDZ1R2RWc1WjFXYkc5YWVlNHVPUEVSQ0R5dUNnaks5akRhZlFYUDlUNHkwNU90NW92ZFNuUFV5Mi1tUVJMQkpfX2pINWVuNVExSWs0NU90RzNNODViNDh2MmZTbXQ5d082dGcwRkZYUlNISy04Z2JnYm9XenI?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 02:24:00 GMT",
-          "description": "Harfuch lidera preferencias presidenciales de Morena rumbo a 2030: GobernArte PolíticoMX",
-          "source": "PolíticoMX"
-        },
-        {
-          "title": "Harfuch da bienvenida al 2027 asegurando seguridad para ciudadanos frente a ola de violencia en México",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTUhiZHdXTEN2QXk3VmM2MnZuMUNzOVppTWo2eTlqNnlqak1vNElXV1VvdHhUSXFfRHR1VWRON0FFdG0wWHJhY2RSaW9udm02b0haQUQtS0h6bDBUbllEOWxZWkp5b3lUbEdrZ0FIbWFXdjRubTdScUY3N3hGaGRkM3hfYi16YzFSNFRIclZJU0wwcndENDZ0WDJvalRqT3ZCanpva3hrSHZUVmRIOFo5djJ0eEVnRFR4WGNnWW5VVTBXX1B5QUhtS0tfLWVKRWdwV19KSjVWX1dLQVJXQ1dSa3M3cmhNOTktdk1n?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 18:44:12 GMT",
-          "description": "Harfuch da bienvenida al 2027 asegurando seguridad para ciudadanos frente a ola de violencia en México Debate",
-          "source": "Debate"
-        },
-        {
-          "title": "9 razones por las que Harfuch sería la carta fuerte de Morena en 2030",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeVBoY0dhS09uWTBBbDBxeXFyZ0ZyOTkwQUI2TG03SzZ5X3BMMGUzay1yekxmRUg0SHl1UTc2Z2UxUW44SUpXMmluVEMtQmdqMEduUHZuMy1oUHJmZm1tNnJCUjlSUnFRM2Z5Q3NISm5pN2Q1UU9TdGFvbmRuRUMyeGhjcWt4UFpfRTZ3eTBfX0hoeHRKZjBKdDFJcUR3MlNmYm00OFF4R1VvY29JTUhiZ0E4YkY?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 17:58:09 GMT",
-          "description": "9 razones por las que Harfuch sería la carta fuerte de Morena en 2030 Debate",
-          "source": "Debate"
-        },
-        {
-          "title": "‘Operación Enjambre’: caen 13 funcionarios del Edomex, de ellos 4 alcaldes, incluida Michelle Núñez, por extorsión",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWVRzQ1lxc3dSZzBHTkloQUxYdTFXTHBFaHVySE1GY1JJT3VXTEtJdEx1QVBORWViLV9lUHdBUG1WbFM2ODdWOFBKZmR2T3hTYlJtZ2F3MU1Sb29QUzNKTmZISWs3ZmFadnFBQ1NrR29yeTVhby1Ob1hjVWNTR1pjbFVNRDFGdE9aY3JKWEJyMGZRU3gzbVQ1NVBrODJmcW5NYmE2cmRfZFZiTzBJVFJteDF4bGlhYVJXVXBVMV9YaVh5U3pxNTBuTW9OVzAwbnBSOFlNakp3?oc=5",
-          "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-          "description": "‘Operación Enjambre’: caen 13 funcionarios del Edomex, de ellos 4 alcaldes, incluida Michelle Núñez, por extorsión La Jornada",
-          "source": "La Jornada"
-        },
-        {
-          "title": "Harfuch apunta a La Nueva Familia Michoacana con la detención de cuatro alcaldes y otros funcionarios",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNN0xUZi1vam45UTU4MHFjaHAwc296bm84NGMzRXplMEhINjRrME9MRDkwbjg4RFp1aVF2Sm1obGpzbHIyZjZGNlg5cFFrTTF3enZPYlVUajRxU0F1N3RxVHQ0WnRYdWNxX3Vvd2FiZHdQcm1nVjJCZ1ZOalRHSE5hbU00QUdoQlRLc0piU3dCaUdFSnVZLUdQa1VtcmkwNm9fc3hxNnU3OFdZOGNRUGo0RWhYc3ZsS1ZoWFZpRXlFbC0zZFFtQkhSTk0tMzkwUURvSmNnaW5iTE1NemVDbXl3YmpzY1dvVFlod2M40gH_AUFVX3lxTE42N3RBSmdVem5Mcm1RU3pVYlJrdkRVRlhraHBqUndCR3FSTzJmSTJ3WHczVjFuYXFHV1o3SU1mMUMzUGxFR1VESDJsamJRMVhzbl9KTFVJUUdIX0FOOUN2bGlRdVJ3cDhYYlIzY0lqSnBWUGFQMUpnUVR1QU92UmE5NjZCUDM3THlfV2EtRW1vRWpMR1RYUndKMmZUbXJhOWIzRlVmbW5KZk01RGxJZHJWaVYtWkJaSVJQQ3Q0eWlGMmxkZ2FHeTZrbERucW5PRnZGLUxfRGlQWUZqWUR1ZXlRYV9May1KcHlERHFRRkpxRERURC00dGY3cEZEYnNjbw?oc=5",
-          "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-          "description": "Harfuch apunta a La Nueva Familia Michoacana con la detención de cuatro alcaldes y otros funcionarios EL PAÍS",
-          "source": "EL PAÍS"
-        },
         {
           "title": "🔴 #LoMásVistoDel2026 | En octubre, Omar García Harfuch informó que los presuntos responsables del ataque ocurrido en una secundaria de Torreón, Coahuila, son dos jóvenes mayores de edad, hermanos y exalumnos del plantel.\n\nDe acuerdo con las investigaciones preliminares, ambos ingresaron a la Escuela Secundaria General número 13 y agredieron con armas blancas a personal educativo y estudiantes. El ataque dejó a una integrante del personal directivo sin vida y a cuatro personas lesionadas.\n\nLos dos jóvenes fueron detenidos y permanecen bajo investigación mientras las autoridades de Coahuila continúan con las indagatorias para esclarecer lo ocurrido.\n\n#Coahuila #Ataque #Jovenes #Violencia #Mexico",
           "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeF9JaW5fQTNZcE1SMDVZR1BMckZjbUY5SGUyM2dvQTRHMUM3aUVtNWtPYWNFdVdIckJ1LWkzbmItUlJPQUs4S0g0RS1VVUpRdjBoRG5wRXNiUGk3WXNMRjY1UWVBVzhvZldiWThLYWxEX3dEemRRbXNyVnJfQTdMZTlVRnJRUW4xZklpRjBGelVBTTdVeHdiTHJKRnZoSkVJaGZpblJjVlQ1a1hmS3BLdmlIeENlNk01V1pqb2VmYW5LQzMtdUxvaEhYM09rcV9aXzV1VkRGa2RvSEUxX2tRWkd2S3FON2p3NC1rRUVwZGI?oc=5",
           "pubDate": "Thu, 31 Dec 2026 02:15:32 GMT",
           "description": "🔴 #LoMásVistoDel2026 | En octubre, Omar García Harfuch informó que los presuntos responsables del ataque ocurrido en una secundaria de Torreón, Coahuila, son dos jóvenes mayores de edad, hermanos y exalumnos del plantel. De acuerdo con las investigaciones preliminares, ambos ingresaron a la Escuela Secundaria General número 13 y agredieron con armas blancas a personal educativo y estudiantes. El ataque dejó a una integrante del personal directivo sin vida y a cuatro personas lesionadas. Los dos jóvenes fueron detenidos y permanecen bajo investigación mientras las autoridades de Coahuila continúan con las indagatorias para esclarecer lo ocurrido. #Coahuila #Ataque #Jovenes #Violencia #Mexico Facebook",
           "source": "Facebook"
+        },
+        {
+          "title": "Yolanda Andrade pide a García Harfuch investigar a una actriz y un narco por casa con túneles en Bosques de las Lomas",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQM0JYa0J0TWc4QXFtRXV5bmtiVmEtckVqdVRtdHhpX3lWUHFMX0NQQ0VGQVNKS3VfVkhEM1g3Y2NaVFJFMHFOT244blFwcVBpT0pkMWJETldpLWN6b2NzUWVVQTg5ZTNoeEFOSUk4MzB3OFJUVUx3Q3VIdEQ0eUJiczVuTjV6ZmdRblphazYzajFfVTExSDFaUW53TzJ2eTlrSWd5OFdkYlNYa3c4cWoweENfelB6clh4NWJFaXNoMlk4dkpIUW5kb2p5azliNlFZMC03NXlybG1UVXl6VU9KSmZCaTJfdnBNd2hOazdFRTg1UdIBjAJBVV95cUxQdExzb1VlUHJjLW41V2xyUzFPVWw1VXlmQzRTdE03WmhyUnJ2Ymdqdjg5Qmwzbm1sWEZhcVJlMWtLc1g1d2kybmRUa25sMXVnbE5ZMnJ6dUZJTDdXbXh3YTQzU29wZm83ZW5FSlJ6TkdGRG9RVmZueHlZdmFIcHJLWC1QNGFBWFlWNVh4NWhvVW1qajdsUTJtclhuV21GcFczdUg1cE8tdnhlakh3LXlvY3NrTzFQb0hyaVkxYmZhbzlPaV9GeUZ0bU5EUFZlR2RjcEprRmRrUUR6NzVDWDhlSmNXXzc3X0RPZENMNkotZ0dNN0N6cVlJVTNtc05OS1JhOFpIWVVrVi16QkVj?oc=5",
+          "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
+          "description": "Yolanda Andrade pide a García Harfuch investigar a una actriz y un narco por casa con túneles en Bosques de las Lomas Infobae",
+          "source": "Infobae"
+        },
+        {
+          "title": "Diputada del Partido Verde pide intervención de Omar García Harfuch en Puerto Vallarta",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYjBwdXFaejY1cW80N3hROFVLb0hoMnU3UlhwalNwbUlRSjBMX0xFRDhIcUI0dlB4NEVFTXUwRUZIdDNRVXkzcEFaM0hmQ2FFZm5IRHdwdVdqNS1KcDVmZl9icldvdkZlRFUtSWsydy1WUENjdWRZT3JvUEVlNlhXWE1ZNllZU0hMS1FXR0dGYTHSAZABQVVfeXFMTUFoYTAwbGtYaUpwNkFmLXphZENqWHBvR1JSTUs2cUNuLUp0Z1IyRU5pOUxaTHh3OE5EUjJHMzAzbUlDM3JHVjZsS0tDTXdWMEM0QU1mb0R2MDZjOXNjUVlUTUJzTEFKX1U0anNwRWZPRmRQOWJzbUZWWUYxVVFBYWM2enVJT3hnSmtOSkNNcGVN?oc=5",
+          "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
+          "description": "Diputada del Partido Verde pide intervención de Omar García Harfuch en Puerto Vallarta MILENIO",
+          "source": "MILENIO"
+        },
+        {
+          "title": "#LoMásVisto2026 | Omar García Harfuch informó que las investigaciones relacionan el feminicidio de la influencer Valeria Márquez con Francisco, su expareja e hijo de Ramón Ángel Álvarez Ayala, alias “El R1”.\n\nDe acuerdo con el titular de la SSPC, el presunto líder criminal y la célula que encabezaba habrían participado en la planeación del crimen, mientras que el principal señalado como autor material continúa prófugo.\n\n#ValeriaMarquez #Feminicidio #Investigacion #R1 #Mexico",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUlRJNXpBNHRlRWRwY1k1LUduSEpqeWMwZVpuOTh0bEc3emtWZENLMmRUSUVpNklQMnU4TnluQXBiaVQxaUlwWXRFUG9vbUJMUG5DRlZ6akZBZndGTVlMTnNSVEdCWVJRTXBWdDdsanRhUXFLWHBDbGY1WDJGTm1mYmt3d0oteG04MGl2d1dGdFoyajQ4dXNJVGdEaVk1dS14U1VqalI1N3k4SzRvTjc2cWVuMWh1anF0WW9ITTZEai1PS0xUS3V1ZktReDhsZzFRbUd5NXN4cmNxYmV2aUhtUDF2OVN0MVc0ZzFrWUpNcTQ?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 20:28:21 GMT",
+          "description": "#LoMásVisto2026 | Omar García Harfuch informó que las investigaciones relacionan el feminicidio de la influencer Valeria Márquez con Francisco, su expareja e hijo de Ramón Ángel Álvarez Ayala, alias “El R1”. De acuerdo con el titular de la SSPC, el presunto líder criminal y la célula que encabezaba habrían participado en la planeación del crimen, mientras que el principal señalado como autor material continúa prófugo. #ValeriaMarquez #Feminicidio #Investigacion #R1 #Mexico Facebook",
+          "source": "Facebook"
+        },
+        {
+          "title": "Omar García Harfuch comparece ante la Junta de Coordinación Política del Senado",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdC1VU2JBVVpUVnpkXzU4R3VTV193Wl9fNnR1QnJEY3pQcEN5R29oT1AwVHNiVkRGZ2IyN3R2QWt2SDZna05kU1dyZEpSVEpEajVwazl0aVRkSk80X1dEQlBhU2Y0MlNIdHJ5eURCb2dydldRZXg1VE1FQ21iYnIzSnpiY0dMYTJrZzZ4N3ZIcG5oQ1k0ZjZjNUJ6TWY2aWdKTE9LSEZvRDF1OENxbzFYVUMweEx0YnFFOENoZDBKZmxwSU5IMGYxQjE5Q0dhVm00N0lYSFdpTXZWSVI1OHF1OW9iZU8?oc=5",
+          "pubDate": "Tue, 13 Oct 2026 07:00:00 GMT",
+          "description": "Omar García Harfuch comparece ante la Junta de Coordinación Política del Senado Senado de la Republica",
+          "source": "Senado de la Republica"
+        },
+        {
+          "title": "OMAR GARCÍA HARFUCH PRESENTA ANTE EL SENADO LOS AVANCES DE LA ESTRATEGIA NACIONAL DE SEGURIDAD",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWVNlQmR2bkhBTFpxVVY5ZmlYTTd0QkFyRG9wS0xQN1BHN0FGV29VS1RCdkx3N0RVSFVSRVlIdGloZTJIT0FEcXBzMmx3V3FscWxDeTZTSEtGS3dqVmVOTW5ZQVNveDJTandDX0N5UnlKSGxmYkczVlE5SDNvSnVxUEJ3V3dkZ0pNZU1GT3NvemphcmhtbVBmT1kycnIwSDgzUi05MXd3cGlpOEZmdE9pcEZMNG8wVV9VSUY0cWJJeGVTRXZFMTkxanJFN1B2YTd0VHNsQTlNZmQ?oc=5",
+          "pubDate": "Tue, 13 Oct 2026 07:00:00 GMT",
+          "description": "OMAR GARCÍA HARFUCH PRESENTA ANTE EL SENADO LOS AVANCES DE LA ESTRATEGIA NACIONAL DE SEGURIDAD Gob MX",
+          "source": "Gob MX"
+        },
+        {
+          "title": "García Harfuch lidera preferencias en la sucesión de la CDMX",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZGhCTTlvNUpNc00zeE9uWm9PTEZ3aEhmQ1Q5Q29pMm9zYWV3Q1ZDOHp6bHJnS0tIVWx3ejVQNk9jLWpQZlNGZFNaMFJWbHFnNDdSbG9rQmRudVBYakROQ0VHbXp1OGpVYlN0YWtpNmVRWDk3VlNuZ1d0blhLcHZ0b2VmeGxISjZobUtHVG0yUktBbmVWLWR3bFpfNHJjdVhfazFuOHZVYjZscE5sQmtkMzR30gGoAUFVX3lxTE5abFFtUkdTU0kxSl9SbmhuZDdZNkZvVEJUTF8yd1FRYzhqd1FNcDVva0xMTU02UWpQbkJCRmNuVzVxdXhVS1ZFbk9vcGVEUXJmTG9wUVMtdmhORWVrY2I1ZTZ1bGRXcWxaMW5iaTd1SUw1SUl1LUZHVTY0TVgycllkcUZSeVN6cDZDWnctc1dnUUFuMXlwVktiUklZcVVTZFBGX0g5NHMybw?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 18:07:31 GMT",
+          "description": "García Harfuch lidera preferencias en la sucesión de la CDMX La Política Online",
+          "source": "La Política Online"
+        },
+        {
+          "title": "¿Garcia Harfuch a la presidencia? -",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNOXRoTFFPQm9nODFHMGhLNTJaTVlWVll2WHgzWElQMDhGbFl1d1lDT0JCaXViRUVWLXJqQ2hHRjZScXdvVXc4d3JkaHBqRHc2M3hfR0J5b3hpLXF0MGZfZmxqQ2J5X080ZGJWUFhUeXNBcjdzVjRN?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 21:43:50 GMT",
+          "description": "¿Garcia Harfuch a la presidencia? - Acustik Noticias",
+          "source": "Acustik Noticias"
         }
       ]
     },
     "ricardo-salinas-pliego": {
-      "updatedAt": "2027-01-02T01:44:34.832Z",
+      "updatedAt": "2027-01-02T09:42:09.193Z",
       "status": "ok",
       "items": [
         {
@@ -144,18 +87,18 @@
           "source": "Ambito"
         },
         {
-          "title": "Ricardo Salinas Pliego pierde demanda laboral: Trabajó más de 15 años en Elektra y provocó el embargo de una sucursal",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTlF0YmxpZ2w2UGU2d0JCWE4wdmZvZ0pXQi11M044aXIzN0FYQjdUVlhYaXhHeGtnZ0d0b2JhanQzT3NydEtSYTdTWFZGbmEwOTlHLWVsUERwYmtTNkRBU0d4eDU3d3pSMHdwNFFaYWU4akJ2T0NXVXZveDJOSFR3emxORXM2SjQxUXFvWWJaZDdVbnUtOGV6MlVwRW4xbmdRTklPWXdvdnpxbmdiei1YMll4ZDFyUGpIM1NTUUVOalNLSkNHX3YxZ3dtZmpwenVJY1JRWVF0QXpyOTRhYjY5SE0zZFZjMTV50gHoAUFVX3lxTFBSZTNrSHJLelBFTm9DRjdDbTZpODVna0xfNzFzUTJfME9zTkRZSENWREJLdDFURzI2cmZ6aUttaXF3bVdZRXVfd3FsZ29zQUpPRTd5MlZHM0hlRFViRDRCRnpoWE05QkRPc2VFWEl5Q3c4cTZRWUVTWHlhcFNmcVktWElQQzVvQlJRNmFDU05rd1VhdjZtYUNQMGdDdkVfRXBES0pvak5LZk1nUlBseWlGWEI1Sl8yQjFuX1JvZUVQYXVTb196ajFrMTZwd2tqUE13YTlHUW5qOTRLbUU0QlQ4S2tEMDNqZ2c?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
-          "description": "Ricardo Salinas Pliego pierde demanda laboral: Trabajó más de 15 años en Elektra y provocó el embargo de una sucursal MARCA",
-          "source": "MARCA"
-        },
-        {
           "title": "“Annus horribilis” de Salinas Pliego: empezó a pagar impuestos... y ataques contra 4T",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVW9EWWVScWdFbzNxekwyZ0g0Zk04Y2hzdG51ay1Qb1BkZS05T1hoeWFxbHh3ZFIxT2xTSS1GTDVlUi03RWtSTUFsS0VoSm9TM2pxa2Z5SWRmdXpxQkNVRjJvVmx6QWw0WXVOQWszdEJ0Uk9NWTZXUWwyeXhGYkNJay11bDAwZGVhakI5TTJ4TDlZTDlkZ1RValR3Unk3WGJuM092ZURXek5wTnN5YXViWC14SFU?oc=5",
           "pubDate": "Fri, 01 Jan 2027 22:36:48 GMT",
           "description": "“Annus horribilis” de Salinas Pliego: empezó a pagar impuestos... y ataques contra 4T Sin Embargo",
           "source": "Sin Embargo"
+        },
+        {
+          "title": "Ricardo Salinas Pliego pierde demanda laboral: Trabajó más de 15 años en Elektra y provocó el embargo de una sucursal",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTlF0YmxpZ2w2UGU2d0JCWE4wdmZvZ0pXQi11M044aXIzN0FYQjdUVlhYaXhHeGtnZ0d0b2JhanQzT3NydEtSYTdTWFZGbmEwOTlHLWVsUERwYmtTNkRBU0d4eDU3d3pSMHdwNFFaYWU4akJ2T0NXVXZveDJOSFR3emxORXM2SjQxUXFvWWJaZDdVbnUtOGV6MlVwRW4xbmdRTklPWXdvdnpxbmdiei1YMll4ZDFyUGpIM1NTUUVOalNLSkNHX3YxZ3dtZmpwenVJY1JRWVF0QXpyOTRhYjY5SE0zZFZjMTV50gHoAUFVX3lxTFBSZTNrSHJLelBFTm9DRjdDbTZpODVna0xfNzFzUTJfME9zTkRZSENWREJLdDFURzI2cmZ6aUttaXF3bVdZRXVfd3FsZ29zQUpPRTd5MlZHM0hlRFViRDRCRnpoWE05QkRPc2VFWEl5Q3c4cTZRWUVTWHlhcFNmcVktWElQQzVvQlJRNmFDU05rd1VhdjZtYUNQMGdDdkVfRXBES0pvak5LZk1nUlBseWlGWEI1Sl8yQjFuX1JvZUVQYXVTb196ajFrMTZwd2tqUE13YTlHUW5qOTRLbUU0QlQ4S2tEMDNqZ2c?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+          "description": "Ricardo Salinas Pliego pierde demanda laboral: Trabajó más de 15 años en Elektra y provocó el embargo de una sucursal MARCA",
+          "source": "MARCA"
         },
         {
           "title": "Salinas Pliego despide 2026 con dardo a Morena y Andy López Beltrán; así fue su mensaje de Año Nuevo",
@@ -188,7 +131,7 @@
       ]
     },
     "hugo-eric-flores": {
-      "updatedAt": "2027-01-02T01:44:34.884Z",
+      "updatedAt": "2027-01-02T09:42:09.105Z",
       "status": "ok",
       "items": [
         {
@@ -250,7 +193,7 @@
       ]
     },
     "donald-trump": {
-      "updatedAt": "2027-01-02T01:44:34.925Z",
+      "updatedAt": "2027-01-02T09:42:09.273Z",
       "status": "ok",
       "items": [
         {
@@ -261,13 +204,6 @@
           "source": "La Jornada"
         },
         {
-          "title": "México y Estados Unidos: tensión con Trump cierra 2026",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT1laS0FpbzNDd0NhM0kwVWJZQVNVeFd3OEZscjY5bU9fNDA2eURDMl9udzU0V3BWa2xuRThNRFVCYzRpTWNuLVJOQzBUbGdvaklrbXdWWDlTQ1EzVGhVUVhydHVhYm9nUjI0ZUhTYWJ1Z05tdlpqcFJ2NTVsZHFQcE9wejZPa3ZjdWxoRzNHc1otMVV1TjFYcGFsTjdYZw?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 19:53:21 GMT",
-          "description": "México y Estados Unidos: tensión con Trump cierra 2026 UnoTV",
-          "source": "UnoTV"
-        },
-        {
           "title": "Cancillería, sin versiones estenográficas de las llamadas entre Sheinbaum y Trump",
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdUFBTWhvMjNJWGJURy1rZ3hFN2VOUWEzTTdEYWlIOHNvTVZnTzVXZnJWRkE4aDFKUzZtOFRyNWxEUThjNDlJSEZRYnFzNGlaR3FHSTFsSmVxWV9ZUW0yOUdGb21HcEdod3ppRFExSXhodVVadm1sb1hJUjd6S05WSk5SM015Umk2X0hSR1pVUHVNbEplRzFMRDJxc21IWnlidk42cTZMTnI2UXVyQjhwSHRQdTE0Y2xidDFRdGlsNm9mN3FDSzB6NFdwQkphcC1wNzNmTXNmMXBJOTN4MlRXSENSQkRRa1VqckwyQ1YzR1FXQdIBhgJBVV95cUxOMG5VRW1wX3pRQjJEOHFNRlpyeTFEVExhTi1xdDQ4VmVEVXM5U19ubmJ3M21lc2tmeElfUWpneWZORVM3SlJ5Z2VBYm1CaEpUbk1EX1lacTI2UGNkS3AyQ3lhbThSMnVnbVN2SXpXYXhaVVFrOXZsR0Q0WTVQbzE1MVVTOFdfZXpDdXZ1ZXdNMWJoWm94U0pjUmtzTlh1aVRQQ3lENC00YXg2WlZTTHVPZl8zeEZubGlUZ2VrU0RkTHFSR3QwVXZTNkd2S1ItRENwN0RfMlVXZUZKa1V4OVNwMjhVUDMyODBnLUlsbUg1Q3RrYV9BcE5KenExRWFMaG9uNHVXMkFR?oc=5",
           "pubDate": "Thu, 31 Dec 2026 09:30:56 GMT",
@@ -275,11 +211,25 @@
           "source": "El Universal"
         },
         {
-          "title": "La zar antidrogas de Estados Unidos amenaza con atacar a los cárteles mexicanos “por tierra, mar y aire”",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdDJqR0N0T25JYlV5bnlTM1NkcV8zSzR1NEpCWDlDakZDdWxoUEx0Q3ppY1pQYXdTbU0zVkpSMEh6bUpLV1NFTi0xUFBHSmxHLTlCb0JXZ2ZUVU1TVndRNDRVZDRfVjdiaXdoYmlUUmg5OHRKT216U2stMHBoNURTSUlPWUE4VXlic05RTDl3XzV1MnRHTjhOalc4ZTdaZ0tUcmRLNTZZVGZ6aFk2ZXRpUGx3TzBXQ01EQVdibGtQalNtaFI5RFlmVzR5STBzbElZRmFpWm1RMmNqY1HSAe8BQVVfeXFMTndxR3MyR19zNFJpVFRPMDRiY1ZUNm1iZGJILW5BXzVObzZwZ09BWHNsSG1xMDZEVTFrVTZKd3FhUnJiX1UzUUhUTWRpUGJRMWVqQ1pjODlScEo5MWFQZXp1V2QwQ19DVlh3UEJyVDIxZXR6VHpmSEE3azdyMXQzcTVUTU1haFVYUFl0dmd4OEhSdEZNUlR2MUdHZTZkdWw1amE2YzE2NHNMaFUwU0dLb3p1R3FwZlJFOVZrXzFjWmVzZ2dnMVpDYVdDaUxpS1VXeU80WEs3aGlLMDRPV25OYm5idnE4MTA1U0pvQWYyeEU?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 16:26:59 GMT",
-          "description": "La zar antidrogas de Estados Unidos amenaza con atacar a los cárteles mexicanos “por tierra, mar y aire” EL PAÍS",
+          "title": "México y Estados Unidos: tensión con Trump cierra 2026",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT1laS0FpbzNDd0NhM0kwVWJZQVNVeFd3OEZscjY5bU9fNDA2eURDMl9udzU0V3BWa2xuRThNRFVCYzRpTWNuLVJOQzBUbGdvaklrbXdWWDlTQ1EzVGhVUVhydHVhYm9nUjI0ZUhTYWJ1Z05tdlpqcFJ2NTVsZHFQcE9wejZPa3ZjdWxoRzNHc1otMVV1TjFYcGFsTjdYZw?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 19:53:21 GMT",
+          "description": "México y Estados Unidos: tensión con Trump cierra 2026 UnoTV",
+          "source": "UnoTV"
+        },
+        {
+          "title": "El muro fronterizo de Trump se estrella en Arizona y Sonora contra la nación indígena Tohono O’odham",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeDZFMkhHYkVmdVM0bWoyOHY2aGVUbW5PT3BZeHdUTURFMkhqVkdyc2RnZTdUYnREclFSNkludTJGWmJmVEJNVU1Yc3kzS01rNzFmQThiVkdiblZpcl9KSDZ2RDAtUTFSVDJMR3JjT0RaQVNkYjBBWUJFV0w2S21GQmkwU0NzSUJIRXhBa2FlYkhhNXFwRTZwN3BobUEyV1pqN2UxS0JKRlNuaE9JbkJ0OTA4a0FuZV9BWG45WjBVMEJ1d0VBR3FWV0Q5NjJUQmMzWXlpQ21kU2zSAewBQVVfeXFMTUoya0VkenNucmc1UjhFTkRhS2cwU0pOdGhOWnBCTTFnc00zRHpsaUJSTldJbjQwYzYyUjR6WXBNQmVyQ0xLRW1mUHBFLTA0NzRzZVFGZWFXQV9XcTJSXzhPdUZiNnpUX0ZLcjVCcUpfWGlIZFU5N1lSejNlSlhQeEVJQVRrVkZhRDlMdkRySU91TExiVEh2REFCWkxKVFMzUGdrVF9rX2dmaWQ4cFhuMnRXQ05xSU1RZ3lxZldodjI3N2J3WVFRbEkyYVJBNjJIaDYyQUl4N2t2SEZOOTBJYzVTV2x5bWI4Wm9kbzE?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 09:30:00 GMT",
+          "description": "El muro fronterizo de Trump se estrella en Arizona y Sonora contra la nación indígena Tohono O’odham EL PAÍS",
           "source": "EL PAÍS"
+        },
+        {
+          "title": "Sara Carter, zar antidrogas de EU, advierte a México: ‘Atacaremos a los cárteles por tierra, mar y aire’",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdGFCbEc1OVFiNmxVY3E0cVBacjFCYjJfRGg1YXFCMHNqejVoZDFUTkZlak5QMkZXN0VtQmJJTWlVUy1KNW9QTExiR24xai1LN2NaUlFqU0ZyVXdfNlpvMW9LXzZ6MnZST2U3WUM5RWZPemo3cXhYaFFCTDZId3VzQkNGdGdZVG9hcUxDQjd6dGFxb3RISFdZVlQ0dHdNWWZVVEo4Z1J4ZWRlc0VyRVMxdjNHR1EwTHdMQktsWWwzMEpSZ3o2MmxxS2xtYl92cEdrRGtWUkkwVFNPdHBYQl9xZGxn?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 14:09:15 GMT",
+          "description": "Sara Carter, zar antidrogas de EU, advierte a México: ‘Atacaremos a los cárteles por tierra, mar y aire’ El Financiero",
+          "source": "El Financiero"
         },
         {
           "title": "Trump impone arancel de 15% el cobre refinado, un negocio pequeño pero creciente para México",
@@ -296,29 +246,22 @@
           "source": "Sin Embargo"
         },
         {
-          "title": "México no necesita el Escudo de las Américas para dialogar con EEUU: Sheinbaum asegura que hay comunicación directa",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWjFpLXZ0U1NscTZjNXEtd2dudDF1Q0NjazRuOTVtZ1JXcHhqUXJzTlNkQXJybWp1ZjlKRWNGOURpNVhHbld4QUZ6Rk1GX19jalNIZDZrZEd1dG5yQkZRbXlDVjIybmU2UnJ0UE1KSFBCbWswNG82YzZhUVk2cW4xWFNQc1k2bGN6eWQzTHJYcmN3MXJyYmx3WHByOHRkRE81Q0R3eUtrc1I1d21rUm4tdm82dlJaNVQ0eEVldmwwS25OZXowRFBBR3gwZXhCX3JkVVV4TzRfWmoySU1kekw0N2RrcXg2c3VXRXp2Mk1B0gGIAkFVX3lxTE9BSm9MUjdvdTJLZWpzS1M3bEptOEQyN1o1MGY1Z1k3THFDMTRjM1pId0dyZEZZZmM0ckFOMUlZRl81c0dJY1pCTzNkQlFhWXJ2U19RR0N6UkpkdGlNaTFJYjdraEZiaG52WHZiNHpoalI4X1JpNFJFVHMtWXFjTzJvTjVFX0cwR25ZZlEzM3podjlHdVIyOG4zTDFYdmFnZVB6TGg0MGtIZlhZSDNhNFlTWTBwZ2JoeGlqb0g5RXY0a3dQbmhxY3cyUVd5d04wbGJXVU9FRTVXTzA0dHF5MGN4cXQ4MXQ2ckwzVTJfaUxCMUVLOUZOcTEzcHhMNWZoWGFIWVVvVTYtZg?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 18:53:28 GMT",
-          "description": "México no necesita el Escudo de las Américas para dialogar con EEUU: Sheinbaum asegura que hay comunicación directa Infobae",
-          "source": "Infobae"
-        },
-        {
-          "title": "Arancel de Trump “saca brillo” a valor de empresas mineras en México en bolsa",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzY3WXNKMVRRRGRuTkx1cEd5MDNRdE1GVWxKNGJDcDJCYnV5dHVMZENQV0FkRHpKLWhUWTVJa1JYQVdqa285eExMWFBxa0ZWcTVqSjcydm5mVkN1OGpjVTV2b3BvUnhXS3BEUTFWdm1GUW9VSERhRS1yaU9QQWJvdWRvWGJwMDlEU29jaURvdW9NZzNBZ3pJQ1BiVGjSAZwBQVVfeXFMTkhPUGVkenc0Z3ZUcFFLNEdIRGRtRXhmUkN0UGQ0cU1pQ3FUMzg4N18tbTRBMDhfSVBTWEt4eEx2M0YxREpuT0tMcXhTbUNFNjNGT0dtSlE0VTFaWkNxZDR3M1pUZk9BR1hQR21MMjIwd3FrN0l1UGhDVTF1dGl5bVdnYnp4akRjMHh0ODBCSGNYbmZ0SFI0TE9UTVQ4?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 23:54:00 GMT",
-          "description": "Arancel de Trump “saca brillo” a valor de empresas mineras en México en bolsa MILENIO",
-          "source": "MILENIO"
+          "title": "El \"muro inteligente\" de Trump en la frontera de México: migrantes abandonados hasta su muerte frente a cámaras con IA que pueden enviar ayuda",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOLTRlQXdlTksxQVNfMFNQa05NWUNqalIySUc0dVp6eXplNlpyWFlJbEZhSWk5aGs1MktzSjBFcWtEM25SdWJjMzUtSGYyVFNuM0d2Ul9UWTlfdGZ2UkZlakRXZ2hWT1VOVW5FcFFubDlFVTNfd2kxeTd4Z1J1VXBZUlNwN3ZINXhyYmxxWi0zNks5WkRuUkFxbjZfS2hvc1hWVmhPX0l5WlpjOUgzSTJlVmYtVHM0aFd2RWZVWW5CZWI1N0U2NXdadHNvNVkzLXRfbzRET3FpSjY3WkZHQWVKOVQ4UXZrMUNRUTJEaTFSQzhNZ1Z4V2R0ZlhNc2dLVjJ6cTNlTjFsaENSbURHajgwYUE3dHM3YjEzai1R0gGbAkFVX3lxTE1iYXJDWEx6dlJ3d0RPVjY5M3JRQzV6a253aVBCSVBzVFBQUXZHVFdSYW5QcG5yZ2Z0VEVVRWR5aGhjRk9YZmFZUUtfVkhDd2UtRmxQWmNqM0JiclBXX2ZSZkxzVlNCSjhxRWFDUUkwdHA2aGtLVUVwbXlHeWxhX3dMdFljMDUyRkhLeW1ONi1TeURzU3R1aUtXRXI3a2V3VV9QZU5uQTJtRjlQZEphWkpDTXNWRE5WMy13ckpFUGotRjlPenl2dWt2dEFIMVEtWFpielpSbHBSYjZtVXpyNzJOX2FsZkNmaEM0TDFWWTM5RERpVkNsVkhRUXh2V1JwT3RVclRJM1RGdDVhdW42R1BQS1h5RlZiM252S1U?oc=5",
+          "pubDate": "Fri, 01 Jan 2027 22:13:18 GMT",
+          "description": "El \"muro inteligente\" de Trump en la frontera de México: migrantes abandonados hasta su muerte frente a cámaras con IA que pueden enviar ayuda LaSexta",
+          "source": "LaSexta"
         }
       ]
     },
     "marco-rubio": {
-      "updatedAt": "2027-01-02T01:44:35.321Z",
+      "updatedAt": "2027-01-02T09:42:09.604Z",
       "status": "ok",
       "items": [
         {
           "title": "Marco Rubio responde preguntas sobre México y Venezuela",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVW8xYjJrbFNSRGt5RzZwZDJzazZ0WGVBY3lPU0F4aHVBOVpsZElPTDZtQnRwdWgtVGZlcXFsZGktNDRJczhZQnlFS2lfWnJrSlhtSmgwQ2tBZWx1TWZwaExlX2REZnFpTEQ1cC0wTmUyU3BjM3JEOGlobHlCbFVyUlBQbEo2M1JHWWZIOGo4LW1IckNZNFdybFpHZTA0cTRRX2lhaGwwX2lVRW9FQTZiOWlKNGVoRThKdUJ1V3lheXFGTjJ4bzBpYw?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 09:08:57 GMT",
+          "pubDate": "Sat, 02 Jan 2027 00:57:26 GMT",
           "description": "Marco Rubio responde preguntas sobre México y Venezuela Telemundo",
           "source": "Telemundo"
         },
@@ -358,18 +301,18 @@
           "source": "López-Dóriga Digital"
         },
         {
-          "title": "Informa NYT que Marco Rubio habló con el nieto de Raúl Castro tras el ataque de EE.UU. a Cuba",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRzNKVThVLV90RUJSZjE4Z1lrdERSc18zWFgyWnc1cHc0S2tPVlZScXNDWm9UNEo5SjdCdUtCNFRHQlFqMFl1aWNWQWJHWmduczNZTEpNTW9MVjJqREw2VVM2al9yaGhHb3pyQTdzUXg0Tm9qUFVtSlFSYVZ5aDBwN19GQzAyTE92ckQ2T0dLTU04NDMxZUtfVkp6cmJpWXNxZWRCTzZNLWdUZWlBODZzVWVqOEZ3Mm4tNFItWHVYenZIYXIyQWVTb2RkeExKRnM?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 23:34:42 GMT",
-          "description": "Informa NYT que Marco Rubio habló con el nieto de Raúl Castro tras el ataque de EE.UU. a Cuba puntodereferencia.mx",
-          "source": "puntodereferencia.mx"
-        },
-        {
           "title": "Marco Rubio sostiene que México aún “no está haciendo lo suficiente” para enfrentar a los cárteles",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdTIzb3FWQTNlMkpFV2ZhaUZha0p1bEVSenFkYmJEcFFuMkMyV29wb3VQS0JrOWRrWUk0NXpHR1o4SDVRWDM1WXFPcG5qbXowM3QzVG4tUDBCQU01NndzYnlLYVRIU0tkNVJVMFZ3bk9SOTNzUkV1Mi1NdHYtSGlpOWpuYnhlMEJjNHI5ZVZpMmxqRktxVU1hY3ZrYklFalpEbDY1MURfUkpBcDB6dVR2RkZtak5lNVNseVVHbmNvS2xxZ2IyR05iSmZOZTY3cFZqRzVieV9n0gHwAUFVX3lxTE9vLS03WDVBcDJsN3VyMVZYVGl2RkdjdGcydmhUNGQ2Rk9feGZVeC1Idk1VYWkza1gtdEFkOVFVTnpHYVIzU0N5TUlKdDFwanQ4OFBYcWI4UU9EdVdJM1dNSkluS1JQc2Y4Z1RZY3lINUtPekhWMzhpbEJORjlFbk5FSkhaQktOM1BTeEtiaFQ1TlpqNFRlcXU1TW5yOWhYVUZMdXQxRUZCanBSNTg4XzRWaW9nVXByOWF2WEFGTnc3OE40Uy1LUFNONlNLRndhRk04b2dvZ0RQenVaRFZSaHctbVAtQUFsZHZ1NldyaTBaVg?oc=5",
           "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
           "description": "Marco Rubio sostiene que México aún “no está haciendo lo suficiente” para enfrentar a los cárteles Infobae",
           "source": "Infobae"
+        },
+        {
+          "title": "Marco Rubio respalda a Trump sobre cárteles mexicanos y Claudia Sheinbaum rechaza injerencia de EEUU",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTG1SNXdFVHNjMlY5X3B2SnJ1SE5oX1lhYzNBdmdKWGREbEdIWDhOMzBnXzJESDZfYmdHQjhTZzNaZlpLbUZGWGszYkhKVldRXzBBMUo0QUxNV2ZBQUhCSVVBdEVEMzN1REphQVRhaVlRS0taRHhIV0ViQW5GMzI0R2lEYW1wdVVoUE9feU44UTVVaG5SV3o2cEpLUjA1aTItLWotcHY5cXViODllNmRscVlBZm1tV1BoblVmUG5tM3pWeDBYVGRMU3d4QlBlOWsyUy1XMzJGZ0RKa0c4LWRYTHhweTZaWVFtNG1jY1VZNA?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "description": "Marco Rubio respalda a Trump sobre cárteles mexicanos y Claudia Sheinbaum rechaza injerencia de EEUU Univision",
+          "source": "Univision"
         }
       ]
     }
